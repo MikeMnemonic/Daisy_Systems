@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Logician in Python · Reviving the Daisy Logician</title>
+<meta name="description" content="Running the Daisy schematic editor on a PC: Unicorn for the processor, Python for the operating system.">
+<meta property="og:title" content="A Logician in Python">
+<meta property="og:description" content="Running the Daisy schematic editor on a PC: Unicorn for the processor, Python for the operating system.">
+<meta property="og:image" content="https://mikemnemonic.github.io/Daisy_Systems/img/card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body class="chapter">
+<a class="skip" href="#main">Skip to the text</a>
+<div class="sheetframe">
+<nav class="index" aria-label="Sheets"><details open><summary>Sheets</summary><ol><li><a href="index.html"><b></b>Start</a></li><li><a href="1-unopenable.html"><b>1</b>The files nobody could open</a></li><li><a href="2-format.html"><b>2</b>Cracking the format</a></li><li><a href="3-symbols.html"><b>3</b>The missing symbols</a></li><li><a href="4-program.html"><b>4</b>Reading the program</a></li><li><a href="5-emulator.html" aria-current=page><b>5</b>A Logician in Python</a></li><li><a href="6-toolchain.html"><b>6</b>The rest of the toolchain</a></li><li><a href="7-maestro.html"><b>7</b>The Maestro prompt</a></li><li><a href="8-dnix.html"><b>8</b>DNIX, Daisy's Unix</a></li><li><a href="9-corrections.html"><b>9</b>Mistakes and open questions</a></li><li><a href="10-unexplored.html"><b>10</b>What is left on the disks</a></li><li><a href="gallery.html"><b></b>Drawing gallery</a></li><li><a href="about.html"><b></b>About</a></li></ol></details></nav>
+<main id="main">
+<h1>A Logician in Python</h1>
+<p class="lead">By now I could read what DED did. It seemed a waste not to watch it happen.</p>
+
+<h2>Faking the machine from the right height</h2>
+<p>Atari's Logicians had an 80286, a disk, a keyboard, a mouse-like puck and a separate processor for the display. Copying all that hardware would have taken circuit diagrams I don't have. But DED leaves the hardware to the operating system, Maestro, which it calls through a single instruction, <code>INT 0xD0</code>, with a library number and a function number.</p>
+<p>So the emulator stands in for Maestro instead:</p>
+<ul>
+<li><strong>The processor</strong> is <a href="https://www.unicorn-engine.org/">Unicorn</a>, the open-source CPU emulator. (The first version was my own interpreter, 800 lines of Python.)</li>
+<li><strong>The operating system</strong> is Python: files, memory, windows, menus, fonts and the keyboard. DED uses 105 of the 259 calls in Maestro's libraries.</li>
+<li><strong>Some of it is the real Maestro.</strong> The floppies include the operating system too. Where a call is pure calculation, such as matching a wildcard or parsing a command, the emulator runs Daisy's own code for it.</li>
+</ul>
+<p>Whenever DED stopped at a call I hadn't written, the next step was to look up its name, read Maestro's version and write mine.</p>
+
+<h2>The sixteen-byte gap</h2>
+<p>The AMY sheet would not load. DED went round and round in empty memory. The cause was a piece of confidence on Daisy's part: DED reads a drawing into several blocks of memory, then walks through them as if they were one. That works only if Maestro places the blocks end to end. My version left 16 bytes between them. With the gap closed, the sheet opened.</p>
+<figure class="plate wide"><a href="img/ded_window.png"><img src="img/ded_window.png" width="1259" height="835" alt="The editor in a window: the AMY schematic, a command menu, the prompt and a panel listing the keys" loading="lazy"></a><figcaption>The AMY top sheet in the editor that made it. The panel on the right is mine. The rest is DED's, menu and prompt included.</figcaption></figure>
+<p>The editor also settled arguments. I compared its screen with my own renderings and found mistakes in mine, among them a whole bus missing from one AMY sheet.</p>
+
+<h2>Watch it draw</h2>
+<p>DED can do more than look. Here it draws a 74LS290 counter, one of Daisy's own library sheets, from an empty page. A script works the keys and the puck at human speed. A copy drawn the same way was compared with Daisy's original: all 28 parts, every wire and every name match.</p>
+<figure class="plate wide"><video controls preload="none" poster="img/film_still.png" width="1001" height="899"><source src="film/ded_drawing.mp4" type="video/mp4"></video>
+<figcaption>Ten minutes, no sound, 10 MB. The two lines at the bottom show the keys and buttons being pressed. <a href="film/ded_drawing.mp4">Download the film</a>.</figcaption></figure>
+
+<h2>The bugs run too</h2>
+<p>Daisy's release letter for this version lists some known problems. One is that editing a wire can turn the arrow at its end into garbage. It does so here, because this is Daisy's code. I traced the cause, and the emulator can patch it in memory if you ask. The 1985 program file is left as it is.</p>
+
+</main>
+<footer>
+<div class="turn"><a rel="prev" href="4-program.html"><small>Previous sheet</small>Reading the program</a><a rel="next" href="6-toolchain.html"><small>Next sheet</small>The rest of the toolchain</a></div>
+<div class="titleblock">
+<div class="notes"><small>Notes</small>Drawings © Atari. Workstation software © Daisy Systems. Shown for historical interest;
+rights remain with their present owners. <a href="about.html#copyright">More</a></div>
+<div><small>Author</small>Mike Walden</div>
+<div><small>Sheet</small>6 of 13</div>
+</div>
+</footer>
+</div>
+</body>
+</html>

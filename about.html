@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About this project · Reviving the Daisy Logician</title>
+<meta name="description" content="How the Daisy Logician project went, how the results were checked, tools, sources and copyright.">
+<meta property="og:title" content="About this project">
+<meta property="og:description" content="How the Daisy Logician project went, how the results were checked, tools, sources and copyright.">
+<meta property="og:image" content="https://mikemnemonic.github.io/Daisy_Systems/img/card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body class="chapter">
+<a class="skip" href="#main">Skip to the text</a>
+<div class="sheetframe">
+<nav class="index" aria-label="Sheets"><details open><summary>Sheets</summary><ol><li><a href="index.html"><b></b>Start</a></li><li><a href="1-unopenable.html"><b>1</b>The files nobody could open</a></li><li><a href="2-format.html"><b>2</b>Cracking the format</a></li><li><a href="3-symbols.html"><b>3</b>The missing symbols</a></li><li><a href="4-program.html"><b>4</b>Reading the program</a></li><li><a href="5-emulator.html"><b>5</b>A Logician in Python</a></li><li><a href="6-toolchain.html"><b>6</b>The rest of the toolchain</a></li><li><a href="7-maestro.html"><b>7</b>The Maestro prompt</a></li><li><a href="8-dnix.html"><b>8</b>DNIX, Daisy's Unix</a></li><li><a href="9-corrections.html"><b>9</b>Mistakes and open questions</a></li><li><a href="10-unexplored.html"><b>10</b>What is left on the disks</a></li><li><a href="gallery.html"><b></b>Drawing gallery</a></li><li><a href="about.html" aria-current=page><b></b>About</a></li></ol></details></nav>
+<main id="main">
+<h1>About this project</h1>
+<p class="lead">This began as an attempt to open five drawings of an Atari sound chip. Running the workstation that made them was not part of the plan. Each answer made the next question possible.</p>
+
+<h2>How it went</h2>
+<p>These things worked, in this order:</p>
+<ol>
+<li>the drawing format, worked out from the AMY files;</li>
+<li>Atari's packed archives: MARIA and FREDDIE are drawn;</li>
+<li>Daisy's floppies, downloaded from bitsavers;</li>
+<li>the AMY top sheet, in DED on the emulator;</li>
+<li>the logic simulator and the rest of the chain;</li>
+<li>the Maestro shell, with its editor and scripts;</li>
+<li>DNIX's shell, and DED and nine other tools of 1986.</li>
+</ol>
+
+<h2>How I know it is right</h2>
+<p>It is easy to fool yourself with a file nobody else can read. Wherever possible I checked a result against something independent:</p>
+<ul>
+<li>each decoded wire against the end position stored in the file;</li>
+<li>each AMY sheet's parts against the sheet's own index;</li>
+<li>the connections in the files against the drawn positions, over 13,891 nets;</li>
+<li>my renderings against DED's own screen;</li>
+<li>a sheet redrawn in DED against Daisy's original;</li>
+<li>the simulator's results against a file Daisy shipped.</li>
+</ul>
+<p>Where these checks failed, the notes were corrected. <a href="9-corrections.html">The larger mistakes have a sheet of their own</a>.</p>
+
+<h2>Tools</h2>
+<p>Python, <a href="https://www.unicorn-engine.org/">Unicorn</a> for the processor, <a href="https://www.capstone-engine.org/">Capstone</a> for disassembly and <a href="https://ghidra-sre.org/">Ghidra</a> for the larger reading. The drawing decoder is about 1,700 lines and the emulator with its tools about 8,800.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="http://bitsavers.org/bits/Daisy_Systems/">Bitsavers</a> preserved the Daisy floppies. Without them the story would stop at sheet 2.</li>
+<li>The AMY files are from backups of Atari's VAX computers made in 1984 and 1985.</li>
+<li>On AMY: <a href="https://en.wikipedia.org/wiki/Atari_AMY">Wikipedia</a> and the <a href="https://atarimuseum.ctrl-alt-rees.com/computers/8bits/xe/xe_protos/65xem.html">Atari Museum</a>. On Daisy: <a href="https://en.wikipedia.org/wiki/Daisy_Systems">Wikipedia</a>.</li>
+</ul>
+
+<h2 id="copyright">Copyright</h2>
+<p>The chip drawings and layout are © Atari, 1983 to 1985. Maestro, DED and the other workstation programs, their screens, fonts, messages and example designs are © Daisy Systems Corporation, 1981 to 1986. They are shown here for historical interest and comment. The rights remain with whoever holds them today, and no claim is made to them. Names are trademarks of their owners, none of whom has any connection with this project.</p>
+<p>If you hold rights in something shown here and object to it, please tell me and I will take it down. You can <a href="10-unexplored.html#contact">write to me here</a>.</p>
+<p>The text and the film are © 2026 Mike Walden.</p>
+
+</main>
+<footer>
+<div class="turn"><a rel="prev" href="gallery.html"><small>Previous sheet</small>Drawing gallery</a><span></span></div>
+<div class="titleblock">
+<div class="notes"><small>Notes</small>Drawings © Atari. Workstation software © Daisy Systems. Shown for historical interest;
+rights remain with their present owners. <a href="about.html#copyright">More</a></div>
+<div><small>Author</small>Mike Walden</div>
+<div><small>Sheet</small>13 of 13</div>
+</div>
+</footer>
+</div>
+</body>
+</html>

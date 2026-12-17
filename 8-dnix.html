@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DNIX, Daisy's own Unix · Reviving the Daisy Logician</title>
+<meta name="description" content="DNIX, Daisy&#x27;s own Unix of 1986, running again: its shell, its screen and the second generation of the design tools.">
+<meta property="og:title" content="DNIX, Daisy's own Unix">
+<meta property="og:description" content="DNIX, Daisy&#x27;s own Unix of 1986, running again: its shell, its screen and the second generation of the design tools.">
+<meta property="og:image" content="https://mikemnemonic.github.io/Daisy_Systems/img/card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body class="chapter">
+<a class="skip" href="#main">Skip to the text</a>
+<div class="sheetframe">
+<nav class="index" aria-label="Sheets"><details open><summary>Sheets</summary><ol><li><a href="index.html"><b></b>Start</a></li><li><a href="1-unopenable.html"><b>1</b>The files nobody could open</a></li><li><a href="2-format.html"><b>2</b>Cracking the format</a></li><li><a href="3-symbols.html"><b>3</b>The missing symbols</a></li><li><a href="4-program.html"><b>4</b>Reading the program</a></li><li><a href="5-emulator.html"><b>5</b>A Logician in Python</a></li><li><a href="6-toolchain.html"><b>6</b>The rest of the toolchain</a></li><li><a href="7-maestro.html"><b>7</b>The Maestro prompt</a></li><li><a href="8-dnix.html" aria-current=page><b>8</b>DNIX, Daisy's Unix</a></li><li><a href="9-corrections.html"><b>9</b>Mistakes and open questions</a></li><li><a href="10-unexplored.html"><b>10</b>What is left on the disks</a></li><li><a href="gallery.html"><b></b>Drawing gallery</a></li><li><a href="about.html"><b></b>About</a></li></ol></details></nav>
+<main id="main">
+<h1>DNIX, Daisy's own Unix</h1>
+<p class="lead">In January 1986 Daisy announced a successor to Maestro. Its letter to customers promises "the power of the UNIX operating system on the DAISY LOGICIAN": a Bourne shell, pipes, background processes, virtual memory, windows and pop-up menus, and a file system shared over the local network. Ten of its twelve floppies survive. Its shell runs again, and so does its version of DED.</p>
+<figure class="plate wide"><a href="img/dnix_shell.png"><img src="img/dnix_shell.png" width="880" height="739" alt="A black screen with white text: the state-machine compiler, the logic minimiser, a pipeline and a loop that copies three files" loading="lazy"></a><figcaption>Daisy's version of the Bourne shell, running two design tools, two pipelines and a loop.</figcaption></figure>
+
+<h2>Starting again from the bottom</h2>
+<p>The emulator I built for Maestro could not run any of it. Nearly all the DNIX commands are stored in a new file format, marked <code>FASTLOAD_1X</code>, so a loader for that came first. Programs share code through common libraries, which have to be found and loaded with them. They use the 80286's protected mode, which lets a program have more than a megabyte. And they ask the operating system for things in a different way: the kernel has a table of 211 calls.</p>
+<p>So DNIX has an emulator of its own. Python stands in for the part of the kernel that looks after files, memory and processes. The screen is Daisy's own code: the window manager and the display driver are lifted out of the 552,475-byte kernel and run as they are.</p>
+
+<h2>At the shell</h2>
+<p>Pipes, redirection, loops and scripts work, and so do the everyday file commands and TEC, the text editor. Most of the commands have names of Daisy's own. <code>INV</code> lists files, <code>TYPE</code> shows one and <code>ERASE</code> deletes it, as in Maestro. But the shell around them is Unix: its version text is dated November 1978.</p>
+<p>It is not a whole DNIX. Programs run one at a time, owners and permissions are ignored, and there is no network or tape. Commands that work on the disk drives or look inside the kernel stop with a message.</p>
+
+<h2>Filling a gap with old Unix</h2>
+<p>Two of the DNIX floppies are missing, and with them 42 ordinary Unix commands. Only their names and rough sizes are left, so Daisy's own cannot be brought back. But the names are those of Unix Version 7, from 1979, with a few from Berkeley, and that source has been free to use since 2002.</p>
+<p>So I compiled the old source for DNIX. The C library under the commands is mostly from 1979 too. I had to write the part that turns Unix calls into Daisy's, the start of each program and the heart of <code>printf</code>. 24 of the 42 work so far, among them <code>ls</code>, <code>cat</code>, <code>sed</code>, <code>egrep</code> and <code>wc</code>. They pass about a hundred checks, most of them against today's tools of the same names. To build <code>egrep</code> I had to get Unix's <code>yacc</code> running on DNIX first.</p>
+<figure class="plate wide"><a href="img/unix_commands.png"><img src="img/unix_commands.png" width="880" height="457" alt="A black screen with white text: a file list, a pipeline of three commands, a word count and a calendar for January 1986" loading="lazy"></a><figcaption>Commands from 1979 Unix source in Daisy's shell. They are stand-ins, not Daisy's own programs.</figcaption></figure>
+<p>One of them helped to explain DNIX. <code>cat</code> refuses to add a file to itself, and for that it needs a number that tells files apart. Looking for one, I found the place in the kernel where Daisy supplies it.</p>
+
+<h2>The second generation of tools</h2>
+<p>With DNIX came new builds of nearly everything: DED, CED, DANCE, DRINK, SPARC, SIFT, SOM and the logic-array programs. There are also tools that the older disks lack. CMAKER makes drawing symbols from a text description, and VCE and VTR prepare drawings for pen plotters.</p>
+<p>Ten of them run so far. These are the ones I could check against something:</p>
+<ul>
+<li><strong>FSMC and MINI,</strong> which turn a state machine into a logic array, write the same files as the 4.05 versions, byte for byte.</li>
+<li><strong>DANCE, DRINK and FIG</strong> turn a drawn flow chart into a state machine. The result is identical to the one Daisy shipped with the drawing. So is the output of PALVLA, the PAL assembler.</li>
+<li><strong>DED 5.01</strong> draws the same lines and letters as DED 4.05, pixel for pixel, in different colours. I have tried only a few of its commands.</li>
+<li><strong>SPARC and SIFT</strong> prepare a design for the simulator. The 5.01 simulator is missing, so I passed their output to the 4.05 one, by way of SOM 4.05. On two of Daisy's demos it draws the same waveforms as it does from the 4.05 tools' output, pixel for pixel. One table had to be put back in 4.05's order first.</li>
+</ul>
+<figure class="plate wide"><a href="img/ded_501.png"><img src="img/ded_501.png" width="1001" height="798" alt="A flow chart of boxes and diamonds joined by blue wires, under a red title bar" loading="lazy"></a><figcaption>DED 5.01 with the flow chart from Daisy's state-machine demo.</figcaption></figure>
+<p>SOM 5.01, the last step before the simulator, also runs to the end without errors, but I have nothing to check it against: the 4.05 simulator refuses its files. CED opens, and I have gone no further with it. CMAKER, VCE and VTR are still to do.</p>
+
+<h2>The program with a hole in it</h2>
+<p>SIFT 5.01 survives in one copy, and one 256-byte sector of it could not be read. I was lucky with the place. The hole falls in a table of small, nearly identical routines that pass calls to a shared library, and takes in parts of four of them. Their neighbours give the pattern, and 152 other 5.01 files have the same table and agree on the four values that the pattern does not give. With the sector worked out, every record in the file passes its checksum, and SIFT runs. Its output gives the same waveforms as that of the 4.05 version. Those 256 bytes are still my reconstruction and not Daisy's original. If you have the fifth floppy of the 5.01 applications, I would love to compare them.</p>
+
+</main>
+<footer>
+<div class="turn"><a rel="prev" href="7-maestro.html"><small>Previous sheet</small>The Maestro prompt</a><a rel="next" href="9-corrections.html"><small>Next sheet</small>Mistakes and open questions</a></div>
+<div class="titleblock">
+<div class="notes"><small>Notes</small>Drawings © Atari. Workstation software © Daisy Systems. Shown for historical interest;
+rights remain with their present owners. <a href="about.html#copyright">More</a></div>
+<div><small>Author</small>Mike Walden</div>
+<div><small>Sheet</small>9 of 13</div>
+</div>
+</footer>
+</div>
+</body>
+</html>

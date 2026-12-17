@@ -1,0 +1,535 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 12 237 136" width="1896" height="1088">
+<title>FREDDIE: Timing diagram, drawn in a schematic editor</title>
+<rect x="0" y="12" width="237" height="136" fill="white"/>
+<style>text{font-family:Consolas,monospace;font-size:2px}</style>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="31,21 41,21 41,18 51,18 51,21"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="51,21 61,21 61,18 71,18 71,21"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="213,141 161,141 161,144 101,144 101,141 12,141"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="11,21 21,21 21,18 31,18 31,21"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="71,21 81,21 81,18 91,18 91,21"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="91,21 101,21 101,18 111,18 111,21"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="111,21 121,21 121,18 131,18 131,21"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="131,21 141,21 141,18 151,18 151,21"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="151,21 161,21 161,18 171,18 171,21"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="171,21 181,21 181,18 191,18 191,21"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="191,21 201,21 201,18 211,18 211,21"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="111,80 121,80 121,77"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="11,77 51,77 51,80 111,80 111,77 211,77 211,80 224,80"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="12,137 41,137 41,134 101,134 101,137 211,137 211,134 225,134"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="201,43 211,43 211,40"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="11,28 16,28 16,25 21,25 21,28 26,28 26,25 31,25 31,28 36,28 36,25 41,25 41,28 46,28 46,25 51,25 51,28 56,28 56,25 61,25 61,28 66,28 66,25 71,25 71,28 76,28 76,25 81,25 81,28 86,28 86,25 91,25 91,28 96,28 96,25 101,25 101,28 106,28 106,25 111,25 111,28 116,28 116,25 121,25 121,28 126,28 126,25 131,25 131,28 136,28 136,25 141,25 141,28 146,28 146,25 151,25 151,28 156,28 156,25 161,25 161,28 166,28 166,25 171,25 171,28 176,28 176,25 181,25 181,28 186,28 186,25 191,25 191,28 196,28 196,25 201,25 201,28 206,28 206,25 211,25 211,28 214,28"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="21,96 21,98"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="11,40 21,40 21,43"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="31,35 41,35 41,32 51,32 51,35"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="51,35 61,35 61,32 71,32 71,35"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="71,35 81,35 81,32 91,32 91,35"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="91,35 101,35 101,32 111,32 111,35"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="111,35 121,35 121,32 131,32 131,35"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="131,35 141,35 141,32 151,32 151,35"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="151,35 161,35 161,32 171,32 171,35"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="171,35 181,35 181,32 191,32 191,35"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="191,35 201,35 201,32 211,32 211,35"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="21,43 31,43 31,40 41,40 41,43"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="41,43 51,43 51,40 61,40 61,43"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="61,43 71,43 71,40 81,40 81,43"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="81,43 91,43 91,40 101,40 101,43"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="101,43 111,43 111,40 121,40 121,43"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="121,43 131,43 131,40 141,40 141,43"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="141,43 151,43 151,40 161,40 161,43"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="161,43 171,43 171,40 181,40 181,43"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="181,43 191,43 191,40 201,40 201,43"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="11,35 21,35 21,32 31,32 31,35"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="11,73 41,73 41,70 101,70 101,73 201,73 201,70 209,70"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="21,60 21,62"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="181,48 201,48 201,51"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="31,62 31,60"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="21,48 41,48 41,51"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="31,51 31,49"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="21,36 21,38"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="31,38 31,36"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="41,36 41,38"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="51,36 51,38"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="61,38 61,36"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="71,36 71,38"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="81,36 81,38"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="91,38 91,36"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="101,36 101,38"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="111,36 111,38"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="121,38 121,36"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="131,36 131,38"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="141,36 141,38"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="151,38 151,36"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="161,36 161,38"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="171,36 171,38"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="181,38 181,36"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="191,36 191,38"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="201,36 201,38"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="211,38 211,36"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="221,36 221,38"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="11,58 223,58"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="11,48 21,48 21,51 101,51 101,48 181,48 181,51 211,51"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="51,77 61,77 61,80"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="191,67 201,67 201,64"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="31,98 31,96"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="91,64 101,64 101,67"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="41,96 41,98"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="11,84 21,84 21,87 121,87 121,84 181,84 181,87 216,87"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="11,91 21,91 21,94 101,94 101,91 181,91 181,94 216,94"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="11,64 91,64 91,67 191,67 191,64 211,64"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="51,96 51,98"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="61,98 61,96"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="71,96 71,98"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="81,96 81,98"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="91,98 91,96"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="101,96 101,98"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="41,60 41,62"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="51,60 51,62"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="61,62 61,60"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="71,60 71,62"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="81,60 81,62"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="91,62 91,60"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="101,60 101,62"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="111,60 111,62"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="121,62 121,60"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="131,60 131,62"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="141,60 141,62"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="151,62 151,60"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="161,60 161,62"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="171,60 171,62"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="181,62 181,60"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="191,60 191,62"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="201,60 201,62"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="211,62 211,60"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="221,60 221,62"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="111,96 111,98"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="121,98 121,96"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="131,96 131,98"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="141,96 141,98"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="151,98 151,96"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="161,96 161,98"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="171,96 171,98"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="181,98 181,96"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="191,96 191,98"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="201,96 201,98"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="211,98 211,96"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="221,96 221,98"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="121,103 131,103 131,106"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="41,106 51,106 51,103"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="21,123 21,125"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="151,111 161,111 161,114"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="51,114 61,114 61,111"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="31,125 31,123"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="41,123 41,125"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="41,130 51,130 51,127"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="101,127 111,127 111,130"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="101,141 111,141 111,144"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="11,130 41,130 41,127 101,127 101,130 211,130 211,127 214,127"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="11,114 51,114 51,111 151,111 151,114 211,114 211,111 214,111"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="11,106 41,106 41,103 121,103 121,106 201,106 201,103 216,103"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="101,134 111,134 111,137"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="161,144 171,144 171,141"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="21,55 21,57"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="211,137 221,137 221,134"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="51,123 51,125"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="61,125 61,123"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="71,123 71,125"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="81,123 81,125"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="221,55 221,57"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="201,55 201,57"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="181,57 181,55"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="161,55 161,57"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="141,55 141,57"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="121,57 121,55"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="101,55 101,57"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="81,55 81,57"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="61,57 61,55"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="41,55 41,57"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="91,125 91,123"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="41,137 51,137 51,134"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="101,123 101,125"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="111,123 111,125"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="121,125 121,123"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="131,123 131,125"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="141,123 141,125"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="151,125 151,123"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="223,54 11,54"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="161,123 161,125"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="171,123 171,125"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="181,125 181,123"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="191,123 191,125"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="201,123 201,125"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="211,125 211,123"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="221,123 221,125"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="216,118 191,118 191,121 81,121 81,118 21,118 21,121 11,121"/>
+<use href="#e0027" x="30.5" y="20.5"/>
+<use href="#e002a" x="50.5" y="20.5"/>
+<use href="#e0027" x="50.5" y="20.5"/>
+<use href="#e002a" x="70.5" y="20.5"/>
+<use href="#e0024" x="212.5" y="140.5"/>
+<use href="#e0027" x="11.5" y="140.5"/>
+<use href="#e0027" x="10.5" y="20.5"/>
+<use href="#e002a" x="30.5" y="20.5"/>
+<use href="#e0027" x="70.5" y="20.5"/>
+<use href="#e002a" x="90.5" y="20.5"/>
+<use href="#e0027" x="90.5" y="20.5"/>
+<use href="#e002a" x="110.5" y="20.5"/>
+<use href="#e0027" x="110.5" y="20.5"/>
+<use href="#e002a" x="130.5" y="20.5"/>
+<use href="#e0027" x="130.5" y="20.5"/>
+<use href="#e002a" x="150.5" y="20.5"/>
+<use href="#e0027" x="150.5" y="20.5"/>
+<use href="#e002a" x="170.5" y="20.5"/>
+<use href="#e0027" x="170.5" y="20.5"/>
+<use href="#e002a" x="190.5" y="20.5"/>
+<use href="#e0027" x="190.5" y="20.5"/>
+<use href="#e002a" x="210.5" y="20.5"/>
+<use href="#e0027" x="110.5" y="79.5"/>
+<use href="#e002d" x="120.5" y="76.5"/>
+<use href="#e0027" x="10.5" y="76.5"/>
+<use href="#e0024" x="223.5" y="79.5"/>
+<use href="#e0027" x="11.5" y="136.5"/>
+<use href="#e0024" x="224.5" y="133.5"/>
+<use href="#e0027" x="200.5" y="42.5"/>
+<use href="#e002d" x="210.5" y="39.5"/>
+<use href="#e0027" x="10.5" y="27.5"/>
+<use href="#e0024" x="213.5" y="27.5"/>
+<use href="#e002d" x="20.5" y="95.5"/>
+<use href="#e002a" x="20.5" y="97.5"/>
+<use href="#e0027" x="10.5" y="39.5"/>
+<use href="#e002a" x="20.5" y="42.5"/>
+<use href="#e0027" x="30.5" y="34.5"/>
+<use href="#e002a" x="50.5" y="34.5"/>
+<use href="#e0027" x="50.5" y="34.5"/>
+<use href="#e002a" x="70.5" y="34.5"/>
+<use href="#e0027" x="70.5" y="34.5"/>
+<use href="#e002a" x="90.5" y="34.5"/>
+<use href="#e0027" x="90.5" y="34.5"/>
+<use href="#e002a" x="110.5" y="34.5"/>
+<use href="#e0027" x="110.5" y="34.5"/>
+<use href="#e002a" x="130.5" y="34.5"/>
+<use href="#e0027" x="130.5" y="34.5"/>
+<use href="#e002a" x="150.5" y="34.5"/>
+<use href="#e0027" x="150.5" y="34.5"/>
+<use href="#e002a" x="170.5" y="34.5"/>
+<use href="#e0027" x="170.5" y="34.5"/>
+<use href="#e002a" x="190.5" y="34.5"/>
+<use href="#e0027" x="190.5" y="34.5"/>
+<use href="#e002a" x="210.5" y="34.5"/>
+<use href="#e0027" x="20.5" y="42.5"/>
+<use href="#e002a" x="40.5" y="42.5"/>
+<use href="#e0027" x="40.5" y="42.5"/>
+<use href="#e002a" x="60.5" y="42.5"/>
+<use href="#e0027" x="60.5" y="42.5"/>
+<use href="#e002a" x="80.5" y="42.5"/>
+<use href="#e0027" x="80.5" y="42.5"/>
+<use href="#e002a" x="100.5" y="42.5"/>
+<use href="#e0027" x="100.5" y="42.5"/>
+<use href="#e002a" x="120.5" y="42.5"/>
+<use href="#e0027" x="120.5" y="42.5"/>
+<use href="#e002a" x="140.5" y="42.5"/>
+<use href="#e0027" x="140.5" y="42.5"/>
+<use href="#e002a" x="160.5" y="42.5"/>
+<use href="#e0027" x="160.5" y="42.5"/>
+<use href="#e002a" x="180.5" y="42.5"/>
+<use href="#e0027" x="180.5" y="42.5"/>
+<use href="#e002a" x="200.5" y="42.5"/>
+<use href="#e0027" x="10.5" y="34.5"/>
+<use href="#e002a" x="30.5" y="34.5"/>
+<use href="#e0027" x="10.5" y="72.5"/>
+<use href="#e0024" x="208.5" y="69.5"/>
+<use href="#e002d" x="20.5" y="59.5"/>
+<use href="#e002a" x="20.5" y="61.5"/>
+<use href="#e0027" x="180.5" y="47.5"/>
+<use href="#e002a" x="200.5" y="50.5"/>
+<use href="#e002a" x="30.5" y="61.5"/>
+<use href="#e002d" x="30.5" y="59.5"/>
+<use href="#e0027" x="20.5" y="47.5"/>
+<use href="#e002a" x="40.5" y="50.5"/>
+<use href="#e002a" x="30.5" y="50.5"/>
+<use href="#e002d" x="30.5" y="48.5"/>
+<use href="#e002d" x="20.5" y="35.5"/>
+<use href="#e002a" x="20.5" y="37.5"/>
+<use href="#e002a" x="30.5" y="37.5"/>
+<use href="#e002d" x="30.5" y="35.5"/>
+<use href="#e002d" x="40.5" y="35.5"/>
+<use href="#e002a" x="40.5" y="37.5"/>
+<use href="#e002d" x="50.5" y="35.5"/>
+<use href="#e002a" x="50.5" y="37.5"/>
+<use href="#e002a" x="60.5" y="37.5"/>
+<use href="#e002d" x="60.5" y="35.5"/>
+<use href="#e002d" x="70.5" y="35.5"/>
+<use href="#e002a" x="70.5" y="37.5"/>
+<use href="#e002d" x="80.5" y="35.5"/>
+<use href="#e002a" x="80.5" y="37.5"/>
+<use href="#e002a" x="90.5" y="37.5"/>
+<use href="#e002d" x="90.5" y="35.5"/>
+<use href="#e002d" x="100.5" y="35.5"/>
+<use href="#e002a" x="100.5" y="37.5"/>
+<use href="#e002d" x="110.5" y="35.5"/>
+<use href="#e002a" x="110.5" y="37.5"/>
+<use href="#e002a" x="120.5" y="37.5"/>
+<use href="#e002d" x="120.5" y="35.5"/>
+<use href="#e002d" x="130.5" y="35.5"/>
+<use href="#e002a" x="130.5" y="37.5"/>
+<use href="#e002d" x="140.5" y="35.5"/>
+<use href="#e002a" x="140.5" y="37.5"/>
+<use href="#e002a" x="150.5" y="37.5"/>
+<use href="#e002d" x="150.5" y="35.5"/>
+<use href="#e002d" x="160.5" y="35.5"/>
+<use href="#e002a" x="160.5" y="37.5"/>
+<use href="#e002d" x="170.5" y="35.5"/>
+<use href="#e002a" x="170.5" y="37.5"/>
+<use href="#e002a" x="180.5" y="37.5"/>
+<use href="#e002d" x="180.5" y="35.5"/>
+<use href="#e002d" x="190.5" y="35.5"/>
+<use href="#e002a" x="190.5" y="37.5"/>
+<use href="#e002d" x="200.5" y="35.5"/>
+<use href="#e002a" x="200.5" y="37.5"/>
+<use href="#e002a" x="210.5" y="37.5"/>
+<use href="#e002d" x="210.5" y="35.5"/>
+<use href="#e002d" x="220.5" y="35.5"/>
+<use href="#e002a" x="220.5" y="37.5"/>
+<use href="#e0027" x="10.5" y="57.5"/>
+<use href="#e0024" x="222.5" y="57.5"/>
+<use href="#e0027" x="10.5" y="47.5"/>
+<use href="#e0024" x="210.5" y="50.5"/>
+<use href="#e0027" x="50.5" y="76.5"/>
+<use href="#e002a" x="60.5" y="79.5"/>
+<use href="#e0027" x="190.5" y="66.5"/>
+<use href="#e002d" x="200.5" y="63.5"/>
+<use href="#e002a" x="30.5" y="97.5"/>
+<use href="#e002d" x="30.5" y="95.5"/>
+<use href="#e0027" x="90.5" y="63.5"/>
+<use href="#e002a" x="100.5" y="66.5"/>
+<use href="#e002d" x="40.5" y="95.5"/>
+<use href="#e002a" x="40.5" y="97.5"/>
+<use href="#e0027" x="10.5" y="83.5"/>
+<use href="#e0024" x="215.5" y="86.5"/>
+<use href="#e0027" x="10.5" y="90.5"/>
+<use href="#e0024" x="215.5" y="93.5"/>
+<use href="#e0027" x="10.5" y="63.5"/>
+<use href="#e0024" x="210.5" y="63.5"/>
+<use href="#e002d" x="50.5" y="95.5"/>
+<use href="#e002a" x="50.5" y="97.5"/>
+<use href="#e002a" x="60.5" y="97.5"/>
+<use href="#e002d" x="60.5" y="95.5"/>
+<use href="#e002d" x="70.5" y="95.5"/>
+<use href="#e002a" x="70.5" y="97.5"/>
+<use href="#e002d" x="80.5" y="95.5"/>
+<use href="#e002a" x="80.5" y="97.5"/>
+<use href="#e002a" x="90.5" y="97.5"/>
+<use href="#e002d" x="90.5" y="95.5"/>
+<use href="#e002d" x="100.5" y="95.5"/>
+<use href="#e002a" x="100.5" y="97.5"/>
+<use href="#e002d" x="40.5" y="59.5"/>
+<use href="#e002a" x="40.5" y="61.5"/>
+<use href="#e002d" x="50.5" y="59.5"/>
+<use href="#e002a" x="50.5" y="61.5"/>
+<use href="#e002a" x="60.5" y="61.5"/>
+<use href="#e002d" x="60.5" y="59.5"/>
+<use href="#e002d" x="70.5" y="59.5"/>
+<use href="#e002a" x="70.5" y="61.5"/>
+<use href="#e002d" x="80.5" y="59.5"/>
+<use href="#e002a" x="80.5" y="61.5"/>
+<use href="#e002a" x="90.5" y="61.5"/>
+<use href="#e002d" x="90.5" y="59.5"/>
+<use href="#e002d" x="100.5" y="59.5"/>
+<use href="#e002a" x="100.5" y="61.5"/>
+<use href="#e002d" x="110.5" y="59.5"/>
+<use href="#e002a" x="110.5" y="61.5"/>
+<use href="#e002a" x="120.5" y="61.5"/>
+<use href="#e002d" x="120.5" y="59.5"/>
+<use href="#e002d" x="130.5" y="59.5"/>
+<use href="#e002a" x="130.5" y="61.5"/>
+<use href="#e002d" x="140.5" y="59.5"/>
+<use href="#e002a" x="140.5" y="61.5"/>
+<use href="#e002a" x="150.5" y="61.5"/>
+<use href="#e002d" x="150.5" y="59.5"/>
+<use href="#e002d" x="160.5" y="59.5"/>
+<use href="#e002a" x="160.5" y="61.5"/>
+<use href="#e002d" x="170.5" y="59.5"/>
+<use href="#e002a" x="170.5" y="61.5"/>
+<use href="#e002a" x="180.5" y="61.5"/>
+<use href="#e002d" x="180.5" y="59.5"/>
+<use href="#e002d" x="190.5" y="59.5"/>
+<use href="#e002a" x="190.5" y="61.5"/>
+<use href="#e002d" x="200.5" y="59.5"/>
+<use href="#e002a" x="200.5" y="61.5"/>
+<use href="#e002a" x="210.5" y="61.5"/>
+<use href="#e002d" x="210.5" y="59.5"/>
+<use href="#e002d" x="220.5" y="59.5"/>
+<use href="#e002a" x="220.5" y="61.5"/>
+<use href="#e002d" x="110.5" y="95.5"/>
+<use href="#e002a" x="110.5" y="97.5"/>
+<use href="#e002a" x="120.5" y="97.5"/>
+<use href="#e002d" x="120.5" y="95.5"/>
+<use href="#e002d" x="130.5" y="95.5"/>
+<use href="#e002a" x="130.5" y="97.5"/>
+<use href="#e002d" x="140.5" y="95.5"/>
+<use href="#e002a" x="140.5" y="97.5"/>
+<use href="#e002a" x="150.5" y="97.5"/>
+<use href="#e002d" x="150.5" y="95.5"/>
+<use href="#e002d" x="160.5" y="95.5"/>
+<use href="#e002a" x="160.5" y="97.5"/>
+<use href="#e002d" x="170.5" y="95.5"/>
+<use href="#e002a" x="170.5" y="97.5"/>
+<use href="#e002a" x="180.5" y="97.5"/>
+<use href="#e002d" x="180.5" y="95.5"/>
+<use href="#e002d" x="190.5" y="95.5"/>
+<use href="#e002a" x="190.5" y="97.5"/>
+<use href="#e002d" x="200.5" y="95.5"/>
+<use href="#e002a" x="200.5" y="97.5"/>
+<use href="#e002a" x="210.5" y="97.5"/>
+<use href="#e002d" x="210.5" y="95.5"/>
+<use href="#e002d" x="220.5" y="95.5"/>
+<use href="#e002a" x="220.5" y="97.5"/>
+<use href="#e0027" x="120.5" y="102.5"/>
+<use href="#e002a" x="130.5" y="105.5"/>
+<use href="#e0027" x="40.5" y="105.5"/>
+<use href="#e002d" x="50.5" y="102.5"/>
+<use href="#e002d" x="20.5" y="122.5"/>
+<use href="#e002a" x="20.5" y="124.5"/>
+<use href="#e0027" x="150.5" y="110.5"/>
+<use href="#e002a" x="160.5" y="113.5"/>
+<use href="#e0027" x="50.5" y="113.5"/>
+<use href="#e002d" x="60.5" y="110.5"/>
+<use href="#e002a" x="30.5" y="124.5"/>
+<use href="#e002d" x="30.5" y="122.5"/>
+<use href="#e002d" x="40.5" y="122.5"/>
+<use href="#e002a" x="40.5" y="124.5"/>
+<use href="#e0027" x="40.5" y="129.5"/>
+<use href="#e002d" x="50.5" y="126.5"/>
+<use href="#e0027" x="100.5" y="126.5"/>
+<use href="#e002a" x="110.5" y="129.5"/>
+<use href="#e0027" x="100.5" y="140.5"/>
+<use href="#e002a" x="110.5" y="143.5"/>
+<use href="#e0027" x="10.5" y="129.5"/>
+<use href="#e0024" x="213.5" y="126.5"/>
+<use href="#e0027" x="10.5" y="113.5"/>
+<use href="#e0024" x="213.5" y="110.5"/>
+<use href="#e0027" x="10.5" y="105.5"/>
+<use href="#e0024" x="215.5" y="102.5"/>
+<use href="#e0027" x="100.5" y="133.5"/>
+<use href="#e002a" x="110.5" y="136.5"/>
+<use href="#e0027" x="160.5" y="143.5"/>
+<use href="#e002d" x="170.5" y="140.5"/>
+<use href="#e002d" x="20.5" y="54.5"/>
+<use href="#e002a" x="20.5" y="56.5"/>
+<use href="#e0027" x="210.5" y="136.5"/>
+<use href="#e002d" x="220.5" y="133.5"/>
+<use href="#e002d" x="50.5" y="122.5"/>
+<use href="#e002a" x="50.5" y="124.5"/>
+<use href="#e002a" x="60.5" y="124.5"/>
+<use href="#e002d" x="60.5" y="122.5"/>
+<use href="#e002d" x="70.5" y="122.5"/>
+<use href="#e002a" x="70.5" y="124.5"/>
+<use href="#e002d" x="80.5" y="122.5"/>
+<use href="#e002a" x="80.5" y="124.5"/>
+<use href="#e002d" x="220.5" y="54.5"/>
+<use href="#e002a" x="220.5" y="56.5"/>
+<use href="#e002d" x="200.5" y="54.5"/>
+<use href="#e002a" x="200.5" y="56.5"/>
+<use href="#e002a" x="180.5" y="56.5"/>
+<use href="#e002d" x="180.5" y="54.5"/>
+<use href="#e002d" x="160.5" y="54.5"/>
+<use href="#e002a" x="160.5" y="56.5"/>
+<use href="#e002d" x="140.5" y="54.5"/>
+<use href="#e002a" x="140.5" y="56.5"/>
+<use href="#e002a" x="120.5" y="56.5"/>
+<use href="#e002d" x="120.5" y="54.5"/>
+<use href="#e002d" x="100.5" y="54.5"/>
+<use href="#e002a" x="100.5" y="56.5"/>
+<use href="#e002d" x="80.5" y="54.5"/>
+<use href="#e002a" x="80.5" y="56.5"/>
+<use href="#e002a" x="60.5" y="56.5"/>
+<use href="#e002d" x="60.5" y="54.5"/>
+<use href="#e002d" x="40.5" y="54.5"/>
+<use href="#e002a" x="40.5" y="56.5"/>
+<use href="#e002a" x="90.5" y="124.5"/>
+<use href="#e002d" x="90.5" y="122.5"/>
+<use href="#e0027" x="40.5" y="136.5"/>
+<use href="#e002d" x="50.5" y="133.5"/>
+<use href="#e002d" x="100.5" y="122.5"/>
+<use href="#e002a" x="100.5" y="124.5"/>
+<use href="#e002d" x="110.5" y="122.5"/>
+<use href="#e002a" x="110.5" y="124.5"/>
+<use href="#e002a" x="120.5" y="124.5"/>
+<use href="#e002d" x="120.5" y="122.5"/>
+<use href="#e002d" x="130.5" y="122.5"/>
+<use href="#e002a" x="130.5" y="124.5"/>
+<use href="#e002d" x="140.5" y="122.5"/>
+<use href="#e002a" x="140.5" y="124.5"/>
+<use href="#e002a" x="150.5" y="124.5"/>
+<use href="#e002d" x="150.5" y="122.5"/>
+<use href="#e0024" x="222.5" y="53.5"/>
+<use href="#e0027" x="10.5" y="53.5"/>
+<use href="#e002d" x="160.5" y="122.5"/>
+<use href="#e002a" x="160.5" y="124.5"/>
+<use href="#e002d" x="170.5" y="122.5"/>
+<use href="#e002a" x="170.5" y="124.5"/>
+<use href="#e002a" x="180.5" y="124.5"/>
+<use href="#e002d" x="180.5" y="122.5"/>
+<use href="#e002d" x="190.5" y="122.5"/>
+<use href="#e002a" x="190.5" y="124.5"/>
+<use href="#e002d" x="200.5" y="122.5"/>
+<use href="#e002a" x="200.5" y="124.5"/>
+<use href="#e002a" x="210.5" y="124.5"/>
+<use href="#e002d" x="210.5" y="122.5"/>
+<use href="#e002d" x="220.5" y="122.5"/>
+<use href="#e002a" x="220.5" y="124.5"/>
+<use href="#e0024" x="215.5" y="117.5"/>
+<use href="#e0027" x="10.5" y="120.5"/>
+<defs>
+<path id="e0024" d="M-0.01 0.4186h0.5914v.1629h-0.5914z" fill="black" shape-rendering="crispEdges"/>
+<path id="e0027" d="M0.4186 0.4186h0.5914v.1629h-0.5914z" fill="black" shape-rendering="crispEdges"/>
+<path id="e002a" d="M0.4186 -0.01h0.1629v.1629h-0.1629zM0.4186 0.1329h0.1629v.1629h-0.1629zM0.4186 0.2757h0.1629v.1629h-0.1629zM0.4186 0.4186h0.1629v.1629h-0.1629z" fill="black" shape-rendering="crispEdges"/>
+<path id="e002d" d="M0.4186 0.4186h0.1629v.1629h-0.1629zM0.4186 0.5614h0.1629v.1629h-0.1629zM0.4186 0.7043h0.1629v.1629h-0.1629zM0.4186 0.8471h0.1629v.1629h-0.1629z" fill="black" shape-rendering="crispEdges"/>
+</defs>
+<text x="4.5" y="144" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="11" lengthAdjust="spacingAndGlyphs" xml:space="preserve">LE*_(WRITE)</text>
+<text x="3.5" y="19" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="12" lengthAdjust="spacingAndGlyphs" xml:space="preserve">XTAL2(14MHZ)</text>
+<text x="5.5" y="79" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N119</text>
+<text x="4.5" y="135" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="10" lengthAdjust="spacingAndGlyphs" xml:space="preserve">OE*_(READ)</text>
+<text x="3.5" y="26" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="12" lengthAdjust="spacingAndGlyphs" xml:space="preserve">XTAL2(28MHZ)</text>
+<text x="6.5" y="42" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C2</text>
+<text x="6.5" y="33" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C1</text>
+<text x="5.5" y="72" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N114</text>
+<text x="6.5" y="50" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="3" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C02</text>
+<text x="5.5" y="85" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N131</text>
+<text x="5.5" y="92" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N129</text>
+<text x="6.5" y="66" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">RAS*</text>
+<text x="3.5" y="129" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="5" lengthAdjust="spacingAndGlyphs" xml:space="preserve">MUXRA</text>
+<text x="5.5" y="112" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="11" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CAS*(WRITE)</text>
+<text x="5.5" y="104" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="10" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CAS*(READ)</text>
+<text x="207.5" y="56" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D1.5:(N5)</text>
+<text x="186.5" y="56" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="10" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D8.5:(N28)</text>
+<text x="166.5" y="56" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="10" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D7.5:(N27)</text>
+<text x="146.5" y="56" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="10" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D6.5:(N26)</text>
+<text x="126.5" y="56" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="10" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D5.5:(N25)</text>
+<text x="106.5" y="56" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="10" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D4.5:(N24)</text>
+<text x="86.5" y="56" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="10" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D3.5:(N23)</text>
+<text x="66.5" y="56" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="10" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D2.5:(N22)</text>
+<text x="46.5" y="56" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D1.5:(N5)</text>
+<text x="26.5" y="56" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="10" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D8.5:(N28)</text>
+<text x="5.5" y="120" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="3" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N86</text>
+<text x="18.5" y="144" fill="#999" font-size="1.45" dominant-baseline="central" textLength="23" lengthAdjust="spacingAndGlyphs" xml:space="preserve">IF ADDRESS = D301 (HEX)</text>
+<text x="121.5" y="79" fill="#999" font-size="1.45" dominant-baseline="central" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve">&lt;--SIGN=0</text>
+<text x="82.5" y="79" fill="#999" font-size="1.45" dominant-baseline="central" textLength="26" lengthAdjust="spacingAndGlyphs" xml:space="preserve">(LATCH ENABLE FOR CASINH&#x27;)</text>
+<text x="17.5" y="135" fill="#999" font-size="1.45" dominant-baseline="central" textLength="23" lengthAdjust="spacingAndGlyphs" xml:space="preserve">IF ADDRESS = D301 (HEX)</text>
+<text x="21.5" y="50" fill="#999" font-size="1.45" dominant-baseline="central" textLength="6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">SIGN=1</text>
+<text x="31.5" y="50" fill="#999" font-size="1.45" dominant-baseline="central" textLength="6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">SIGN=0</text>
+<text x="61.5" y="79" fill="#999" font-size="1.45" dominant-baseline="central" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve">&lt;--SIGN=0</text>
+<text x="201.5" y="66" fill="#999" font-size="1.45" dominant-baseline="central" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve">&lt;--SIGN=0</text>
+<text x="101.5" y="66" fill="#999" font-size="1.45" dominant-baseline="central" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve">&lt;--SIGN=0</text>
+<text x="181.5" y="66" fill="#999" font-size="1.45" dominant-baseline="central" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve">SIGN=1--&gt;</text>
+<text x="131.5" y="105" fill="#999" font-size="1.45" dominant-baseline="central" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve">&lt;--SIGN=0</text>
+<text x="51.5" y="105" fill="#999" font-size="1.45" dominant-baseline="central" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve">&lt;--SIGN=0</text>
+<text x="161.5" y="113" fill="#999" font-size="1.45" dominant-baseline="central" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve">&lt;--SIGN=0</text>
+<text x="61.5" y="113" fill="#999" font-size="1.45" dominant-baseline="central" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve">&lt;--SIGN=0</text>
+<text x="51.5" y="129" fill="#999" font-size="1.45" dominant-baseline="central" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve">&lt;--SIGN=0</text>
+<text x="111.5" y="129" fill="#999" font-size="1.45" dominant-baseline="central" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve">&lt;--SIGN=0</text>
+<text x="111.5" y="143" fill="#999" font-size="1.45" dominant-baseline="central" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve">&lt;--SIGN=0</text>
+<text x="111.5" y="136" fill="#999" font-size="1.45" dominant-baseline="central" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve">&lt;--SIGN=0</text>
+<text x="171.5" y="143" fill="#999" font-size="1.45" dominant-baseline="central" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve">&lt;--SIGN=0</text>
+<text x="221.5" y="136" fill="#999" font-size="1.45" dominant-baseline="central" textLength="8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">&lt;-SIGN=0</text>
+<text x="51.5" y="136" fill="#999" font-size="1.45" dominant-baseline="central" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve">&lt;--SIGN=0</text>
+</svg>

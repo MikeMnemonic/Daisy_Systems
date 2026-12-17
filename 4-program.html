@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading the program itself · Reviving the Daisy Logician</title>
+<meta name="description" content="Taking apart DED, Daisy&#x27;s schematic editor, with Ghidra, its own error messages and some of its bugs.">
+<meta property="og:title" content="Reading the program itself">
+<meta property="og:description" content="Taking apart DED, Daisy&#x27;s schematic editor, with Ghidra, its own error messages and some of its bugs.">
+<meta property="og:image" content="https://mikemnemonic.github.io/Daisy_Systems/img/card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body class="chapter">
+<a class="skip" href="#main">Skip to the text</a>
+<div class="sheetframe">
+<nav class="index" aria-label="Sheets"><details open><summary>Sheets</summary><ol><li><a href="index.html"><b></b>Start</a></li><li><a href="1-unopenable.html"><b>1</b>The files nobody could open</a></li><li><a href="2-format.html"><b>2</b>Cracking the format</a></li><li><a href="3-symbols.html"><b>3</b>The missing symbols</a></li><li><a href="4-program.html" aria-current=page><b>4</b>Reading the program</a></li><li><a href="5-emulator.html"><b>5</b>A Logician in Python</a></li><li><a href="6-toolchain.html"><b>6</b>The rest of the toolchain</a></li><li><a href="7-maestro.html"><b>7</b>The Maestro prompt</a></li><li><a href="8-dnix.html"><b>8</b>DNIX, Daisy's Unix</a></li><li><a href="9-corrections.html"><b>9</b>Mistakes and open questions</a></li><li><a href="10-unexplored.html"><b>10</b>What is left on the disks</a></li><li><a href="gallery.html"><b></b>Drawing gallery</a></li><li><a href="about.html"><b></b>About</a></li></ol></details></nav>
+<main id="main">
+<h1>Reading the program itself</h1>
+<p class="lead">DED, the Daisy schematic editor, is 578,766 bytes of Intel code built in March 1985. Nearly every question left about the file format had its answer somewhere inside.</p>
+
+<h2>A generous file</h2>
+<p>DED was shipped in a form that later software rarely is: as a linked object module, in Intel's OMF format. It still lists the 260 source modules it was built from, by name and date. It also marks every place where the program refers to another segment, all 6,376 of them, which makes it possible to rebuild the program's structure exactly.</p>
+<p>A short script unpacks this and hands it to <a href="https://ghidra-sre.org/">Ghidra</a>, the free reverse-engineering tool. One obstacle remained. The program was written in PL/M, whose <code>DO CASE</code> becomes a jump through a table, and Ghidra took the tables for instructions. A second script finds the tables, 172 of them in several layouts. After that all 247 modules with code in them decompile without unresolved jumps.</p>
+
+<h2>Three Rosetta stones</h2>
+<h3>Its error messages</h3>
+<p>The floppies include a file with the 374 messages DED can show. When a routine fails, it returns a number. Message 121, "Cannot allocate memory", comes back as minus 0x179, which is 0x100 plus 121. The rule holds throughout. So each bare number in the code became a sentence about what the code had been trying to do.</p>
+<h3>Its debugging aid</h3>
+<p>DED can print its own data for its programmers, with column headings. That gave me the proper names for fields I had been calling "kind", "sub" and "flag". They are TYPE, ID and VISIB.</p>
+<h3>Its relatives</h3>
+<p>DED talks to the operating system through tiny stubs with no names. But two other programs on the disks had been linked with the same stubs and <em>with</em> their names: 231 of them. "Library 5, function 7" turned into <code>FILE_READ</code>, and so on through nearly the whole operating system.</p>
+
+<h2>Fossils</h2>
+<p>Read somebody's code this closely and you start to meet the person. Here is the end of the routine that finishes off a wire:</p>
+<pre>0051:07c9  MOV byte ptr ES:[BX + 20h], 5     <b>; the end marker</b>
+0051:07d4  MOV word ptr ES:[BX + 1Ch], AX    <b>; X = 0</b>
+0051:07db  MOV word ptr ES:[BX + 1Ch], AX    <b>; X = 0 again. Y is at 1Eh</b></pre>
+<p>The second store was surely meant for Y. Nothing ever reads that field, so nobody noticed, and Y keeps whatever was in memory before. That solved a riddle from the file format: two bytes near the end of each wire that followed no rule I could find. There was none. They are leftovers.</p>
+<p>Another stub calls interrupt C0 where all its neighbours call D0. And if DED ever gets into a state it thinks is impossible, it says:</p>
+<blockquote><p>INTERNAL error, case range detected, please SPR to DAISY</p></blockquote>
+<p>An SPR is presumably a software problem report. Mine would be some decades late.</p>
+
+</main>
+<footer>
+<div class="turn"><a rel="prev" href="3-symbols.html"><small>Previous sheet</small>The missing symbols</a><a rel="next" href="5-emulator.html"><small>Next sheet</small>A Logician in Python</a></div>
+<div class="titleblock">
+<div class="notes"><small>Notes</small>Drawings © Atari. Workstation software © Daisy Systems. Shown for historical interest;
+rights remain with their present owners. <a href="about.html#copyright">More</a></div>
+<div><small>Author</small>Mike Walden</div>
+<div><small>Sheet</small>5 of 13</div>
+</div>
+</footer>
+</div>
+</body>
+</html>

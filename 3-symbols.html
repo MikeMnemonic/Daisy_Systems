@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The missing symbols · Reviving the Daisy Logician</title>
+<meta name="description" content="Daisy symbols are made of font tiles. Finding the right font took a detour through 1985 floppy disks.">
+<meta property="og:title" content="The missing symbols">
+<meta property="og:description" content="Daisy symbols are made of font tiles. Finding the right font took a detour through 1985 floppy disks.">
+<meta property="og:image" content="https://mikemnemonic.github.io/Daisy_Systems/img/card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body class="chapter">
+<a class="skip" href="#main">Skip to the text</a>
+<div class="sheetframe">
+<nav class="index" aria-label="Sheets"><details open><summary>Sheets</summary><ol><li><a href="index.html"><b></b>Start</a></li><li><a href="1-unopenable.html"><b>1</b>The files nobody could open</a></li><li><a href="2-format.html"><b>2</b>Cracking the format</a></li><li><a href="3-symbols.html" aria-current=page><b>3</b>The missing symbols</a></li><li><a href="4-program.html"><b>4</b>Reading the program</a></li><li><a href="5-emulator.html"><b>5</b>A Logician in Python</a></li><li><a href="6-toolchain.html"><b>6</b>The rest of the toolchain</a></li><li><a href="7-maestro.html"><b>7</b>The Maestro prompt</a></li><li><a href="8-dnix.html"><b>8</b>DNIX, Daisy's Unix</a></li><li><a href="9-corrections.html"><b>9</b>Mistakes and open questions</a></li><li><a href="10-unexplored.html"><b>10</b>What is left on the disks</a></li><li><a href="gallery.html"><b></b>Drawing gallery</a></li><li><a href="about.html"><b></b>About</a></li></ol></details></nav>
+<main id="main">
+<h1>The missing symbols</h1>
+<p class="lead">The drawings said "put an inverter here" but not, as far as I could see, what an inverter looks like. The answer was that a Logician does not draw shapes at all. Its screen is a grid of characters, and every gate is spelled out in tiles.</p>
+
+<h2>Four attempts at the same gates</h2>
+<p>These eight NOR gates and their buffers are from the sheet of MARIA that makes the horizontal timing. Step through the four to see what the decoder knew at each point.</p>
+<div class="stages" data-labels="1. Guessed shapes|2. Deduced tiles|3. Daisy's font|4. Atari's font">
+<figure class="plate paper"><a href="img/stage1_shapes.png"><img src="img/stage1_shapes.png" width="1260" height="757" alt="Rows of textbook NOR gates, inverters and output arrows" loading="lazy"></a><figcaption><b>Guessed shapes.</b> The cell names give the function (<code>SRNOR2</code> is a two-input NOR facing right), so the decoder drew textbook symbols of the right size. Tidy, but invented.</figcaption></figure>
+<figure class="plate paper"><a href="img/stage2_tiles.png"><img src="img/stage2_tiles.png" width="1260" height="757" alt="The same circuit with gates shown as fragments of boxes" loading="lazy"></a><figcaption><b>Deduced tiles.</b> Each gate turned out to be a small grid of numbers. With no pictures for them, I worked out which sides of its square each tile's line must reach, from how 176 symbols put tiles side by side. Honest, but hard to read.</figcaption></figure>
+<figure class="plate paper"><a href="img/stage3_stock_font.png"><img src="img/stage3_stock_font.png" width="1260" height="757" alt="The same circuit with gates as scattered fragments" loading="lazy"></a><figcaption><b>Daisy's font.</b> Each number is an entry in a symbol font. The font on Daisy's release floppies gets the output connectors nearly right and turns the gates to rubble.</figcaption></figure>
+<figure class="plate paper"><a href="img/stage4_atari_font.png"><img src="img/stage4_atari_font.png" width="1260" height="757" alt="The same circuit with clean pixel-drawn NOR gates, inverters and output connectors" loading="lazy"></a><figcaption><b>Atari's font.</b> Atari had redrawn the gate tiles for its own use. With its version of the font, every symbol falls into place.</figcaption></figure>
+</div>
+<p>All four pictures were made for this page. The older drawing styles are still in the decoder.</p>
+
+<h2>Help from a stack of floppies</h2>
+<p>The breakthrough came from <a href="http://bitsavers.org/bits/Daisy_Systems/">bitsavers</a>, which preserves images of Daisy's 8-inch release disks. I fetched them, looking only for fonts. First I needed to read the disks: they use a file system of Daisy's own, which had to be worked out too. It resembles Unix, with direct, indirect and double-indirect block lists.</p>
+<p>The fonts were there, and their layout explained a file I had already looked at and dismissed. Atari's tapes held an <code>ATARI.FONT</code>. I had read it as 16 bytes per character, which gives nonsense. It has 8, followed by a table that can mirror or flip each one. Read that way it supplied 402 of the 405 tiles in use. The last three belong to the ® beside the Atari logo, and came from a second font.</p>
+
+<h2>One pixel</h2>
+<p>Even then the inverters had a hairline crack down the back. Tiles are stored eight pixels wide but shown seven wide, and I was mirroring them about the wrong middle. It was one pixel, at every mirrored tile on every sheet. You can only be sure of a thing like that by asking the original program.</p>
+<p>And by now I had the original program. It was on the same floppies.</p>
+
+</main>
+<footer>
+<div class="turn"><a rel="prev" href="2-format.html"><small>Previous sheet</small>Cracking the format</a><a rel="next" href="4-program.html"><small>Next sheet</small>Reading the program</a></div>
+<div class="titleblock">
+<div class="notes"><small>Notes</small>Drawings © Atari. Workstation software © Daisy Systems. Shown for historical interest;
+rights remain with their present owners. <a href="about.html#copyright">More</a></div>
+<div><small>Author</small>Mike Walden</div>
+<div><small>Sheet</small>4 of 13</div>
+</div>
+</footer>
+</div>
+</body>
+</html>
