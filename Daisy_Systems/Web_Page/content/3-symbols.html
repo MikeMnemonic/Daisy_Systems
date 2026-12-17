@@ -1,0 +1,21 @@
+Daisy symbols are made of font tiles. Finding the right font took a detour through 1985 floppy disks.
+<h1>The missing symbols</h1>
+<p class="lead">The drawings said "put an inverter here" but not, as far as I could see, what an inverter looks like. The answer was that a Logician does not draw shapes at all. Its screen is a grid of characters, and every gate is spelled out in tiles.</p>
+
+<h2>Four attempts at the same gates</h2>
+<p>These eight NOR gates and their buffers are from the sheet of MARIA that makes the horizontal timing. Step through the four to see what the decoder knew at each point.</p>
+<div class="stages" data-labels="1. Guessed shapes|2. Deduced tiles|3. Daisy's font|4. Atari's font">
+[[stage1_shapes.png | Rows of textbook NOR gates, inverters and output arrows | <b>Guessed shapes.</b> The cell names give the function (<code>SRNOR2</code> is a two-input NOR facing right), so the decoder drew textbook symbols of the right size. Tidy, but invented. | paper]]
+[[stage2_tiles.png | The same circuit with gates shown as fragments of boxes | <b>Deduced tiles.</b> Each gate turned out to be a small grid of numbers. With no pictures for them, I worked out which sides of its square each tile's line must reach, from how 176 symbols put tiles side by side. Honest, but hard to read. | paper]]
+[[stage3_stock_font.png | The same circuit with gates as scattered fragments | <b>Daisy's font.</b> Each number is an entry in a symbol font. The font on Daisy's release floppies gets the output connectors nearly right and turns the gates to rubble. | paper]]
+[[stage4_atari_font.png | The same circuit with clean pixel-drawn NOR gates, inverters and output connectors | <b>Atari's font.</b> Atari had redrawn the gate tiles for its own use. With its version of the font, every symbol falls into place. | paper]]
+</div>
+<p>All four pictures were made for this page. The older drawing styles are still in the decoder.</p>
+
+<h2>Help from a stack of floppies</h2>
+<p>The breakthrough came from <a href="http://bitsavers.org/bits/Daisy_Systems/">bitsavers</a>, which preserves images of Daisy's 8-inch release disks. I fetched them, looking only for fonts. First I needed to read the disks: they use a file system of Daisy's own, which had to be worked out too. It resembles Unix, with direct, indirect and double-indirect block lists.</p>
+<p>The fonts were there, and their layout explained a file I had already looked at and dismissed. Atari's tapes held an <code>ATARI.FONT</code>. I had read it as 16 bytes per character, which gives nonsense. It has 8, followed by a table that can mirror or flip each one. Read that way it supplied 402 of the 405 tiles in use. The last three belong to the ® beside the Atari logo, and came from a second font.</p>
+
+<h2>One pixel</h2>
+<p>Even then the inverters had a hairline crack down the back. Tiles are stored eight pixels wide but shown seven wide, and I was mirroring them about the wrong middle. It was one pixel, at every mirrored tile on every sheet. You can only be sure of a thing like that by asking the original program.</p>
+<p>And by now I had the original program. It was on the same floppies.</p>

@@ -1,0 +1,1 @@
+123456789 123456789 123456789 123456789 123456789 123456789 123456789 123456789 'DISPLAY INTERFACE: move cursor failed (wio)''DISPLAY INTERFACE: scroll failed (wio)''DISPLAY INTERFACE: write failed (wio)''DISPLAY INTERFACE: inq position failed (wio)''DISPLAY INTERFACE: pan failed (wio)''DISPLAY INTERFACE: zoom failed (wio)''DISPLAY INTERFACE: get status failed (gio)'

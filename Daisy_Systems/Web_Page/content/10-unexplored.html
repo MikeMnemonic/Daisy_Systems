@@ -1,0 +1,62 @@
+What else is on the Daisy floppies, what is still waiting and what is missing, with a call for missing disks and drawings.
+<h1>What is left on the disks</h1>
+<p class="lead">The programs on the earlier sheets come from about a dozen floppies, and Bitsavers has far more. Here is what else there is, how far I have got with it, what is missing, and how you might help.</p>
+
+<h2>What there is</h2>
+<p>I worked from 52 disk images. They cover about four years of Daisy's software.</p>
+<div class="scroll"><table>
+<tr><th>Disks</th><th>Contents</th><th>Done so far</th></tr>
+<tr><td>1983 set</td><td>Diagnostics, design tools, an early hardware compiler, and the DTV timing verifier on four disks</td><td>The logic simulator, the timing verifier, the DML compiler and interpreter and SING run</td></tr>
+<tr><td>4.4, 1984</td><td>An earlier DED and the simulators of that release</td><td>The logic simulator and the timing verifier run</td></tr>
+<tr><td>Maestro 4.05, 1984</td><td>The operating system, network and tape software, and tests for the 80286 machine</td><td>The shell and its commands run</td></tr>
+<tr><td>Design Engineering 4.05.10, 1985</td><td>Ten disks: the editors, netlist tools and simulator</td><td>Most programs run</td></tr>
+<tr><td>4.10 update</td><td>One disk, with the fonts and settings</td><td>Used throughout</td></tr>
+<tr><td>DNIX 5.01, 1986</td><td>Ten of twelve disks: the next operating system</td><td>The shell and many of its commands run</td></tr>
+<tr><td>5.01 applications, 1986</td><td>Seven of eight disks, and one for writing delay calculators</td><td>DED and nine other design tools run</td></tr>
+</table></div>
+
+<h2>DNIX and the 5.01 tools</h2>
+<p>This was the largest part, and much of it now runs. <a href="8-dnix.html">It has a sheet of its own</a>. Still to do are three design tools, CMAKER, VCE and VTR; most of CED and of DED 5.01, where I have tried only a few commands; and everything that needs the real disk drives, the network or the tape.</p>
+
+<h2>Closer to home</h2>
+<p>The Maestro side still turns up new things. When I tried the programs I had left out, most of them simply ran.</p>
+<p>The best of them is DTV, the timing verifier. The simulator shows what a circuit does; DTV looks for signals that arrive too early or too late. Daisy's demonstration is the small 8-bit processor from the sheet on the tools, and DTV duly reports "timing errors found". I have no printout of Daisy's to compare it with.</p>
+[[dtv_micro.png | Waveforms of fifteen signals over time 0 to 2325, with buses labelled in hexadecimal or with the letters ss and cc | DTV at work on Daisy's 8-bit processor. | wide]]
+<p>DMLC and DMLI compile and run programs in DML, a little language for writing text files. One of Daisy's 1983 disks has a DML program and the file it produced. The versions from 1983, 1985 and 1986 all reproduce that file byte for byte. SED, the editor that Daisy's scripts rely on, works too.</p>
+<p>SING was a puzzle until I found its example on a 1983 disk. It reads a drawn flow chart and writes it out as a state machine, the job that FIG took over later. The flow chart is the very one that Daisy still shipped with FIG in 1985, and the two programs read the same machine out of it: the same 13 states and the same steps between them.</p>
+<p>The disks also hold two older generations of the simulator, from 1983 and 1984. They need a drawing prepared by the netlist tools of 1983, and one of Daisy's 1983 disks has a suitable one: a small chip that takes in eight bits, one after the other. The 1984 programs ran it as it stood. The 1983 ones did not know some of the notation in its part descriptions, so I rewrote those more simply, with the same logic but rougher delays. On the rewritten files the two simulators show the clock and fifteen other signals changing at exactly the same moments.</p>
+[[dls_1983.png | Waveforms of seventeen signals over time 0 to 9300; the last, a bus, steps through FE, FD, FA, F5, EA, D5, AA, 55 and AA | The 1983 simulator. Eight bits shift into SP, then BUF_FULL goes high until READBUF clears it. | wide]]
+<p>The first version of the timing verifier, also from 1983, held out longest. Every later program asks the operating system for things through one numbered entrance. This one jumps straight to 42 fixed addresses inside Maestro 3.0, and no disk I have holds Maestro 3.0. So I worked out what must have been at each address from what the program handed over and what it did with the answer, and wrote replacements.</p>
+<p>It now checks Daisy's own example, a 3-bit counter, and finds six moments when a signal arrives too late for the clock. This is one of them:</p>
+<pre>SETUP/HOLD TIME ERROR DETECTED AT "FF0"
+  CLOCK, "CLK", RISES AT   363
+  DATA , "IN0", SHOULD BE STABLE FROM   343 FOR    27 TIME UNITS</pre>
+<p>There is no report of Daisy's to compare it with, but this error can be checked by hand. Adding up the slowest delays from the clock edge before, the signal settles at 355, which is 12 units too late.</p>
+<p>That leaves these:</p>
+<ul>
+<li><strong>The hardware tests.</strong> These check the processor, memory, disk, tape, network and display directly. They may be the best description of the hardware that survives, and could be what an emulator of the whole machine is built from.</li>
+<li><strong>A real boot.</strong> Maestro's kernel and the Logician's monitor program are both on the disks. Running them, instead of replacing them with Python, needs the disk controller, the timers and the display processor.</li>
+<li><strong>Plotting.</strong> Daisy's own help for DED is on one of the floppies. It now opens inside the running editor, and with it I have been through nearly every command. PLOT is the one that does nothing: it hands the drawing to another program, which is not emulated.</li>
+</ul>
+
+<h2>What is missing</h2>
+<p>Daisy put a full list of contents on its 5.01 disks, so I can say exactly what the images I used do not include:</p>
+<ul>
+<li><strong>5.01 applications, floppy 2.</strong> It held DED2, a new schematic editor worked entirely by menus and forms. Only its help text, menus and file size (861,834 bytes) are left.</li>
+<li><strong>DNIX, floppies 9 and 10.</strong> These had 42 of the everyday Unix commands, from <code>cat</code> and <code>ls</code> to <code>make</code> and <code>wc</code>. I have stand-ins for 24 of them, but would much rather have Daisy's.</li>
+<li><strong>The 5.01 simulators,</strong> and the software for the MegaLogician, Daisy's hardware simulation accelerator. They were separate packages.</li>
+<li><strong>Six damaged files.</strong> They have unreadable sectors on every copy I have. SIFT is the only one I have been able to rebuild.</li>
+<li><strong>47 sheets of AMY.</strong> The title blocks number the set to 52. I have five.</li>
+</ul>
+
+<div class="aside" id="help"><h3>Do you have Daisy disks, tapes or drawings?</h3>
+<p>I would very much like to hear from you. Please <a href="#contact">write to me</a> if you have any of these, in any condition:</p>
+<ul>
+<li>floppies, hard disks or backup tapes from a Daisy Logician, GateMaster or MegaLogician, above all the missing ones listed here;</li>
+<li>design files made on a Daisy, usually named <code>.DRAW</code> or <code>.DWG</code>, from Atari or anybody else;</li>
+<li>manuals, sales literature, or photographs of the screen and keyboard;</li>
+<li>a Logician, working or not, or memories of using one or of writing its software.</li>
+</ul>
+<p>Please don't test an old disk in a drive first. The coating can come off at the first pass, and one careful read with the right equipment may be all it has left.</p></div>
+
+{{FORM}}

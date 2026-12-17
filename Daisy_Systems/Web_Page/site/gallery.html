@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drawing gallery · Reviving the Daisy Logician</title>
+<meta name="description" content="Atari chip schematics from 1983 to 1985, decoded from Daisy files: AMY, MARIA, FREDDIE and TIA-MARIA.">
+<meta property="og:title" content="Drawing gallery">
+<meta property="og:description" content="Atari chip schematics from 1983 to 1985, decoded from Daisy files: AMY, MARIA, FREDDIE and TIA-MARIA.">
+<meta property="og:image" content="img/card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body class="chapter">
+<a class="skip" href="#main">Skip to the text</a>
+<div class="sheetframe">
+<nav class="index" aria-label="Sheets"><details open><summary>Sheets</summary><ol><li><a href="index.html"><b></b>Start</a></li><li><a href="1-unopenable.html"><b>1</b>The files nobody could open</a></li><li><a href="2-format.html"><b>2</b>Cracking the format</a></li><li><a href="3-symbols.html"><b>3</b>The missing symbols</a></li><li><a href="4-program.html"><b>4</b>Reading the program</a></li><li><a href="5-emulator.html"><b>5</b>A Logician in Python</a></li><li><a href="6-toolchain.html"><b>6</b>The rest of the toolchain</a></li><li><a href="7-maestro.html"><b>7</b>The Maestro prompt</a></li><li><a href="8-dnix.html"><b>8</b>DNIX, Daisy's Unix</a></li><li><a href="9-corrections.html"><b>9</b>Mistakes and open questions</a></li><li><a href="10-unexplored.html"><b>10</b>What is left on the disks</a></li><li><a href="gallery.html" aria-current=page><b></b>Drawing gallery</a></li><li><a href="about.html"><b></b>About</a></li></ol></details></nav>
+<main id="main">
+<h1>Drawing gallery</h1>
+<p class="lead">Atari's chip schematics, as decoded from the original files. Choose a sheet to open it, then scroll or pinch to zoom and drag to move.</p>
+<section><h2 id="amy">AMY</h2><p>The sound chip. The top sheet is dated 16 May 1985; the exponential converter was drawn in 1983 and 1984.</p><ul class="sheets">
+<li><a class="sheet" href="sheets/AMY_1_1985-05-16.svg" data-title="AMY: Top level: every block of the chip"><img src="sheets/AMY_1_1985-05-16.png" width="560" height="360" alt="AMY: Top level: every block of the chip" loading="lazy"><span>Top level: every block of the chip</span></a></li>
+<li><a class="sheet" href="sheets/XROM_1.svg" data-title="AMY: Exponential converter: block diagram"><img src="sheets/XROM_1.png" width="560" height="360" alt="AMY: Exponential converter: block diagram" loading="lazy"><span>Exponential converter: block diagram</span></a></li>
+<li><a class="sheet" href="sheets/XROM_2.svg" data-title="AMY: Interpolation ROM and mantissa adder"><img src="sheets/XROM_2.png" width="560" height="360" alt="AMY: Interpolation ROM and mantissa adder" loading="lazy"><span>Interpolation ROM and mantissa adder</span></a></li>
+<li><a class="sheet" href="sheets/XROM_3.svg" data-title="AMY: ROM array: 198 transistors, drawn by hand"><img src="sheets/XROM_3.png" width="560" height="360" alt="AMY: ROM array: 198 transistors, drawn by hand" loading="lazy"><span>ROM array: 198 transistors, drawn by hand</span></a></li>
+<li><a class="sheet" href="sheets/XROM_4.svg" data-title="AMY: Octave shifter and output latches"><img src="sheets/XROM_4.png" width="560" height="360" alt="AMY: Octave shifter and output latches" loading="lazy"><span>Octave shifter and output latches</span></a></li>
+</ul></section>
+<section><h2 id="maria">MARIA</h2><p>The graphics chip of the Atari 7800, drawn between December 1983 and January 1984.</p><ul class="sheets">
+<li><a class="sheet" href="sheets/MARIA_1.svg" data-title="MARIA: Top level"><img src="sheets/MARIA_1.png" width="560" height="360" alt="MARIA: Top level" loading="lazy"><span>Top level</span></a></li>
+<li><a class="sheet" href="sheets/MARIA_CONTROL_1.svg" data-title="MARIA: Control"><img src="sheets/MARIA_CONTROL_1.png" width="560" height="360" alt="MARIA: Control" loading="lazy"><span>Control</span></a></li>
+<li><a class="sheet" href="sheets/MARIA_SYNC_1.svg" data-title="MARIA: Horizontal timing"><img src="sheets/MARIA_SYNC_1.png" width="560" height="360" alt="MARIA: Horizontal timing" loading="lazy"><span>Horizontal timing</span></a></li>
+<li><a class="sheet" href="sheets/MARIA_SYNC_2.svg" data-title="MARIA: Vertical timing"><img src="sheets/MARIA_SYNC_2.png" width="560" height="360" alt="MARIA: Vertical timing" loading="lazy"><span>Vertical timing</span></a></li>
+<li><a class="sheet" href="sheets/MARIA_DMA_1.svg" data-title="MARIA: Display-list DMA, sheet 1 of 7"><img src="sheets/MARIA_DMA_1.png" width="560" height="360" alt="MARIA: Display-list DMA, sheet 1 of 7" loading="lazy"><span>Display-list DMA, sheet 1 of 7</span></a></li>
+<li><a class="sheet" href="sheets/MARIA_DMA_2.svg" data-title="MARIA: Display-list DMA, sheet 2 of 7"><img src="sheets/MARIA_DMA_2.png" width="560" height="360" alt="MARIA: Display-list DMA, sheet 2 of 7" loading="lazy"><span>Display-list DMA, sheet 2 of 7</span></a></li>
+<li><a class="sheet" href="sheets/MARIA_DMA_3.svg" data-title="MARIA: Display-list DMA, sheet 3 of 7"><img src="sheets/MARIA_DMA_3.png" width="560" height="360" alt="MARIA: Display-list DMA, sheet 3 of 7" loading="lazy"><span>Display-list DMA, sheet 3 of 7</span></a></li>
+<li><a class="sheet" href="sheets/MARIA_DMA_4.svg" data-title="MARIA: Display-list DMA, sheet 4 of 7"><img src="sheets/MARIA_DMA_4.png" width="560" height="360" alt="MARIA: Display-list DMA, sheet 4 of 7" loading="lazy"><span>Display-list DMA, sheet 4 of 7</span></a></li>
+<li><a class="sheet" href="sheets/MARIA_DMA_5.svg" data-title="MARIA: Display-list DMA, sheet 5 of 7"><img src="sheets/MARIA_DMA_5.png" width="560" height="360" alt="MARIA: Display-list DMA, sheet 5 of 7" loading="lazy"><span>Display-list DMA, sheet 5 of 7</span></a></li>
+<li><a class="sheet" href="sheets/MARIA_DMA_6.svg" data-title="MARIA: Display-list DMA, sheet 6 of 7"><img src="sheets/MARIA_DMA_6.png" width="560" height="360" alt="MARIA: Display-list DMA, sheet 6 of 7" loading="lazy"><span>Display-list DMA, sheet 6 of 7</span></a></li>
+<li><a class="sheet" href="sheets/MARIA_DMA_7.svg" data-title="MARIA: Display-list DMA, sheet 7 of 7"><img src="sheets/MARIA_DMA_7.png" width="560" height="360" alt="MARIA: Display-list DMA, sheet 7 of 7" loading="lazy"><span>Display-list DMA, sheet 7 of 7</span></a></li>
+<li><a class="sheet" href="sheets/MARIA_LINBUF_1.svg" data-title="MARIA: Line buffer, sheet 1 of 4"><img src="sheets/MARIA_LINBUF_1.png" width="560" height="360" alt="MARIA: Line buffer, sheet 1 of 4" loading="lazy"><span>Line buffer, sheet 1 of 4</span></a></li>
+<li><a class="sheet" href="sheets/MARIA_LINBUF_2.svg" data-title="MARIA: Line buffer, sheet 2 of 4"><img src="sheets/MARIA_LINBUF_2.png" width="560" height="360" alt="MARIA: Line buffer, sheet 2 of 4" loading="lazy"><span>Line buffer, sheet 2 of 4</span></a></li>
+<li><a class="sheet" href="sheets/MARIA_LINBUF_3.svg" data-title="MARIA: Line buffer, sheet 3 of 4"><img src="sheets/MARIA_LINBUF_3.png" width="560" height="360" alt="MARIA: Line buffer, sheet 3 of 4" loading="lazy"><span>Line buffer, sheet 3 of 4</span></a></li>
+<li><a class="sheet" href="sheets/MARIA_LINBUF_4.svg" data-title="MARIA: Line buffer, sheet 4 of 4"><img src="sheets/MARIA_LINBUF_4.png" width="560" height="360" alt="MARIA: Line buffer, sheet 4 of 4" loading="lazy"><span>Line buffer, sheet 4 of 4</span></a></li>
+<li><a class="sheet" href="sheets/MARIA_LINBUF_LINESEL_1.svg" data-title="MARIA: Line select"><img src="sheets/MARIA_LINBUF_LINESEL_1.png" width="560" height="360" alt="MARIA: Line select" loading="lazy"><span>Line select</span></a></li>
+<li><a class="sheet" href="sheets/MARIA_LINBUF_JOG_1.svg" data-title="MARIA: JOG block"><img src="sheets/MARIA_LINBUF_JOG_1.png" width="560" height="360" alt="MARIA: JOG block" loading="lazy"><span>JOG block</span></a></li>
+</ul></section>
+<section><h2 id="freddie">FREDDIE</h2><p>The memory controller of the Atari XL and XE computers, 1983.</p><ul class="sheets">
+<li><a class="sheet" href="sheets/FREDDIE_1.svg" data-title="FREDDIE: Schematic, sheet 1 of 4"><img src="sheets/FREDDIE_1.png" width="560" height="360" alt="FREDDIE: Schematic, sheet 1 of 4" loading="lazy"><span>Schematic, sheet 1 of 4</span></a></li>
+<li><a class="sheet" href="sheets/FREDDIE_2.svg" data-title="FREDDIE: Schematic, sheet 2 of 4"><img src="sheets/FREDDIE_2.png" width="560" height="360" alt="FREDDIE: Schematic, sheet 2 of 4" loading="lazy"><span>Schematic, sheet 2 of 4</span></a></li>
+<li><a class="sheet" href="sheets/FREDDIE_3.svg" data-title="FREDDIE: Schematic, sheet 3 of 4"><img src="sheets/FREDDIE_3.png" width="560" height="360" alt="FREDDIE: Schematic, sheet 3 of 4" loading="lazy"><span>Schematic, sheet 3 of 4</span></a></li>
+<li><a class="sheet" href="sheets/FREDDIE_4.svg" data-title="FREDDIE: Schematic, sheet 4 of 4"><img src="sheets/FREDDIE_4.png" width="560" height="360" alt="FREDDIE: Schematic, sheet 4 of 4" loading="lazy"><span>Schematic, sheet 4 of 4</span></a></li>
+<li><a class="sheet" href="sheets/FREDDIE_TIMING.svg" data-title="FREDDIE: Timing diagram, drawn in a schematic editor"><img src="sheets/FREDDIE_TIMING.png" width="560" height="321" alt="FREDDIE: Timing diagram, drawn in a schematic editor" loading="lazy"><span>Timing diagram, drawn in a schematic editor</span></a></li>
+</ul></section>
+<section><h2 id="tia-maria">TIA-MARIA</h2><p>An unreleased 1984 chip that was to combine MARIA with the TIA and the 6532.</p><ul class="sheets">
+<li><a class="sheet" href="sheets/TIA_MARIA_1.svg" data-title="TIA-MARIA: Sheet 1 of 6"><img src="sheets/TIA_MARIA_1.png" width="560" height="360" alt="TIA-MARIA: Sheet 1 of 6" loading="lazy"><span>Sheet 1 of 6</span></a></li>
+<li><a class="sheet" href="sheets/TIA_MARIA_2.svg" data-title="TIA-MARIA: Sheet 2 of 6"><img src="sheets/TIA_MARIA_2.png" width="560" height="360" alt="TIA-MARIA: Sheet 2 of 6" loading="lazy"><span>Sheet 2 of 6</span></a></li>
+<li><a class="sheet" href="sheets/TIA_MARIA_3.svg" data-title="TIA-MARIA: Sheet 3 of 6"><img src="sheets/TIA_MARIA_3.png" width="560" height="360" alt="TIA-MARIA: Sheet 3 of 6" loading="lazy"><span>Sheet 3 of 6</span></a></li>
+<li><a class="sheet" href="sheets/TIA_MARIA_4.svg" data-title="TIA-MARIA: Sheet 4 of 6"><img src="sheets/TIA_MARIA_4.png" width="560" height="360" alt="TIA-MARIA: Sheet 4 of 6" loading="lazy"><span>Sheet 4 of 6</span></a></li>
+<li><a class="sheet" href="sheets/TIA_MARIA_5.svg" data-title="TIA-MARIA: Sheet 5 of 6"><img src="sheets/TIA_MARIA_5.png" width="560" height="360" alt="TIA-MARIA: Sheet 5 of 6" loading="lazy"><span>Sheet 5 of 6</span></a></li>
+<li><a class="sheet" href="sheets/TIA_MARIA_6.svg" data-title="TIA-MARIA: Sheet 6 of 6"><img src="sheets/TIA_MARIA_6.png" width="560" height="360" alt="TIA-MARIA: Sheet 6 of 6" loading="lazy"><span>Sheet 6 of 6</span></a></li>
+<li><a class="sheet" href="sheets/TIMING_1.svg" data-title="TIA-MARIA: Timing generator"><img src="sheets/TIMING_1.png" width="560" height="360" alt="TIA-MARIA: Timing generator" loading="lazy"><span>Timing generator</span></a></li>
+</ul></section>
+
+</main>
+<footer>
+<div class="turn"><a rel="prev" href="10-unexplored.html"><small>Previous sheet</small>What is left on the disks</a><a rel="next" href="about.html"><small>Next sheet</small>About</a></div>
+<div class="titleblock">
+<div class="notes"><small>Notes</small>Drawings © Atari. Workstation software © Daisy Systems. Shown for historical interest;
+rights remain with their present owners. <a href="about.html#copyright">More</a></div>
+<div><small>Author</small>Mike Walden</div>
+<div><small>Sheet</small>12 of 13</div>
+</div>
+</footer>
+</div>
+</body>
+</html>

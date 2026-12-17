@@ -1,0 +1,1 @@
+'TIMER ERROR -256:''TIMER ERROR -257: failed to set signal handler ''TIMER ERROR -258: failed to set high priority ''TIMER ERROR -259: failed to set/create event flag ''TIMER ERROR -260: failed to update GLOBAL catalog ''TIMER ERROR -261: falied to set up message handling '

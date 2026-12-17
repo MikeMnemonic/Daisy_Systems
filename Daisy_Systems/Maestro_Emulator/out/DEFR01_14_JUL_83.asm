@@ -1,0 +1,41 @@
+
+DEFR01_14_JUL_83_0002:
+  0158:0002  PUSH DS
+  0158:0003  MOV DS,word ptr CS:[0x0]
+  0158:0008  PUSH BP
+  0158:0009  MOV BP,SP
+  0158:000b  SUB SP,0x8
+  0158:000e  LES BX,[BP + 0xa]
+  0158:0011  LES AX,ES:[BX + 0x7]
+  0158:0015  MOV word ptr [BP + -0x8],AX
+  0158:0018  MOV word ptr [BP + -0x6],ES
+  0158:001b  MOV DI,ES
+  0158:001d  OR DI,AX
+  0158:001f  JNZ 0x0158:0048
+  0158:0021  LES BX,[BP + 0xe]
+  0158:0024  PUSH ES
+  0158:0025  PUSH BX
+  0158:0026  PUSH word ptr [BP + 0x8]
+  0158:0029  CALLF 0x00fa:0002
+  0158:002e  MOV word ptr [BP + -0x4],BX
+  0158:0031  MOV word ptr [BP + -0x2],ES
+  0158:0034  MOV AX,word ptr ES:[BX + 0x2]
+  0158:0038  LES SI,[BP + 0xa]
+  0158:003b  MOV word ptr ES:[SI + 0x1b],AX
+  0158:003f  PUSH ES
+  0158:0040  LES BX,[BP + -0x4]
+  0158:0043  MOV AX,word ptr ES:[BX]
+  0158:0046  JMP 0x0158:005e
+  0158:0048  LES BX,[BP + -0x8]
+  0158:004b  MOV AX,word ptr ES:[BX + 0xe]
+  0158:004f  LES SI,[BP + 0xa]
+  0158:0052  MOV word ptr ES:[SI + 0x1b],AX
+  0158:0056  PUSH ES
+  0158:0057  LES BX,[BP + -0x8]
+  0158:005a  MOV AX,word ptr ES:[BX + 0xc]
+  0158:005e  POP ES
+  0158:005f  MOV word ptr ES:[SI + 0x1d],AX
+  0158:0063  MOV SP,BP
+  0158:0065  POP BP
+  0158:0066  POP DS
+  0158:0067  RETF 0xa

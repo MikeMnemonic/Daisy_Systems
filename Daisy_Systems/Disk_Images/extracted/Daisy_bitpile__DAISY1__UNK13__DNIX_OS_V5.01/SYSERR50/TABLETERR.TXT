@@ -1,0 +1,1 @@
+'ERR_83 TABLET ON/OFF ERROR FILE         12456789 123456789 123456789 123456789''TABLET: SYNTAX IN COMMAND LINE : CORRECT USAGE -- TABLET (ON|OFF)           "1"''TABLET: CMD GET OPTION ERROR                                                "2"''TABLET: ERROR IN THE OPERATING SYSTEM                                       "3"'

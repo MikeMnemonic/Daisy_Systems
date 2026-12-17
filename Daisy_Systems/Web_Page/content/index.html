@@ -1,0 +1,62 @@
+Five Atari chip drawings from 1985 that nothing could open, and how reading them led to running the workstation that drew them.
+<h1>To read five Atari drawings, I brought back the workstation that drew them</h1>
+<p class="lead">In 1985 Atari's engineers saved the schematics of an unreleased sound chip on a Daisy Logician, a design workstation that has all but vanished. I knew of nothing that could open the files. So I worked out the format, then took apart the program that wrote it, and ended up running that program, its logic simulator and its operating system's command prompt on a PC.</p>
+[[ded_top_sheet.png | A schematic in green, red and magenta lines on black: the blocks of Atari's AMY sound chip, with data pins down the left and sample outputs down the right | The top sheet of Atari's AMY chip, drawn by Daisy's own schematic editor from 1985, running in my emulator. The sheet was last saved on 16 May 1985. | wide]]
+<p>This page is the short version. Each part leads to a chapter with the details.</p>
+<div class="aside"><h3>Do you have Daisy disks or drawings?</h3>
+<p>Several floppies and most of the AMY schematics are still missing. If you have anything from a Daisy workstation, <a href="10-unexplored.html#help">please get in touch</a>.</p></div>
+
+<div class="steps">
+<section class="step"><div><h2><a href="1-unopenable.html">1. The files nobody could open</a></h2>
+<p>In 2005 somebody tried a commercial file viewer on one of the drawings and saved the result as a CAD file. It holds 2,854 neat line segments. Plotted, they spell out the viewer's error message.</p>
+<p><a href="1-unopenable.html">What AMY was, and what was wrong with the files</a></p></div>
+[[autovue_2005.png | A blank page with the words Unsupported File Format | The 2005 conversion, plotted. | paper]]</section>
+
+<section class="step"><div><h2><a href="2-format.html">2. Cracking the format</a></h2>
+<p>The only evidence was the bytes. Wires came first, because a wire has to end somewhere: if every decoded line stops exactly where its end marker says it should, the guess is right.</p>
+<p><a href="2-format.html">One wire, byte by byte</a></p></div>
+[[amy_top_sheet.png | The same schematic drawn in black and red on white | The same sheet, drawn by my decoder without any Daisy software. | paper]]</section>
+
+<section class="step"><div><h2><a href="3-symbols.html">3. The missing symbols</a></h2>
+<p>The gates are not stored as shapes but as codes for tiles in a font. Daisy's own font turned every gate to noise. The right one was Atari's, and it had been in the archive all along.</p>
+<p><a href="3-symbols.html">Watch the gates come into focus</a></p></div>
+[[stage3_stock_font.png | Logic gates drawn as broken, scattered blocks | Right tiles, wrong font. | paper]]</section>
+
+<section class="step"><div><h2><a href="4-program.html">4. Reading the program</a></h2>
+<p>Bitsavers holds floppies of Daisy's software. One of them had the schematic editor, DED, still carrying the names of its 260 source modules. Its error messages told me what its code was trying to do.</p>
+<p><a href="4-program.html">A 1985 program, taken apart</a></p></div>
+<div><pre><b>; a slip: the second line was
+; surely meant for BX+1Eh</b>
+0051:07d4  MOV ES:[BX+1Ch],AX
+0051:07db  MOV ES:[BX+1Ch],AX</pre></div></section>
+
+<section class="step"><div><h2><a href="5-emulator.html">5. A Logician in Python</a></h2>
+<p>DED asks its operating system for everything through one interrupt, and uses 105 different calls. Answer those and it runs. Before long it drew the Atari sheet on its own screen.</p>
+<p><a href="5-emulator.html">How it works, with a film of DED drawing</a></p></div>
+[[ded_window.png | The editor's window with a menu of commands below the drawing and a list of keys beside it | DED with its menu open. | ]]</section>
+
+<section class="step"><div><h2><a href="6-toolchain.html">6. The rest of the toolchain</a></h2>
+<p>With the calls in place, 14 other programs on the floppies ran too, from the netlist extractor to the logic simulator. Daisy's demonstration processor fetches its program and counts.</p>
+<p><a href="6-toolchain.html">From a drawing to waveforms</a></p></div>
+[[dls_micro.png | Logic waveforms in red on black, with bus values in hexadecimal | A simulated 8-bit processor of 1,411 gates. | ]]</section>
+
+<section class="step"><div><h2><a href="7-maestro.html">7. The Maestro prompt</a></h2>
+<p>Next came the command shell of Maestro, Daisy's operating system. Log in, look through the floppies, edit a file, start the simulator: all in Daisy's own code.</p>
+<p><a href="7-maestro.html">A session at <code>CMD&gt;</code></a></p></div>
+[[maestro.png | A green terminal listing files with their sizes and 1985 dates | Maestro II V4.05, listing files dated May 1985. | ]]</section>
+
+<section class="step"><div><h2><a href="8-dnix.html">8. DNIX, Daisy's own Unix</a></h2>
+<p>In 1986 Daisy replaced Maestro with a Unix of its own. The shell runs, pipes and all, and so do ten of the second-generation design tools, DED among them.</p>
+<p><a href="8-dnix.html">A Bourne shell on a chip designer's workstation</a></p></div>
+[[ded_501.png | A flow chart of boxes and diamonds joined by blue wires, under a red title bar | DED 5.01 on DNIX, with the flow chart from one of Daisy's demos. | ]]</section>
+
+<section class="step"><div><h2><a href="9-corrections.html">9. Mistakes and open questions</a></h2>
+<p>For a while I drew the marker at each end of every wire at the wrong end, and the sheets looked fine. What gave that away, and what I still don't know, is on this sheet.</p></div>
+<div><h2><a href="10-unexplored.html">10. What is left on the disks</a></h2>
+<p>Older simulators, a timing verifier, diagnostics for the hardware and a list of what is missing. If you have a box of Daisy floppies, this is the sheet to read.</p></div></section>
+
+<section class="step"><div><h2><a href="gallery.html">Drawing gallery</a></h2>
+<p>All five AMY sheets, with the schematics of MARIA, the Atari 7800's graphics chip, and FREDDIE, the memory controller of the XL and XE computers. Every one can be zoomed until you can read the pin names.</p></div>
+<div><h2><a href="about.html">About this project</a></h2>
+<p>How it went, how the results were checked, the tools, sources and copyright.</p></div></section>
+</div>

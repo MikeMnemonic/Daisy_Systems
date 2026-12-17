@@ -1,0 +1,21 @@
+{
+"0": "ERR_53: 123456789 123456789 123456789 123456789 123456789 123456789",
+"1": "SIFT: ERROR 1: Can't open file.",
+"2": "SIFT: ERROR 2: Can't close file.",
+"3": "SIFT: ERROR 3: Can't read file.",
+"4": "SIFT: ERROR 4: Can't echo file.",
+"5": "SIFT: ERROR 5: Last logical line was too long.",
+"6": "SIFT: ERROR 6: Last token had more than 255 characters.",
+"7": "SIFT: ERROR 7: Invalid integer syntax.",
+"8": "SIFT: ERROR 8: No more tokens.",
+"9": "SIFT: ERROR 9: Reached unexpected end of file.",
+"10": "SIFT: ERROR 10: Expected a key word token.",
+"11": "SIFT: ERROR 11: Expected a special character token.",
+"12": "SIFT: ERROR 12: Expected an alphanumeric token.",
+"13": "SIFT: ERROR 13: Expected a file name.",
+"14": "SIFT: ERROR 14: Expected a quoted (\") string.",
+"15": "SIFT: ERROR 15: Expected end of line.",
+"16": "SIFT: ERROR 16: Expected an integer value.",
+"17": "SIFT: ERROR 17: Expected an unsigned number.",
+"18": "SIFT: ERROR 18:"
+}

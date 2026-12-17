@@ -1,0 +1,13 @@
+{
+"0": "UTF:",
+"1": "UTF: Can't allocate temporary file AFTs.",
+"2": "UTF: Can't open temporary files.",
+"3": "UTF: Can't terminate file work area.",
+"4": "UTF: Can't deallocate temporary file AFTs.",
+"5": "UTF: Can't read file.",
+"6": "UTF: Reached unexpected end of file.",
+"7": "UTF: Can't write file.",
+"8": "UTF: Can't add to file.",
+"9": "UTF: Can't truncate file.",
+"10": "UTF: Can't close file."
+}

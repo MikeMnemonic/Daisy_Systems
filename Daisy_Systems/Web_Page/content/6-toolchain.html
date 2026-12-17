@@ -1,0 +1,33 @@
+Daisy's netlist tools and logic simulator running again, with a check against output Daisy shipped in 1985.
+<h1>The rest of the toolchain</h1>
+<p class="lead">A schematic editor was only the front door. What Daisy sold was the chain behind it: draw a circuit, extract it, simulate it, test it. Much of that chain was on the floppies too.</p>
+
+<h2>From drawing to waveforms</h2>
+<p>Each program reads the last one's files. With DED's system calls in place, the others needed fewer new ones each time.</p>
+<div class="scroll"><table>
+<tr><th>Program</th><th>What it does</th></tr>
+<tr><td>CED</td><td>Draws the component symbols that DED places</td></tr>
+<tr><td>DANCE</td><td>Reads a sheet and writes down what is connected to what</td></tr>
+<tr><td>DRINK</td><td>Links the sheets of a design together</td></tr>
+<tr><td>SPARC</td><td>Compiles the simulator's library of parts</td></tr>
+<tr><td>SIFT</td><td>Turns the linked design into simulator gates</td></tr>
+<tr><td>SOM</td><td>Adds input waveforms and starting values</td></tr>
+<tr><td>DLS</td><td>The logic simulator, with a display like a logic analyser's</td></tr>
+<tr><td>FIG, FSMC, MINI</td><td>Turn a drawn state diagram into a programmable logic array</td></tr>
+<tr><td>PALVLA</td><td>Assembles equations for PAL chips</td></tr>
+<tr><td>DTA</td><td>Works out how hard each signal is to test</td></tr>
+<tr><td>TIN and TCAL demos</td><td>Make tester programs, and calculate delays</td></tr>
+</table></div>
+<p>Yes, engineers in 1985 typed DANCE and then DRINK.</p>
+
+<h2>A processor inside the workstation</h2>
+<p>Daisy supplied a demonstration: a small 8-bit processor, drawn sheet by sheet as an ALU, control logic, RAM, ROM, timer and ports. Daisy's own script takes it through the whole chain.</p>
+[[dls_micro.png | Waveforms of fifteen signals over time 0 to 9300, buses labelled with hexadecimal values | The DLS display. Along <code>RADR</code> the processor steps through addresses 001 to 009, then loops to 003. <code>IR_INP</code> shows the bytes it fetches, and the accumulator, <code>ACC</code>, counts F0, F1, F2, F3. | wide]]
+<p>The bytes it fetches are <code>1B F0 1C F8 20 07 14 05 03</code>. They are the contents of the demonstration's ROM file, in order. So a modern PC is running a 1985 simulator, which is simulating a processor, which is running a program.</p>
+
+<h2>Does it give the right answers?</h2>
+<p>This was the question that mattered, and for most programs there is nothing to compare with. One demonstration is an exception. Its folder on the floppy holds a results file, <code>DLS.OUT</code>, apparently left over from when Daisy made it.</p>
+<p>I ran the demonstration and compared. <strong>All 211 rows match</strong>, for 28 signals at every time step, including the floating and undefined states. Only the headings that name the signals differ. Daisy's file calls some signals by another of their names, perhaps because an earlier release wrote it.</p>
+
+<h2>One bug I did have to fix</h2>
+<p>SOM kept complaining about a signal name that was perfectly good. In one case its search reads 64 KB past the start of a table, well outside it, and acts on whatever it finds there. In my emulator it finds zeros and turns the wrong way. The emulator repairs that comparison in memory. It is the only such repair made without being asked for.</p>

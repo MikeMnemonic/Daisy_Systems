@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mistakes and open questions · Reviving the Daisy Logician</title>
+<meta name="description" content="What I got wrong while decoding the Daisy files, how it was found, and what is still unknown.">
+<meta property="og:title" content="Mistakes and open questions">
+<meta property="og:description" content="What I got wrong while decoding the Daisy files, how it was found, and what is still unknown.">
+<meta property="og:image" content="img/card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body class="chapter">
+<a class="skip" href="#main">Skip to the text</a>
+<div class="sheetframe">
+<nav class="index" aria-label="Sheets"><details open><summary>Sheets</summary><ol><li><a href="index.html"><b></b>Start</a></li><li><a href="1-unopenable.html"><b>1</b>The files nobody could open</a></li><li><a href="2-format.html"><b>2</b>Cracking the format</a></li><li><a href="3-symbols.html"><b>3</b>The missing symbols</a></li><li><a href="4-program.html"><b>4</b>Reading the program</a></li><li><a href="5-emulator.html"><b>5</b>A Logician in Python</a></li><li><a href="6-toolchain.html"><b>6</b>The rest of the toolchain</a></li><li><a href="7-maestro.html"><b>7</b>The Maestro prompt</a></li><li><a href="8-dnix.html"><b>8</b>DNIX, Daisy's Unix</a></li><li><a href="9-corrections.html" aria-current=page><b>9</b>Mistakes and open questions</a></li><li><a href="10-unexplored.html"><b>10</b>What is left on the disks</a></li><li><a href="gallery.html"><b></b>Drawing gallery</a></li><li><a href="about.html"><b></b>About</a></li></ol></details></nav>
+<main id="main">
+<h1>Mistakes and open questions</h1>
+<p class="lead">A page like this makes the work look like a straight line. The notes kept along the way say otherwise. These are the errors I learned most from.</p>
+
+<h2>Wrong, and it looked right</h2>
+<h3>Every wire had its ends swapped</h3>
+<p>A wire stores a small marker for each end: a dot, an arrow or a plain piece of line. The decoder read the list one step out and paired each marker with the other end's position. Since most ends are plain, the sheets looked fine. One thing nagged: 17% of the plain ends seemed to lie across their wire instead of along it. DED's own code showed why.</p>
+<h3>Ghosts on the drawings</h3>
+<p>Early on, the decoder simply searched each file for anything shaped like a record. But DED doesn't erase things. It marks the space as free and leaves the old contents there. I had been drawing deleted work on top of the finished sheets: across 141 drawings, 6,159 wires, 1,427 parts and 6,391 pieces of text that their designers had thrown away or replaced.</p>
+<h3>Scrambled floppies</h3>
+<p>The first version of the disk reader took each file to be in one piece. In 176 files it quietly included a block of disk housekeeping in the middle. A later version stopped reading a directory at the first lower-case name. The second fault came out only when every block on every disk was audited, which should have been done first.</p>
+<h3>Touching letters</h3>
+<p>The simulator's lettering looked cramped. I noticed it in the test pictures: the letters were touching, as if a column of pixels were missing. It was. This display shows text eight pixels wide and graphics seven.</p>
+
+<h2>Wrong, and it said so</h2>
+<p>Other mistakes were kinder and simply hung the program: the damaged drawings, the sixteen-byte gap, a command parser waiting for a table that nobody had built.</p>
+
+<h2>What I still don't know</h2>
+<ul>
+<li><strong>How it felt.</strong> The blinking rate, the key repeat and the speed of drawing are guesses. I have nothing to compare them with.</li>
+<li><strong>The colours in reverse video.</strong> Maestro leaves those to the display, so I show each colour's opposite.</li>
+<li><strong>Whether the rest of the results are right.</strong> One simulation has been checked against Daisy's own output. For the others there is nothing to check against.</li>
+<li><strong>One field in the oldest drawings,</strong> which Daisy's 1985 software only clears. The release that wrote it is not on the disks I have.</li>
+<li><strong>The rest of AMY.</strong> The top sheet shows eight blocks. The tapes hold the detailed sheets of only one of them, the exponential ROM. The title blocks count 52 sheets in all; I have five.</li>
+</ul>
+<div class="aside"><h3>Can you help?</h3>
+<p>If you used a Logician, or have a manual, a photograph of its screen, a keyboard, a disk or a drawing made on one, it would settle several of these. <a href="10-unexplored.html#help">What I am looking for, and how to reach me</a>.</p></div>
+
+</main>
+<footer>
+<div class="turn"><a rel="prev" href="8-dnix.html"><small>Previous sheet</small>DNIX, Daisy's Unix</a><a rel="next" href="10-unexplored.html"><small>Next sheet</small>What is left on the disks</a></div>
+<div class="titleblock">
+<div class="notes"><small>Notes</small>Drawings © Atari. Workstation software © Daisy Systems. Shown for historical interest;
+rights remain with their present owners. <a href="about.html#copyright">More</a></div>
+<div><small>Author</small>Mike Walden</div>
+<div><small>Sheet</small>10 of 13</div>
+</div>
+</footer>
+</div>
+</body>
+</html>

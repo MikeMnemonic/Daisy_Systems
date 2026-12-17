@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reviving the Daisy Logician</title>
+<meta name="description" content="Five Atari chip drawings from 1985 that nothing could open, and how reading them led to running the workstation that drew them.">
+<meta property="og:title" content="Reviving the Daisy Logician">
+<meta property="og:description" content="Five Atari chip drawings from 1985 that nothing could open, and how reading them led to running the workstation that drew them.">
+<meta property="og:image" content="img/card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body class="home">
+<a class="skip" href="#main">Skip to the text</a>
+<div class="sheetframe">
+<nav class="index" aria-label="Sheets"><details open><summary>Sheets</summary><ol><li><a href="index.html" aria-current=page><b></b>Start</a></li><li><a href="1-unopenable.html"><b>1</b>The files nobody could open</a></li><li><a href="2-format.html"><b>2</b>Cracking the format</a></li><li><a href="3-symbols.html"><b>3</b>The missing symbols</a></li><li><a href="4-program.html"><b>4</b>Reading the program</a></li><li><a href="5-emulator.html"><b>5</b>A Logician in Python</a></li><li><a href="6-toolchain.html"><b>6</b>The rest of the toolchain</a></li><li><a href="7-maestro.html"><b>7</b>The Maestro prompt</a></li><li><a href="8-dnix.html"><b>8</b>DNIX, Daisy's Unix</a></li><li><a href="9-corrections.html"><b>9</b>Mistakes and open questions</a></li><li><a href="10-unexplored.html"><b>10</b>What is left on the disks</a></li><li><a href="gallery.html"><b></b>Drawing gallery</a></li><li><a href="about.html"><b></b>About</a></li></ol></details></nav>
+<main id="main">
+<h1>To read five Atari drawings, I brought back the workstation that drew them</h1>
+<p class="lead">In 1985 Atari's engineers saved the schematics of an unreleased sound chip on a Daisy Logician, a design workstation that has all but vanished. I knew of nothing that could open the files. So I worked out the format, then took apart the program that wrote it, and ended up running that program, its logic simulator and its operating system's command prompt on a PC.</p>
+<figure class="plate wide"><a href="img/ded_top_sheet.png"><img src="img/ded_top_sheet.png" width="1620" height="1056" alt="A schematic in green, red and magenta lines on black: the blocks of Atari&#x27;s AMY sound chip, with data pins down the left and sample outputs down the right" loading="lazy"></a><figcaption>The top sheet of Atari's AMY chip, drawn by Daisy's own schematic editor from 1985, running in my emulator. The sheet was last saved on 16 May 1985.</figcaption></figure>
+<p>This page is the short version. Each part leads to a chapter with the details.</p>
+<div class="aside"><h3>Do you have Daisy disks or drawings?</h3>
+<p>Several floppies and most of the AMY schematics are still missing. If you have anything from a Daisy workstation, <a href="10-unexplored.html#help">please get in touch</a>.</p></div>
+
+<div class="steps">
+<section class="step"><div><h2><a href="1-unopenable.html">1. The files nobody could open</a></h2>
+<p>In 2005 somebody tried a commercial file viewer on one of the drawings and saved the result as a CAD file. It holds 2,854 neat line segments. Plotted, they spell out the viewer's error message.</p>
+<p><a href="1-unopenable.html">What AMY was, and what was wrong with the files</a></p></div>
+<figure class="plate paper"><a href="img/autovue_2005.png"><img src="img/autovue_2005.png" width="640" height="330" alt="A blank page with the words Unsupported File Format" loading="lazy"></a><figcaption>The 2005 conversion, plotted.</figcaption></figure></section>
+
+<section class="step"><div><h2><a href="2-format.html">2. Cracking the format</a></h2>
+<p>The only evidence was the bytes. Wires came first, because a wire has to end somewhere: if every decoded line stops exactly where its end marker says it should, the guess is right.</p>
+<p><a href="2-format.html">One wire, byte by byte</a></p></div>
+<figure class="plate paper"><a href="img/amy_top_sheet.png"><img src="img/amy_top_sheet.png" width="1952" height="1256" alt="The same schematic drawn in black and red on white" loading="lazy"></a><figcaption>The same sheet, drawn by my decoder without any Daisy software.</figcaption></figure></section>
+
+<section class="step"><div><h2><a href="3-symbols.html">3. The missing symbols</a></h2>
+<p>The gates are not stored as shapes but as codes for tiles in a font. Daisy's own font turned every gate to noise. The right one was Atari's, and it had been in the archive all along.</p>
+<p><a href="3-symbols.html">Watch the gates come into focus</a></p></div>
+<figure class="plate paper"><a href="img/stage3_stock_font.png"><img src="img/stage3_stock_font.png" width="1260" height="757" alt="Logic gates drawn as broken, scattered blocks" loading="lazy"></a><figcaption>Right tiles, wrong font.</figcaption></figure></section>
+
+<section class="step"><div><h2><a href="4-program.html">4. Reading the program</a></h2>
+<p>Bitsavers holds floppies of Daisy's software. One of them had the schematic editor, DED, still carrying the names of its 260 source modules. Its error messages told me what its code was trying to do.</p>
+<p><a href="4-program.html">A 1985 program, taken apart</a></p></div>
+<div><pre><b>; a slip: the second line was
+; surely meant for BX+1Eh</b>
+0051:07d4  MOV ES:[BX+1Ch],AX
+0051:07db  MOV ES:[BX+1Ch],AX</pre></div></section>
+
+<section class="step"><div><h2><a href="5-emulator.html">5. A Logician in Python</a></h2>
+<p>DED asks its operating system for everything through one interrupt, and uses 105 different calls. Answer those and it runs. Before long it drew the Atari sheet on its own screen.</p>
+<p><a href="5-emulator.html">How it works, with a film of DED drawing</a></p></div>
+<figure class="plate "><a href="img/ded_window.png"><img src="img/ded_window.png" width="1259" height="835" alt="The editor&#x27;s window with a menu of commands below the drawing and a list of keys beside it" loading="lazy"></a><figcaption>DED with its menu open.</figcaption></figure></section>
+
+<section class="step"><div><h2><a href="6-toolchain.html">6. The rest of the toolchain</a></h2>
+<p>With the calls in place, 14 other programs on the floppies ran too, from the netlist extractor to the logic simulator. Daisy's demonstration processor fetches its program and counts.</p>
+<p><a href="6-toolchain.html">From a drawing to waveforms</a></p></div>
+<figure class="plate "><a href="img/dls_micro.png"><img src="img/dls_micro.png" width="1760" height="1030" alt="Logic waveforms in red on black, with bus values in hexadecimal" loading="lazy"></a><figcaption>A simulated 8-bit processor of 1,411 gates.</figcaption></figure></section>
+
+<section class="step"><div><h2><a href="7-maestro.html">7. The Maestro prompt</a></h2>
+<p>Next came the command shell of Maestro, Daisy's operating system. Log in, look through the floppies, edit a file, start the simulator: all in Daisy's own code.</p>
+<p><a href="7-maestro.html">A session at <code>CMD&gt;</code></a></p></div>
+<figure class="plate "><a href="img/maestro.png"><img src="img/maestro.png" width="1161" height="808" alt="A green terminal listing files with their sizes and 1985 dates" loading="lazy"></a><figcaption>Maestro II V4.05, listing files dated May 1985.</figcaption></figure></section>
+
+<section class="step"><div><h2><a href="8-dnix.html">8. DNIX, Daisy's own Unix</a></h2>
+<p>In 1986 Daisy replaced Maestro with a Unix of its own. The shell runs, pipes and all, and so do ten of the second-generation design tools, DED among them.</p>
+<p><a href="8-dnix.html">A Bourne shell on a chip designer's workstation</a></p></div>
+<figure class="plate "><a href="img/ded_501.png"><img src="img/ded_501.png" width="1001" height="798" alt="A flow chart of boxes and diamonds joined by blue wires, under a red title bar" loading="lazy"></a><figcaption>DED 5.01 on DNIX, with the flow chart from one of Daisy's demos.</figcaption></figure></section>
+
+<section class="step"><div><h2><a href="9-corrections.html">9. Mistakes and open questions</a></h2>
+<p>For a while I drew the marker at each end of every wire at the wrong end, and the sheets looked fine. What gave that away, and what I still don't know, is on this sheet.</p></div>
+<div><h2><a href="10-unexplored.html">10. What is left on the disks</a></h2>
+<p>Older simulators, a timing verifier, diagnostics for the hardware and a list of what is missing. If you have a box of Daisy floppies, this is the sheet to read.</p></div></section>
+
+<section class="step"><div><h2><a href="gallery.html">Drawing gallery</a></h2>
+<p>All five AMY sheets, with the schematics of MARIA, the Atari 7800's graphics chip, and FREDDIE, the memory controller of the XL and XE computers. Every one can be zoomed until you can read the pin names.</p></div>
+<div><h2><a href="about.html">About this project</a></h2>
+<p>How it went, how the results were checked, the tools, sources and copyright.</p></div></section>
+</div>
+
+</main>
+<footer>
+<div class="turn"><span></span><a rel="next" href="1-unopenable.html"><small>Next sheet</small>The files nobody could open</a></div>
+<div class="titleblock">
+<div class="notes"><small>Notes</small>Drawings © Atari. Workstation software © Daisy Systems. Shown for historical interest;
+rights remain with their present owners. <a href="about.html#copyright">More</a></div>
+<div><small>Author</small>Mike Walden</div>
+<div><small>Sheet</small>1 of 13</div>
+</div>
+</footer>
+</div>
+</body>
+</html>

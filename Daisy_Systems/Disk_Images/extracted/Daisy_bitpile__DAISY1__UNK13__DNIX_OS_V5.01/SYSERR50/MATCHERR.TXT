@@ -1,0 +1,1 @@
+'MATCH: Unable to allocate memory buffers''MATCH: Unable to open file(s)''MATCH: Unable to compare files'

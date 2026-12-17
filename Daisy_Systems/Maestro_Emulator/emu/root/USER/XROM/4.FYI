@@ -1,0 +1,16 @@
+Pin and parameter information for the block named XBLK17:
+
+ PIN  ORIENT NUMBER  PIN      ATTRIB    WIDTH   PIN
+                     TYPE                       NAME
+_____________________________________________________
+  0    up     1    wire        input      1     D               
+  1    down   1    wire       output      1     QN              
+  2    left   1    wire        input      1     C               
+  3    left   1    wire        input      1     CN              
+
+PARAMETER  PIN      PIN                VALUE
+NAME      NUMBER    NAME
+________________________________________________
+LREF        ---    -----               DLN
+CTL         ---    -----               N
+

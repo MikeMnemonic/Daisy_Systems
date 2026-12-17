@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The files nobody could open · Reviving the Daisy Logician</title>
+<meta name="description" content="What Atari&#x27;s AMY sound chip was, where its drawings survived, and why no program could open them.">
+<meta property="og:title" content="The files nobody could open">
+<meta property="og:description" content="What Atari&#x27;s AMY sound chip was, where its drawings survived, and why no program could open them.">
+<meta property="og:image" content="img/card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body class="chapter">
+<a class="skip" href="#main">Skip to the text</a>
+<div class="sheetframe">
+<nav class="index" aria-label="Sheets"><details open><summary>Sheets</summary><ol><li><a href="index.html"><b></b>Start</a></li><li><a href="1-unopenable.html" aria-current=page><b>1</b>The files nobody could open</a></li><li><a href="2-format.html"><b>2</b>Cracking the format</a></li><li><a href="3-symbols.html"><b>3</b>The missing symbols</a></li><li><a href="4-program.html"><b>4</b>Reading the program</a></li><li><a href="5-emulator.html"><b>5</b>A Logician in Python</a></li><li><a href="6-toolchain.html"><b>6</b>The rest of the toolchain</a></li><li><a href="7-maestro.html"><b>7</b>The Maestro prompt</a></li><li><a href="8-dnix.html"><b>8</b>DNIX, Daisy's Unix</a></li><li><a href="9-corrections.html"><b>9</b>Mistakes and open questions</a></li><li><a href="10-unexplored.html"><b>10</b>What is left on the disks</a></li><li><a href="gallery.html"><b></b>Drawing gallery</a></li><li><a href="about.html"><b></b>About</a></li></ol></details></nav>
+<main id="main">
+<h1>The files nobody could open</h1>
+<p class="lead">AMY was a sound chip that Atari designed between 1983 and 1985 and never sold. Its design files survived on backup tapes. The schematics were among them, in a format that belonged to a computer that had all but vanished.</p>
+
+<h2>The chip</h2>
+<p>AMY built sounds by adding sine waves: 64 oscillators on one chip, steered by smooth ramps of pitch and loudness instead of long lists of samples. It began as a research project at Atari in 1983. It was announced in one product, the 65XEM computer, which was shown in January 1985 and never went on sale. <a href="https://en.wikipedia.org/wiki/Atari_AMY">Wikipedia</a> and the <a href="https://atarimuseum.ctrl-alt-rees.com/computers/8bits/xe/xe_protos/65xem.html">Atari Museum's page on the 65XEM</a> tell that story.</p>
+<figure class="plate wide"><a href="img/die.jpg"><img src="img/die.jpg" width="2000" height="1432" alt="A chip layout with large regular memory arrays on the left and dense logic elsewhere, edged with bond pads" loading="lazy"></a><figcaption>The AMY layout of 14 September 1984, coloured to look like a photograph. It is drawn from the mask data on the tapes, about 144,000 polygons. The die measured about 6.8 by 4.9 mm.</figcaption></figure>
+<p>The tapes are backups of Atari's VAX computers. They hold netlists, simulation runs, the mask layout and a production test program, nearly all of it readable with some work. The exception was five files whose names ended in <code>.DWG</code>: the schematics.</p>
+
+<h2>The computer</h2>
+<p>These had nothing to do with AutoCAD. They came from a Logician, made by <a href="https://en.wikipedia.org/wiki/Daisy_Systems">Daisy Systems</a> of California. Daisy was one of the first companies to sell engineers a workstation for drawing and simulating circuits. The company did not last, and its file formats went with it. I know of no other program that reads them.</p>
+<p>Somebody had tried. Beside the drawings is a DXF file dated 17 February 2005, made by the viewer AutoVue. It looks promising, with thousands of lines in it. Plot them and you get this:</p>
+<figure class="plate paper narrow"><a href="img/autovue_2005.png"><img src="img/autovue_2005.png" width="640" height="330" alt="A blank page with the words Unsupported File Format" loading="lazy"></a><figcaption>All 2,854 line segments of the 2005 conversion (the empty lower part of the page is cropped).</figcaption></figure>
+
+<h2>The damage</h2>
+<p>The files had a second problem. At some point each had been copied between computers as if it were text, and the software had helpfully ended every "line". Here are 30 bytes of the AMY top sheet. They are a run of 16-bit numbers, each one higher than the last, until something gets in the way:</p>
+<div class="bytes"><code class="hex">6e 00 &nbsp;6f 00 &nbsp;70 00 &nbsp;71 00 &nbsp;72 00 &nbsp;73 00 &nbsp;74 00 &nbsp;<span class="bad">0d 0a</span> &nbsp;75 00 &nbsp;76 00 &nbsp;77 00 &nbsp;78 00 &nbsp;79 00 &nbsp;7a 00 &nbsp;7b 00</code></div>
+<p><code>0D 0A</code> is carriage return and line feed. The pair turns up after every 124 bytes without exception, 282 times in this file. Nothing else had been touched, so taking the pairs out restores the original exactly.</p>
+<p>It is a small thing, but it means that no reader, not even Daisy's own, could have opened these copies. Much later I tried it. Fed a damaged file, Daisy's editor goes into an endless loop.</p>
+
+</main>
+<footer>
+<div class="turn"><a rel="prev" href="index.html"><small>Previous sheet</small>Start</a><a rel="next" href="2-format.html"><small>Next sheet</small>Cracking the format</a></div>
+<div class="titleblock">
+<div class="notes"><small>Notes</small>Drawings © Atari. Workstation software © Daisy Systems. Shown for historical interest;
+rights remain with their present owners. <a href="about.html#copyright">More</a></div>
+<div><small>Author</small>Mike Walden</div>
+<div><small>Sheet</small>2 of 13</div>
+</div>
+</footer>
+</div>
+</body>
+</html>

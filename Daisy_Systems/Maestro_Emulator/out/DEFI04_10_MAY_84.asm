@@ -1,0 +1,17 @@
+
+DEFI04_10_MAY_84_0002:
+  012a:0002  PUSH DS
+  012a:0003  MOV DS,word ptr CS:[0x0]
+  012a:0008  PUSH BP
+  012a:0009  MOV BP,SP
+  012a:000b  SUB SP,0x12
+  012a:000e  MOV AX,word ptr [BP + 0xe]
+  012a:0011  MOV CX,0x0
+  012a:0014  LES BX,[BP + 0x8]
+  012a:0017  MOV word ptr ES:[BX],CX
+  012a:001a  MOV word ptr ES:[BX + 0x2],AX
+  012a:001e  MOV AX,0x2
+  012a:0021  MOV SP,BP
+  012a:0023  POP BP
+  012a:0024  POP DS
+  012a:0025  RETF 0xc

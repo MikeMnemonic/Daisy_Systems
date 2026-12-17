@@ -1,0 +1,2336 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-3 -3 244 157" width="1952" height="1256">
+<title>AMY: Exponential converter: block diagram</title>
+<rect x="-3" y="-3" width="244" height="157" fill="white"/>
+<style>text{font-family:Consolas,monospace;font-size:2px}</style>
+<rect x="106" y="21" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="126" y="21" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="89" y="61" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="56" y="21" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="116" y="21" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="100" y="61" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="202" y="37" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="36" y="21" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="36" y="106" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="76" y="21" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="202" y="21" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="202" y="53" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="126" y="106" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="136" y="106" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="216" y="106" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="196" y="106" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="176" y="106" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="166" y="106" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="156" y="106" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="96" y="106" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="86" y="106" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="122" y="61" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="159" y="61" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="26" y="39" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="147" y="61" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="16" y="39" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="46" y="21" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="66" y="21" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="86" y="21" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="96" y="21" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="46" y="106" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="111" y="61" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="106" y="106" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="116" y="106" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="146" y="106" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="186" y="106" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="206" y="106" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="26" y="21" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="6" y="21" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="16" y="21" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="36" y="39" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="46" y="39" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="66" y="106" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="89" y="41" width="46" height="11" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="6" y="39" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="6" y="106" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="76" y="106" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="56" y="39" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="66" y="39" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="76" y="39" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="16" y="106" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="26" y="106" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="56" y="106" width="8" height="10" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<rect x="36" y="84" width="150" height="11" fill="#fdf2e9" stroke="#c0392b" stroke-width="0.25"/>
+<use href="#t042b" x="157.5" y="39.5"/>
+<use href="#t061b" x="157.5" y="38.5"/>
+<use href="#t0377" x="156.5" y="37.5"/>
+<use href="#t0613" x="157.5" y="37.5"/>
+<use href="#t0373" x="158.5" y="37.5"/>
+<use href="#t060f" x="156.5" y="36.5"/>
+<use href="#t0402" x="157.5" y="36.5"/>
+<use href="#t060b" x="158.5" y="36.5"/>
+<use href="#t042d" x="157.5" y="35.5"/>
+<use href="#t0316" x="219.5" y="20.5"/>
+<use href="#t0308" x="220.5" y="20.5"/>
+<use href="#t0308" x="221.5" y="20.5"/>
+<use href="#t0436" x="222.5" y="20.5"/>
+<use href="#t042c" x="218.5" y="19.5"/>
+<use href="#t0318" x="219.5" y="19.5"/>
+<use href="#t0438" x="223.5" y="19.5"/>
+<use href="#t0310" x="219.5" y="18.5"/>
+<use href="#t0308" x="220.5" y="18.5"/>
+<use href="#t0308" x="221.5" y="18.5"/>
+<use href="#t0430" x="222.5" y="18.5"/>
+<use href="#t043b" x="169.5" y="131.5"/>
+<use href="#t0437" x="168.5" y="130.5"/>
+<use href="#t0433" x="170.5" y="130.5"/>
+<use href="#t030b" x="168.5" y="129.5"/>
+<use href="#t030b" x="170.5" y="129.5"/>
+<use href="#t030b" x="168.5" y="128.5"/>
+<use href="#t030b" x="170.5" y="128.5"/>
+<use href="#t0317" x="168.5" y="127.5"/>
+<use href="#t031b" x="169.5" y="127.5"/>
+<use href="#t0313" x="170.5" y="127.5"/>
+<use href="#t042d" x="169.5" y="126.5"/>
+<use href="#t043b" x="159.5" y="131.5"/>
+<use href="#t0437" x="158.5" y="130.5"/>
+<use href="#t0433" x="160.5" y="130.5"/>
+<use href="#t030b" x="158.5" y="129.5"/>
+<use href="#t030b" x="160.5" y="129.5"/>
+<use href="#t030b" x="158.5" y="128.5"/>
+<use href="#t030b" x="160.5" y="128.5"/>
+<use href="#t0317" x="158.5" y="127.5"/>
+<use href="#t031b" x="159.5" y="127.5"/>
+<use href="#t0313" x="160.5" y="127.5"/>
+<use href="#t042d" x="159.5" y="126.5"/>
+<use href="#t043b" x="149.5" y="131.5"/>
+<use href="#t0437" x="148.5" y="130.5"/>
+<use href="#t0433" x="150.5" y="130.5"/>
+<use href="#t030b" x="148.5" y="129.5"/>
+<use href="#t030b" x="150.5" y="129.5"/>
+<use href="#t030b" x="148.5" y="128.5"/>
+<use href="#t030b" x="150.5" y="128.5"/>
+<use href="#t0317" x="148.5" y="127.5"/>
+<use href="#t031b" x="149.5" y="127.5"/>
+<use href="#t0313" x="150.5" y="127.5"/>
+<use href="#t042d" x="149.5" y="126.5"/>
+<use href="#t0316" x="219.5" y="16.5"/>
+<use href="#t0308" x="220.5" y="16.5"/>
+<use href="#t0308" x="221.5" y="16.5"/>
+<use href="#t0436" x="222.5" y="16.5"/>
+<use href="#t042c" x="218.5" y="15.5"/>
+<use href="#t0318" x="219.5" y="15.5"/>
+<use href="#t0438" x="223.5" y="15.5"/>
+<use href="#t0310" x="219.5" y="14.5"/>
+<use href="#t0308" x="220.5" y="14.5"/>
+<use href="#t0308" x="221.5" y="14.5"/>
+<use href="#t0430" x="222.5" y="14.5"/>
+<use href="#t043b" x="109.5" y="131.5"/>
+<use href="#t0437" x="108.5" y="130.5"/>
+<use href="#t0433" x="110.5" y="130.5"/>
+<use href="#t030b" x="108.5" y="129.5"/>
+<use href="#t030b" x="110.5" y="129.5"/>
+<use href="#t030b" x="108.5" y="128.5"/>
+<use href="#t030b" x="110.5" y="128.5"/>
+<use href="#t0317" x="108.5" y="127.5"/>
+<use href="#t031b" x="109.5" y="127.5"/>
+<use href="#t0313" x="110.5" y="127.5"/>
+<use href="#t042d" x="109.5" y="126.5"/>
+<use href="#t048e" x="4.5" y="14.5"/>
+<use href="#t0492" x="5.5" y="14.5"/>
+<use href="#t0492" x="6.5" y="14.5"/>
+<use href="#t0466" x="7.5" y="14.5"/>
+<use href="#t0491" x="4.5" y="13.5"/>
+<use href="#t04a0" x="7.5" y="13.5"/>
+<use href="#t0748" x="8.5" y="13.5"/>
+<use href="#t0520" x="9.5" y="13.5"/>
+<use href="#t0488" x="4.5" y="12.5"/>
+<use href="#t0494" x="5.5" y="12.5"/>
+<use href="#t0494" x="6.5" y="12.5"/>
+<use href="#t0460" x="7.5" y="12.5"/>
+<use href="#t042b" x="152.5" y="54.5"/>
+<use href="#t0583" x="152.5" y="53.5"/>
+<use href="#t0655" x="151.5" y="52.5"/>
+<use href="#t0651" x="153.5" y="52.5"/>
+<use href="#t064b" x="151.5" y="51.5"/>
+<use href="#t064f" x="153.5" y="51.5"/>
+<use href="#t0643" x="151.5" y="50.5"/>
+<use href="#t063b" x="152.5" y="50.5"/>
+<use href="#t0647" x="153.5" y="50.5"/>
+<use href="#t042d" x="151.5" y="49.5"/>
+<use href="#t042d" x="153.5" y="49.5"/>
+<use href="#t042b" x="152.5" y="41.5"/>
+<use href="#t061b" x="152.5" y="40.5"/>
+<use href="#t0377" x="151.5" y="39.5"/>
+<use href="#t0613" x="152.5" y="39.5"/>
+<use href="#t0373" x="153.5" y="39.5"/>
+<use href="#t060f" x="151.5" y="38.5"/>
+<use href="#t0402" x="152.5" y="38.5"/>
+<use href="#t060b" x="153.5" y="38.5"/>
+<use href="#t042d" x="152.5" y="37.5"/>
+<polyline points="2,146.5 2,4 228,4 228,149 4.5,149" fill="none" stroke="#8e2c1f" stroke-width="0.15"/>
+<polyline points="184.5,144 197.5,144" fill="none" stroke="#8e2c1f" stroke-width="0.15"/>
+<polyline points="197.5,142 184.5,142" fill="none" stroke="#8e2c1f" stroke-width="0.15"/>
+<polyline points="197.5,140 184.5,140" fill="none" stroke="#8e2c1f" stroke-width="0.15"/>
+<polyline points="197.5,138 184.5,138" fill="none" stroke="#8e2c1f" stroke-width="0.15"/>
+<polyline points="184,137.5 184,133.5" fill="none" stroke="#8e2c1f" stroke-width="0.15"/>
+<polyline points="184.5,133 197.5,133" fill="none" stroke="#8e2c1f" stroke-width="0.15"/>
+<polyline points="198.5,133 227,133 227,136.5" fill="none" stroke="#8e2c1f" stroke-width="0.15"/>
+<polyline points="198,136.5 198,133.5" fill="none" stroke="#8e2c1f" stroke-width="0.15"/>
+<polyline points="197.5,146 184.5,146" fill="none" stroke="#8e2c1f" stroke-width="0.15"/>
+<polyline points="197.5,148 184,148 184,146.5" fill="none" stroke="#8e2c1f" stroke-width="0.15"/>
+<polyline points="198.5,148 213.5,148" fill="none" stroke="#8e2c1f" stroke-width="0.15"/>
+<polyline points="198.5,146 213.5,146" fill="none" stroke="#8e2c1f" stroke-width="0.15"/>
+<polyline points="214.5,148 227,148 227,146.5" fill="none" stroke="#8e2c1f" stroke-width="0.15"/>
+<polyline points="214.5,146 226.5,146" fill="none" stroke="#8e2c1f" stroke-width="0.15"/>
+<polyline points="227,137.5 227,145.5" fill="none" stroke="#8e2c1f" stroke-width="0.15"/>
+<polyline points="198.5,137 226.5,137" fill="none" stroke="#8e2c1f" stroke-width="0.15"/>
+<use href="#t01f2" x="9.5" y="2.5"/>
+<use href="#t01f2" x="19.5" y="2.5"/>
+<use href="#t01f2" x="29.5" y="2.5"/>
+<use href="#t01f2" x="39.5" y="2.5"/>
+<use href="#t01f2" x="49.5" y="2.5"/>
+<use href="#t01f2" x="59.5" y="2.5"/>
+<use href="#t01f2" x="69.5" y="2.5"/>
+<use href="#t01f2" x="79.5" y="2.5"/>
+<use href="#t01f2" x="89.5" y="2.5"/>
+<use href="#t01f2" x="99.5" y="2.5"/>
+<use href="#t01f2" x="109.5" y="2.5"/>
+<use href="#t01f3" x="0.5" y="60.5"/>
+<use href="#t01f3" x="0.5" y="50.5"/>
+<use href="#t01f3" x="0.5" y="40.5"/>
+<use href="#t01f3" x="0.5" y="30.5"/>
+<use href="#t01f3" x="0.5" y="20.5"/>
+<use href="#t01f3" x="0.5" y="10.5"/>
+<use href="#t01f3" x="0.5" y="140.5"/>
+<use href="#t01f3" x="0.5" y="130.5"/>
+<use href="#t01f3" x="0.5" y="120.5"/>
+<use href="#t01f3" x="0.5" y="110.5"/>
+<use href="#t01f3" x="0.5" y="100.5"/>
+<use href="#t01f3" x="0.5" y="90.5"/>
+<use href="#t01f3" x="0.5" y="80.5"/>
+<use href="#t01f3" x="0.5" y="70.5"/>
+<use href="#t042b" x="1.5" y="146.5"/>
+<use href="#t0108" x="176.5" y="145.5"/>
+<use href="#t01a0" x="177.5" y="145.5"/>
+<use href="#t0108" x="178.5" y="145.5"/>
+<use href="#t0190" x="179.5" y="145.5"/>
+<use href="#t0148" x="180.5" y="145.5"/>
+<use href="#t0510" x="176.5" y="143.5"/>
+<use href="#t0531" x="177.5" y="143.5"/>
+<use href="#t0514" x="178.5" y="143.5"/>
+<use href="#t0a68" x="180.5" y="143.5"/>
+<use href="#t0a65" x="181.5" y="143.5"/>
+<use href="#t0500" x="176.5" y="142.5"/>
+<use href="#t0531" x="177.5" y="142.5"/>
+<use href="#t0504" x="178.5" y="142.5"/>
+<use href="#t0a60" x="180.5" y="142.5"/>
+<use href="#t0370" x="181.5" y="142.5"/>
+<use href="#t04f0" x="176.5" y="141.5"/>
+<use href="#t0531" x="177.5" y="141.5"/>
+<use href="#t04f4" x="178.5" y="141.5"/>
+<use href="#t031c" x="183.5" y="145.5"/>
+<use href="#t030b" x="183.5" y="144.5"/>
+<use href="#t031c" x="183.5" y="143.5"/>
+<use href="#t030b" x="183.5" y="142.5"/>
+<use href="#t031c" x="183.5" y="141.5"/>
+<use href="#t030b" x="183.5" y="140.5"/>
+<use href="#t031c" x="183.5" y="139.5"/>
+<use href="#t030b" x="183.5" y="138.5"/>
+<use href="#t031c" x="183.5" y="137.5"/>
+<use href="#t0310" x="183.5" y="132.5"/>
+<use href="#t0319" x="197.5" y="132.5"/>
+<use href="#t031c" x="197.5" y="136.5"/>
+<use href="#t0318" x="197.5" y="137.5"/>
+<use href="#t030b" x="197.5" y="138.5"/>
+<use href="#t0318" x="197.5" y="139.5"/>
+<use href="#t030b" x="197.5" y="140.5"/>
+<use href="#t0318" x="197.5" y="141.5"/>
+<use href="#t030b" x="197.5" y="142.5"/>
+<use href="#t0318" x="197.5" y="143.5"/>
+<use href="#t030b" x="197.5" y="144.5"/>
+<use href="#t0320" x="197.5" y="145.5"/>
+<use href="#t030b" x="197.5" y="146.5"/>
+<use href="#t031b" x="197.5" y="147.5"/>
+<use href="#t0319" x="213.5" y="145.5"/>
+<use href="#t030b" x="213.5" y="146.5"/>
+<use href="#t031b" x="213.5" y="147.5"/>
+<use href="#t0318" x="226.5" y="145.5"/>
+<use href="#t0318" x="226.5" y="136.5"/>
+<use href="#t0108" x="205.5" y="134.5"/>
+<use href="#t01a0" x="206.5" y="134.5"/>
+<use href="#t0108" x="207.5" y="134.5"/>
+<use href="#t0190" x="208.5" y="134.5"/>
+<use href="#t0148" x="209.5" y="134.5"/>
+<use href="#t0108" x="212.5" y="134.5"/>
+<use href="#t0070" x="213.5" y="134.5"/>
+<use href="#t0198" x="214.5" y="134.5"/>
+<use href="#t0070" x="215.5" y="134.5"/>
+<use href="#t0138" x="216.5" y="134.5"/>
+<use href="#t0070" x="217.5" y="134.5"/>
+<use href="#t01f1" x="228.5" y="140.5"/>
+<use href="#t01f1" x="228.5" y="130.5"/>
+<use href="#t01f1" x="228.5" y="120.5"/>
+<use href="#t01f1" x="228.5" y="110.5"/>
+<use href="#t01f1" x="228.5" y="100.5"/>
+<use href="#t01f1" x="228.5" y="90.5"/>
+<use href="#t01f1" x="228.5" y="80.5"/>
+<use href="#t01f1" x="228.5" y="70.5"/>
+<use href="#t01f1" x="228.5" y="60.5"/>
+<use href="#t01f1" x="228.5" y="50.5"/>
+<use href="#t01f1" x="228.5" y="40.5"/>
+<use href="#t01f1" x="228.5" y="30.5"/>
+<use href="#t01f1" x="228.5" y="20.5"/>
+<use href="#t01f1" x="228.5" y="10.5"/>
+<use href="#t01f2" x="219.5" y="2.5"/>
+<use href="#t01f2" x="209.5" y="2.5"/>
+<use href="#t01f2" x="199.5" y="2.5"/>
+<use href="#t01f2" x="189.5" y="2.5"/>
+<use href="#t01f2" x="179.5" y="2.5"/>
+<use href="#t01f2" x="169.5" y="2.5"/>
+<use href="#t01f2" x="159.5" y="2.5"/>
+<use href="#t01f2" x="149.5" y="2.5"/>
+<use href="#t01f2" x="139.5" y="2.5"/>
+<use href="#t01f2" x="129.5" y="2.5"/>
+<use href="#t01f2" x="119.5" y="2.5"/>
+<use href="#t042c" x="3.5" y="148.5"/>
+<use href="#t01f0" x="89.5" y="149.5"/>
+<use href="#t01f0" x="99.5" y="149.5"/>
+<use href="#t01f0" x="109.5" y="149.5"/>
+<use href="#t01f0" x="119.5" y="149.5"/>
+<use href="#t01f0" x="129.5" y="149.5"/>
+<use href="#t01f0" x="139.5" y="149.5"/>
+<use href="#t01f0" x="149.5" y="149.5"/>
+<use href="#t01f0" x="159.5" y="149.5"/>
+<use href="#t01f0" x="169.5" y="149.5"/>
+<use href="#t01f0" x="179.5" y="149.5"/>
+<use href="#t01f0" x="189.5" y="149.5"/>
+<use href="#t01f0" x="199.5" y="149.5"/>
+<use href="#t01f0" x="209.5" y="149.5"/>
+<use href="#t01f0" x="219.5" y="149.5"/>
+<text x="21.50" y="3.00" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="1.96" lengthAdjust="spacingAndGlyphs" xml:space="preserve">20</text>
+<text x="41.50" y="3.00" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="1.96" lengthAdjust="spacingAndGlyphs" xml:space="preserve">40</text>
+<text x="61.50" y="3.00" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="1.96" lengthAdjust="spacingAndGlyphs" xml:space="preserve">60</text>
+<text x="81.50" y="3.00" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="1.96" lengthAdjust="spacingAndGlyphs" xml:space="preserve">80</text>
+<text x="102.00" y="3.00" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="2.94" lengthAdjust="spacingAndGlyphs" xml:space="preserve">100</text>
+<text x="1.00" y="49.00" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="2.94" lengthAdjust="spacingAndGlyphs" xml:space="preserve" transform="rotate(-90 1.00 49.00)">100</text>
+<text x="1.00" y="29.00" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="2.94" lengthAdjust="spacingAndGlyphs" xml:space="preserve" transform="rotate(-90 1.00 29.00)">120</text>
+<text x="1.00" y="9.00" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="2.94" lengthAdjust="spacingAndGlyphs" xml:space="preserve" transform="rotate(-90 1.00 9.00)">140</text>
+<text x="1.00" y="129.50" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="1.96" lengthAdjust="spacingAndGlyphs" xml:space="preserve" transform="rotate(-90 1.00 129.50)">20</text>
+<text x="1.00" y="109.50" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="1.96" lengthAdjust="spacingAndGlyphs" xml:space="preserve" transform="rotate(-90 1.00 109.50)">40</text>
+<text x="1.00" y="89.50" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="1.96" lengthAdjust="spacingAndGlyphs" xml:space="preserve" transform="rotate(-90 1.00 89.50)">60</text>
+<text x="1.00" y="69.50" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="1.96" lengthAdjust="spacingAndGlyphs" xml:space="preserve" transform="rotate(-90 1.00 69.50)">80</text>
+<text x="187.50" y="134.00" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="5.88" lengthAdjust="spacingAndGlyphs" xml:space="preserve">NOTES:</text>
+<text x="204.00" y="147.00" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="10.78" lengthAdjust="spacingAndGlyphs" xml:space="preserve">SHEET    OF</text>
+<text x="216.00" y="147.00" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="2.94" lengthAdjust="spacingAndGlyphs" xml:space="preserve">REV</text>
+<text x="229.00" y="129.50" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="1.96" lengthAdjust="spacingAndGlyphs" xml:space="preserve" transform="rotate(-90 229.00 129.50)">20</text>
+<text x="229.00" y="109.50" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="1.96" lengthAdjust="spacingAndGlyphs" xml:space="preserve" transform="rotate(-90 229.00 109.50)">40</text>
+<text x="229.00" y="89.50" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="1.96" lengthAdjust="spacingAndGlyphs" xml:space="preserve" transform="rotate(-90 229.00 89.50)">60</text>
+<text x="229.00" y="69.50" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="1.96" lengthAdjust="spacingAndGlyphs" xml:space="preserve" transform="rotate(-90 229.00 69.50)">80</text>
+<text x="229.00" y="49.00" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="2.94" lengthAdjust="spacingAndGlyphs" xml:space="preserve" transform="rotate(-90 229.00 49.00)">100</text>
+<text x="229.00" y="29.00" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="2.94" lengthAdjust="spacingAndGlyphs" xml:space="preserve" transform="rotate(-90 229.00 29.00)">120</text>
+<text x="229.00" y="9.00" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="2.94" lengthAdjust="spacingAndGlyphs" xml:space="preserve" transform="rotate(-90 229.00 9.00)">140</text>
+<text x="222.00" y="3.00" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="2.94" lengthAdjust="spacingAndGlyphs" xml:space="preserve">220</text>
+<text x="202.00" y="3.00" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="2.94" lengthAdjust="spacingAndGlyphs" xml:space="preserve">200</text>
+<text x="182.00" y="3.00" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="2.94" lengthAdjust="spacingAndGlyphs" xml:space="preserve">180</text>
+<text x="162.00" y="3.00" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="2.94" lengthAdjust="spacingAndGlyphs" xml:space="preserve">160</text>
+<text x="142.00" y="3.00" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="2.94" lengthAdjust="spacingAndGlyphs" xml:space="preserve">140</text>
+<text x="122.00" y="3.00" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="2.94" lengthAdjust="spacingAndGlyphs" xml:space="preserve">120</text>
+<text x="10.00" y="150.00" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="0.98" lengthAdjust="spacingAndGlyphs" xml:space="preserve">^</text>
+<text x="20.00" y="150.00" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="0.98" lengthAdjust="spacingAndGlyphs" xml:space="preserve">^</text>
+<text x="21.50" y="150.00" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="1.96" lengthAdjust="spacingAndGlyphs" xml:space="preserve">20</text>
+<text x="30.00" y="150.00" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="0.98" lengthAdjust="spacingAndGlyphs" xml:space="preserve">^</text>
+<text x="40.00" y="150.00" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="0.98" lengthAdjust="spacingAndGlyphs" xml:space="preserve">^</text>
+<text x="41.50" y="150.00" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="1.96" lengthAdjust="spacingAndGlyphs" xml:space="preserve">40</text>
+<text x="50.00" y="150.00" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="0.98" lengthAdjust="spacingAndGlyphs" xml:space="preserve">^</text>
+<text x="60.00" y="150.00" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="0.98" lengthAdjust="spacingAndGlyphs" xml:space="preserve">^</text>
+<text x="61.50" y="150.00" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="1.96" lengthAdjust="spacingAndGlyphs" xml:space="preserve">60</text>
+<text x="70.00" y="150.00" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="0.98" lengthAdjust="spacingAndGlyphs" xml:space="preserve">^</text>
+<text x="80.00" y="150.00" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="0.98" lengthAdjust="spacingAndGlyphs" xml:space="preserve">^</text>
+<text x="81.50" y="150.00" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="1.96" lengthAdjust="spacingAndGlyphs" xml:space="preserve">80</text>
+<text x="102.00" y="150.00" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="2.94" lengthAdjust="spacingAndGlyphs" xml:space="preserve">100</text>
+<text x="122.00" y="150.00" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="2.94" lengthAdjust="spacingAndGlyphs" xml:space="preserve">120</text>
+<text x="142.00" y="150.00" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="2.94" lengthAdjust="spacingAndGlyphs" xml:space="preserve">140</text>
+<text x="162.00" y="150.00" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="2.94" lengthAdjust="spacingAndGlyphs" xml:space="preserve">160</text>
+<text x="182.00" y="150.00" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="2.94" lengthAdjust="spacingAndGlyphs" xml:space="preserve">180</text>
+<text x="202.00" y="150.00" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="2.94" lengthAdjust="spacingAndGlyphs" xml:space="preserve">200</text>
+<text x="222.00" y="150.00" fill="#444" font-size="1.3" text-anchor="middle" dominant-baseline="central" textLength="2.94" lengthAdjust="spacingAndGlyphs" xml:space="preserve">220</text>
+<use href="#t042b" x="147.5" y="42.5"/>
+<use href="#t061b" x="147.5" y="41.5"/>
+<use href="#t0377" x="146.5" y="40.5"/>
+<use href="#t0613" x="147.5" y="40.5"/>
+<use href="#t0373" x="148.5" y="40.5"/>
+<use href="#t060f" x="146.5" y="39.5"/>
+<use href="#t0402" x="147.5" y="39.5"/>
+<use href="#t060b" x="148.5" y="39.5"/>
+<use href="#t042d" x="147.5" y="38.5"/>
+<use href="#t043b" x="29.5" y="131.5"/>
+<use href="#t0437" x="28.5" y="130.5"/>
+<use href="#t0433" x="30.5" y="130.5"/>
+<use href="#t030b" x="28.5" y="129.5"/>
+<use href="#t030b" x="30.5" y="129.5"/>
+<use href="#t030b" x="28.5" y="128.5"/>
+<use href="#t030b" x="30.5" y="128.5"/>
+<use href="#t0317" x="28.5" y="127.5"/>
+<use href="#t031b" x="29.5" y="127.5"/>
+<use href="#t0313" x="30.5" y="127.5"/>
+<use href="#t042d" x="29.5" y="126.5"/>
+<use href="#t0316" x="217.5" y="68.5"/>
+<use href="#t0308" x="218.5" y="68.5"/>
+<use href="#t0308" x="219.5" y="68.5"/>
+<use href="#t0436" x="220.5" y="68.5"/>
+<use href="#t042c" x="216.5" y="67.5"/>
+<use href="#t0318" x="217.5" y="67.5"/>
+<use href="#t0438" x="221.5" y="67.5"/>
+<use href="#t0310" x="217.5" y="66.5"/>
+<use href="#t0308" x="218.5" y="66.5"/>
+<use href="#t0308" x="219.5" y="66.5"/>
+<use href="#t0430" x="220.5" y="66.5"/>
+<use href="#t043b" x="119.5" y="131.5"/>
+<use href="#t0437" x="118.5" y="130.5"/>
+<use href="#t0433" x="120.5" y="130.5"/>
+<use href="#t030b" x="118.5" y="129.5"/>
+<use href="#t030b" x="120.5" y="129.5"/>
+<use href="#t030b" x="118.5" y="128.5"/>
+<use href="#t030b" x="120.5" y="128.5"/>
+<use href="#t0317" x="118.5" y="127.5"/>
+<use href="#t031b" x="119.5" y="127.5"/>
+<use href="#t0313" x="120.5" y="127.5"/>
+<use href="#t042d" x="119.5" y="126.5"/>
+<use href="#t043b" x="79.5" y="131.5"/>
+<use href="#t0437" x="78.5" y="130.5"/>
+<use href="#t0433" x="80.5" y="130.5"/>
+<use href="#t030b" x="78.5" y="129.5"/>
+<use href="#t030b" x="80.5" y="129.5"/>
+<use href="#t030b" x="78.5" y="128.5"/>
+<use href="#t030b" x="80.5" y="128.5"/>
+<use href="#t0317" x="78.5" y="127.5"/>
+<use href="#t031b" x="79.5" y="127.5"/>
+<use href="#t0313" x="80.5" y="127.5"/>
+<use href="#t042d" x="79.5" y="126.5"/>
+<use href="#t043b" x="69.5" y="131.5"/>
+<use href="#t0437" x="68.5" y="130.5"/>
+<use href="#t0433" x="70.5" y="130.5"/>
+<use href="#t030b" x="68.5" y="129.5"/>
+<use href="#t030b" x="70.5" y="129.5"/>
+<use href="#t030b" x="68.5" y="128.5"/>
+<use href="#t030b" x="70.5" y="128.5"/>
+<use href="#t0317" x="68.5" y="127.5"/>
+<use href="#t031b" x="69.5" y="127.5"/>
+<use href="#t0313" x="70.5" y="127.5"/>
+<use href="#t042d" x="69.5" y="126.5"/>
+<use href="#t043b" x="59.5" y="131.5"/>
+<use href="#t0437" x="58.5" y="130.5"/>
+<use href="#t0433" x="60.5" y="130.5"/>
+<use href="#t030b" x="58.5" y="129.5"/>
+<use href="#t030b" x="60.5" y="129.5"/>
+<use href="#t030b" x="58.5" y="128.5"/>
+<use href="#t030b" x="60.5" y="128.5"/>
+<use href="#t0317" x="58.5" y="127.5"/>
+<use href="#t031b" x="59.5" y="127.5"/>
+<use href="#t0313" x="60.5" y="127.5"/>
+<use href="#t042d" x="59.5" y="126.5"/>
+<use href="#t042b" x="164.5" y="13.5"/>
+<use href="#t04b3" x="164.5" y="12.5"/>
+<use href="#t0467" x="163.5" y="11.5"/>
+<use href="#t04a3" x="164.5" y="11.5"/>
+<use href="#t0463" x="165.5" y="11.5"/>
+<use href="#t0491" x="163.5" y="10.5"/>
+<use href="#t0495" x="165.5" y="10.5"/>
+<use href="#t0491" x="163.5" y="9.5"/>
+<use href="#t0495" x="165.5" y="9.5"/>
+<use href="#t048f" x="163.5" y="8.5"/>
+<use href="#t0490" x="164.5" y="8.5"/>
+<use href="#t048b" x="165.5" y="8.5"/>
+<use href="#t043b" x="49.5" y="131.5"/>
+<use href="#t0437" x="48.5" y="130.5"/>
+<use href="#t0433" x="50.5" y="130.5"/>
+<use href="#t030b" x="48.5" y="129.5"/>
+<use href="#t030b" x="50.5" y="129.5"/>
+<use href="#t030b" x="48.5" y="128.5"/>
+<use href="#t030b" x="50.5" y="128.5"/>
+<use href="#t0317" x="48.5" y="127.5"/>
+<use href="#t031b" x="49.5" y="127.5"/>
+<use href="#t0313" x="50.5" y="127.5"/>
+<use href="#t042d" x="49.5" y="126.5"/>
+<use href="#t043b" x="39.5" y="131.5"/>
+<use href="#t0437" x="38.5" y="130.5"/>
+<use href="#t0433" x="40.5" y="130.5"/>
+<use href="#t030b" x="38.5" y="129.5"/>
+<use href="#t030b" x="40.5" y="129.5"/>
+<use href="#t030b" x="38.5" y="128.5"/>
+<use href="#t030b" x="40.5" y="128.5"/>
+<use href="#t0317" x="38.5" y="127.5"/>
+<use href="#t031b" x="39.5" y="127.5"/>
+<use href="#t0313" x="40.5" y="127.5"/>
+<use href="#t042d" x="39.5" y="126.5"/>
+<use href="#t042b" x="164.5" y="52.5"/>
+<use href="#t061b" x="164.5" y="51.5"/>
+<use href="#t062b" x="163.5" y="50.5"/>
+<use href="#t0400" x="164.5" y="50.5"/>
+<use href="#t062f" x="165.5" y="50.5"/>
+<use href="#t03e3" x="163.5" y="49.5"/>
+<use href="#t03e7" x="165.5" y="49.5"/>
+<use href="#t0623" x="163.5" y="48.5"/>
+<use href="#t0402" x="164.5" y="48.5"/>
+<use href="#t0627" x="165.5" y="48.5"/>
+<use href="#t042d" x="163.5" y="47.5"/>
+<use href="#t042d" x="165.5" y="47.5"/>
+<use href="#t043b" x="19.5" y="131.5"/>
+<use href="#t0437" x="18.5" y="130.5"/>
+<use href="#t0433" x="20.5" y="130.5"/>
+<use href="#t030b" x="18.5" y="129.5"/>
+<use href="#t030b" x="20.5" y="129.5"/>
+<use href="#t030b" x="18.5" y="128.5"/>
+<use href="#t030b" x="20.5" y="128.5"/>
+<use href="#t0317" x="18.5" y="127.5"/>
+<use href="#t031b" x="19.5" y="127.5"/>
+<use href="#t0313" x="20.5" y="127.5"/>
+<use href="#t042d" x="19.5" y="126.5"/>
+<use href="#t043b" x="9.5" y="131.5"/>
+<use href="#t0437" x="8.5" y="130.5"/>
+<use href="#t0433" x="10.5" y="130.5"/>
+<use href="#t030b" x="8.5" y="129.5"/>
+<use href="#t030b" x="10.5" y="129.5"/>
+<use href="#t030b" x="8.5" y="128.5"/>
+<use href="#t030b" x="10.5" y="128.5"/>
+<use href="#t0317" x="8.5" y="127.5"/>
+<use href="#t031b" x="9.5" y="127.5"/>
+<use href="#t0313" x="10.5" y="127.5"/>
+<use href="#t042d" x="9.5" y="126.5"/>
+<use href="#t043b" x="99.5" y="131.5"/>
+<use href="#t0437" x="98.5" y="130.5"/>
+<use href="#t0433" x="100.5" y="130.5"/>
+<use href="#t030b" x="98.5" y="129.5"/>
+<use href="#t030b" x="100.5" y="129.5"/>
+<use href="#t030b" x="98.5" y="128.5"/>
+<use href="#t030b" x="100.5" y="128.5"/>
+<use href="#t0317" x="98.5" y="127.5"/>
+<use href="#t031b" x="99.5" y="127.5"/>
+<use href="#t0313" x="100.5" y="127.5"/>
+<use href="#t042d" x="99.5" y="126.5"/>
+<use href="#t043b" x="129.5" y="131.5"/>
+<use href="#t0437" x="128.5" y="130.5"/>
+<use href="#t0433" x="130.5" y="130.5"/>
+<use href="#t030b" x="128.5" y="129.5"/>
+<use href="#t030b" x="130.5" y="129.5"/>
+<use href="#t030b" x="128.5" y="128.5"/>
+<use href="#t030b" x="130.5" y="128.5"/>
+<use href="#t0317" x="128.5" y="127.5"/>
+<use href="#t031b" x="129.5" y="127.5"/>
+<use href="#t0313" x="130.5" y="127.5"/>
+<use href="#t042d" x="129.5" y="126.5"/>
+<use href="#t043b" x="139.5" y="131.5"/>
+<use href="#t0437" x="138.5" y="130.5"/>
+<use href="#t0433" x="140.5" y="130.5"/>
+<use href="#t030b" x="138.5" y="129.5"/>
+<use href="#t030b" x="140.5" y="129.5"/>
+<use href="#t030b" x="138.5" y="128.5"/>
+<use href="#t030b" x="140.5" y="128.5"/>
+<use href="#t0317" x="138.5" y="127.5"/>
+<use href="#t031b" x="139.5" y="127.5"/>
+<use href="#t0313" x="140.5" y="127.5"/>
+<use href="#t042d" x="139.5" y="126.5"/>
+<use href="#t043b" x="189.5" y="126.5"/>
+<use href="#t0437" x="188.5" y="125.5"/>
+<use href="#t0433" x="190.5" y="125.5"/>
+<use href="#t030b" x="188.5" y="124.5"/>
+<use href="#t030b" x="190.5" y="124.5"/>
+<use href="#t030b" x="188.5" y="123.5"/>
+<use href="#t030b" x="190.5" y="123.5"/>
+<use href="#t0317" x="188.5" y="122.5"/>
+<use href="#t031b" x="189.5" y="122.5"/>
+<use href="#t0313" x="190.5" y="122.5"/>
+<use href="#t042d" x="189.5" y="121.5"/>
+<use href="#t043b" x="179.5" y="126.5"/>
+<use href="#t0437" x="178.5" y="125.5"/>
+<use href="#t0433" x="180.5" y="125.5"/>
+<use href="#t030b" x="178.5" y="124.5"/>
+<use href="#t030b" x="180.5" y="124.5"/>
+<use href="#t030b" x="178.5" y="123.5"/>
+<use href="#t030b" x="180.5" y="123.5"/>
+<use href="#t0317" x="178.5" y="122.5"/>
+<use href="#t031b" x="179.5" y="122.5"/>
+<use href="#t0313" x="180.5" y="122.5"/>
+<use href="#t042d" x="179.5" y="121.5"/>
+<use href="#t042b" x="156.5" y="48.5"/>
+<use href="#t062b" x="155.5" y="47.5"/>
+<use href="#t0400" x="156.5" y="47.5"/>
+<use href="#t062f" x="157.5" y="47.5"/>
+<use href="#t03e3" x="155.5" y="46.5"/>
+<use href="#t03e7" x="157.5" y="46.5"/>
+<use href="#t0623" x="155.5" y="45.5"/>
+<use href="#t0402" x="156.5" y="45.5"/>
+<use href="#t0627" x="157.5" y="45.5"/>
+<use href="#t042d" x="155.5" y="44.5"/>
+<use href="#t042d" x="157.5" y="44.5"/>
+<use href="#t042b" x="148.5" y="48.5"/>
+<use href="#t062b" x="147.5" y="47.5"/>
+<use href="#t0400" x="148.5" y="47.5"/>
+<use href="#t062f" x="149.5" y="47.5"/>
+<use href="#t03e3" x="147.5" y="46.5"/>
+<use href="#t03e7" x="149.5" y="46.5"/>
+<use href="#t0623" x="147.5" y="45.5"/>
+<use href="#t0402" x="148.5" y="45.5"/>
+<use href="#t0627" x="149.5" y="45.5"/>
+<use href="#t042d" x="147.5" y="44.5"/>
+<use href="#t042d" x="148.5" y="44.5"/>
+<use href="#t042d" x="149.5" y="44.5"/>
+<use href="#t043b" x="219.5" y="126.5"/>
+<use href="#t0437" x="218.5" y="125.5"/>
+<use href="#t0433" x="220.5" y="125.5"/>
+<use href="#t030b" x="218.5" y="124.5"/>
+<use href="#t030b" x="220.5" y="124.5"/>
+<use href="#t030b" x="218.5" y="123.5"/>
+<use href="#t030b" x="220.5" y="123.5"/>
+<use href="#t0317" x="218.5" y="122.5"/>
+<use href="#t031b" x="219.5" y="122.5"/>
+<use href="#t0313" x="220.5" y="122.5"/>
+<use href="#t042d" x="219.5" y="121.5"/>
+<use href="#t043b" x="199.5" y="126.5"/>
+<use href="#t0437" x="198.5" y="125.5"/>
+<use href="#t0433" x="200.5" y="125.5"/>
+<use href="#t030b" x="198.5" y="124.5"/>
+<use href="#t030b" x="200.5" y="124.5"/>
+<use href="#t030b" x="198.5" y="123.5"/>
+<use href="#t030b" x="200.5" y="123.5"/>
+<use href="#t0317" x="198.5" y="122.5"/>
+<use href="#t031b" x="199.5" y="122.5"/>
+<use href="#t0313" x="200.5" y="122.5"/>
+<use href="#t042d" x="199.5" y="121.5"/>
+<use href="#t043b" x="209.5" y="126.5"/>
+<use href="#t0437" x="208.5" y="125.5"/>
+<use href="#t0433" x="210.5" y="125.5"/>
+<use href="#t030b" x="208.5" y="124.5"/>
+<use href="#t030b" x="210.5" y="124.5"/>
+<use href="#t030b" x="208.5" y="123.5"/>
+<use href="#t030b" x="210.5" y="123.5"/>
+<use href="#t0317" x="208.5" y="122.5"/>
+<use href="#t031b" x="209.5" y="122.5"/>
+<use href="#t0313" x="210.5" y="122.5"/>
+<use href="#t042d" x="209.5" y="121.5"/>
+<use href="#t043b" x="89.5" y="131.5"/>
+<use href="#t0437" x="88.5" y="130.5"/>
+<use href="#t0433" x="90.5" y="130.5"/>
+<use href="#t030b" x="88.5" y="129.5"/>
+<use href="#t030b" x="90.5" y="129.5"/>
+<use href="#t030b" x="88.5" y="128.5"/>
+<use href="#t030b" x="90.5" y="128.5"/>
+<use href="#t0317" x="88.5" y="127.5"/>
+<use href="#t031b" x="89.5" y="127.5"/>
+<use href="#t0313" x="90.5" y="127.5"/>
+<use href="#t042d" x="89.5" y="126.5"/>
+<use href="#t042b" x="170.5" y="13.5"/>
+<use href="#t04b3" x="170.5" y="12.5"/>
+<use href="#t0467" x="169.5" y="11.5"/>
+<use href="#t04a3" x="170.5" y="11.5"/>
+<use href="#t0463" x="171.5" y="11.5"/>
+<use href="#t0491" x="169.5" y="10.5"/>
+<use href="#t0495" x="171.5" y="10.5"/>
+<use href="#t0491" x="169.5" y="9.5"/>
+<use href="#t0495" x="171.5" y="9.5"/>
+<use href="#t048f" x="169.5" y="8.5"/>
+<use href="#t0490" x="170.5" y="8.5"/>
+<use href="#t048b" x="171.5" y="8.5"/>
+<use href="#t042b" x="207.5" y="13.5"/>
+<use href="#t04b3" x="207.5" y="12.5"/>
+<use href="#t0467" x="206.5" y="11.5"/>
+<use href="#t04a3" x="207.5" y="11.5"/>
+<use href="#t0463" x="208.5" y="11.5"/>
+<use href="#t0491" x="206.5" y="10.5"/>
+<use href="#t0495" x="208.5" y="10.5"/>
+<use href="#t0491" x="206.5" y="9.5"/>
+<use href="#t0495" x="208.5" y="9.5"/>
+<use href="#t048f" x="206.5" y="8.5"/>
+<use href="#t0490" x="207.5" y="8.5"/>
+<use href="#t048b" x="208.5" y="8.5"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="222,107 222,76 165,76 165,71"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="4,149 2,149 2,147"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="32,107 32,85 30,85 30,49"/>
+<polyline fill="none" stroke="black" stroke-width="0.7" points="133,14 10,14"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="208,47 208,54"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="148,45 148,43"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="208,63 208,68 217,68"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="130,116 130,127"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="52,40 52,31"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="62,31 62,40"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="32,40 32,31"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="149,49 152,49 152,50"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="42,31 42,40"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="72,40 72,31"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="82,31 82,40"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="208,38 208,31"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="22,107 22,85 20,85 20,49"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="202,107 202,80 128,80 128,71"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="153,43 164,43 164,48"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="150,45 153,45 153,43"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="153,43 153,42"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="154,50 154,49 157,49"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="117,71 117,82 192,82 192,107"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="166,48 166,41 158,41"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="158,40 158,41"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="158,41 158,45"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="190,122 190,116"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="12,107 12,85 10,85 10,49"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="95,62 95,52"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="153,71 153,78 212,78 212,107"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="120,127 120,116"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="100,127 100,116"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="90,116 90,127"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="80,127 80,116"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="70,116 70,127"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="60,127 60,116"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="50,116 50,127"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="40,127 40,116"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="30,116 30,127"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="20,127 20,116"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="10,116 10,127"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="110,116 110,127"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="140,127 140,116"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="150,127 150,116"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="102,31 102,42"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="160,116 160,127"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="170,127 170,116"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="180,116 180,122"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="92,42 92,31"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="106,62 106,52"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="128,52 128,62"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="117,62 117,52"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="200,116 200,122"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="112,42 112,39"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="112,31 112,39"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="112,39 148,39"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="153,37 156,37 156,45"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="122,42 122,37"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="122,37 122,31"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="122,37 153,37"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="153,37 153,38"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="22,31 22,40"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="12,40 12,31"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="153,62 153,55"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="165,53 165,62"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="130,22 130,20"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="120,20 120,22"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="110,22 110,20"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="120,20 130,20"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="100,20 100,22"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="110,20 120,20"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="90,22 90,20"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="100,20 110,20"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="80,20 80,22"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="90,20 100,20"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="70,22 70,20"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="80,20 90,20"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="60,20 60,22"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="70,20 80,20"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="50,22 50,20"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="60,20 70,20"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="40,20 40,22"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="50,20 60,20"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="30,22 30,20"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="40,20 50,20"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="20,20 20,22"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="30,20 40,20"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="20,20 30,20"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="10,22 10,20"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="10,20 20,20"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="151,62 151,60"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="163,62 163,60 151,60"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="126,60 126,62"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="151,60 126,60"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="115,62 115,60"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="126,60 115,60"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="104,60 104,62"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="115,60 104,60"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="104,60 93,60"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="93,60 93,62"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="70,40 70,38"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="60,40 60,38"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="70,38 60,38"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="50,38 50,40"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="60,38 50,38"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="40,40 40,38"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="50,38 40,38"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="30,38 30,40"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="40,38 30,38"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="20,40 20,38"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="30,38 20,38"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="80,40 80,38"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="80,38 70,38"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="89,48 85,48"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="20,38 10,38"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="10,38 10,40"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="10,20 4,20 4,38"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="4,38 10,38"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="20,105 20,107"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="30,107 30,105"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="20,105 30,105"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="40,105 40,107"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="36,90 34,90 34,105"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="50,107 50,105"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="40,105 50,105"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="60,107 60,105"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="50,105 60,105"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="70,105 70,107"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="60,105 70,105"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="80,107 80,105"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="70,105 80,105"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="90,105 90,107"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="80,105 90,105"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="100,107 100,105"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="90,105 100,105"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="110,105 110,107"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="100,105 110,105"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="120,107 120,105"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="110,105 120,105"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="130,105 130,107"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="120,105 130,105"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="140,107 140,105"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="130,105 140,105"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="210,105 210,107"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="200,107 200,105"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="210,105 220,105 220,107"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="190,105 190,107"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="200,105 210,105"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="180,107 180,105"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="190,105 200,105"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="170,105 170,107"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="180,105 190,105"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="160,105 160,107"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="170,105 180,105"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="150,107 150,105"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="160,105 170,105"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="140,105 150,105"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="150,105 160,105"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="10,107 10,105"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="10,105 20,105"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="4,38 4,105 10,105"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="130,20 171,20"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="171,20 171,14"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="171,20 200,20"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="206,20 219,20"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="206,54 206,52 200,52 200,36"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="200,36 206,36 206,38"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="200,20 200,36"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="200,20 206,20"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="206,20 206,22"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="93,60 85,60 85,48"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="85,48 85,38 80,38"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="30,105 34,105"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="34,105 40,105"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="210,122 210,116"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="150,35 150,43 149,43 149,45"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="132,31 132,35"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="132,35 132,42"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="132,35 150,35"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="150,35 158,35 158,36"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="220,116 220,122"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="40,85 40,49"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="208,22 208,14"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="42,107 42,95"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="112,14 112,22"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="122,22 122,14"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="62,22 62,14"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="42,22 42,14"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="102,22 102,14"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="52,14 52,22"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="72,14 72,22"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="82,22 82,14"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="32,14 32,22"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="92,14 92,22"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="22,22 22,14"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="12,14 12,22"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="132,14 132,22"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="52,107 52,95"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="62,95 62,107"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="72,107 72,95"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="50,49 50,85"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="60,49 60,85"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="70,49 70,85"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="80,49 80,85"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="95,85 95,71"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="106,85 106,71"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="82,95 82,107"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="92,107 92,95"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="102,95 102,107"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="112,107 112,95"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="122,95 122,107"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="162,107 162,95"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="152,107 152,95"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="182,107 182,95"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="172,95 172,107"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="132,107 132,95"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="142,95 142,107"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="204,54 204,51 199,51 199,35"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="199,35 204,35 204,38"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="68,37 68,40"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="58,37 58,40"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="68,37 58,37"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="48,40 48,37"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="58,37 48,37"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="38,37 38,40"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="48,37 38,37"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="28,40 28,37"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="38,37 28,37"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="18,37 18,40"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="28,37 18,37"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="78,40 78,37"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="78,37 68,37"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="149,59 149,62"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="124,62 124,59"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="149,59 161,59 161,62"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="113,59 113,62"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="124,59 149,59"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="102,62 102,59"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="113,59 124,59"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="102,59 113,59"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="91,62 91,59"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="91,59 102,59"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="78,37 86,37 86,59 91,59"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="18,37 8,37"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="8,37 8,40"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="18,107 18,104"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="28,104 28,107"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="38,107 38,104"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="28,104 18,104"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="48,107 48,104"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="38,104 28,104"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="58,107 58,104"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="48,104 38,104"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="68,107 68,104"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="58,104 48,104"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="78,104 78,107"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="68,104 58,104"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="88,107 88,104"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="78,104 68,104"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="98,104 98,107"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="88,104 78,104"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="108,107 108,104"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="98,104 88,104"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="118,104 118,107"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="108,104 98,104"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="128,107 128,104"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="118,104 108,104"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="138,104 138,107"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="128,104 118,104"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="208,107 208,104"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="138,104 128,104"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="218,107 218,104 208,104"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="198,104 198,107"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="208,104 198,104"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="188,107 188,104"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="198,104 188,104"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="178,104 178,107"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="188,104 178,104"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="168,107 168,104"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="178,104 168,104"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="158,107 158,104"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="168,104 158,104"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="148,104 148,107"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="158,104 148,104"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="148,104 138,104"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="18,104 8,104"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="8,104 8,107"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="128,19 128,22"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="118,22 118,19"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="108,19 108,22"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="118,19 128,19"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="98,22 98,19"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="108,19 118,19"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="88,19 88,22"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="98,19 108,19"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="78,22 78,19"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="88,19 98,19"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="68,19 68,22"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="78,19 88,19"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="58,22 58,19"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="68,19 78,19"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="48,19 48,22"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="58,19 68,19"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="38,22 38,19"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="48,19 58,19"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="28,19 28,22"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="38,19 48,19"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="18,22 18,19"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="28,19 38,19"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="18,19 28,19"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="8,22 8,19"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="8,19 18,19"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="8,104 3,104 3,37"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="3,37 3,19 8,19"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="8,37 3,37"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="165,14 165,16"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="165,16 165,19 128,19"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="165,16 182,16 182,18 199,18"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="204,18 212,18 212,16 219,16"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="199,35 199,18"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="199,18 204,18"/>
+<polyline fill="none" stroke="black" stroke-width="0.25" points="204,18 204,22"/>
+<use href="#e00c5" x="221.5" y="106.5"/>
+<use href="#e00c1" x="164.5" y="70.5"/>
+<use href="#e00c5" x="31.5" y="106.5"/>
+<use href="#e00c1" x="29.5" y="48.5"/>
+<use href="#e0025" x="132.5" y="13.5"/>
+<use href="#e0004" x="9.5" y="13.5"/>
+<use href="#e00c1" x="207.5" y="46.5"/>
+<use href="#e00c5" x="207.5" y="53.5"/>
+<use href="#e00c1" x="207.5" y="62.5"/>
+<use href="#e00c1" x="129.5" y="115.5"/>
+<use href="#e00c5" x="51.5" y="39.5"/>
+<use href="#e00c1" x="51.5" y="30.5"/>
+<use href="#e00c1" x="61.5" y="30.5"/>
+<use href="#e00c5" x="61.5" y="39.5"/>
+<use href="#e00c5" x="31.5" y="39.5"/>
+<use href="#e00c1" x="31.5" y="30.5"/>
+<use href="#e00c1" x="41.5" y="30.5"/>
+<use href="#e00c5" x="41.5" y="39.5"/>
+<use href="#e00c5" x="71.5" y="39.5"/>
+<use href="#e00c1" x="71.5" y="30.5"/>
+<use href="#e00c1" x="81.5" y="30.5"/>
+<use href="#e00c5" x="81.5" y="39.5"/>
+<use href="#e00c5" x="207.5" y="37.5"/>
+<use href="#e00c1" x="207.5" y="30.5"/>
+<use href="#e00c5" x="21.5" y="106.5"/>
+<use href="#e00c1" x="19.5" y="48.5"/>
+<use href="#e00c5" x="201.5" y="106.5"/>
+<use href="#e00c1" x="127.5" y="70.5"/>
+<use href="#e00b4" x="152.5" y="42.5"/>
+<use href="#e00b4" x="152.5" y="42.5"/>
+<use href="#e00b4" x="152.5" y="42.5"/>
+<use href="#e00c1" x="116.5" y="70.5"/>
+<use href="#e00c5" x="191.5" y="106.5"/>
+<use href="#e00b4" x="157.5" y="40.5"/>
+<use href="#e00b4" x="157.5" y="40.5"/>
+<use href="#e00b4" x="157.5" y="40.5"/>
+<use href="#e00c1" x="189.5" y="115.5"/>
+<use href="#e00c5" x="11.5" y="106.5"/>
+<use href="#e00c1" x="9.5" y="48.5"/>
+<use href="#e00c5" x="94.5" y="61.5"/>
+<use href="#e00c1" x="94.5" y="51.5"/>
+<use href="#e00c1" x="152.5" y="70.5"/>
+<use href="#e00c5" x="211.5" y="106.5"/>
+<use href="#e00c1" x="119.5" y="115.5"/>
+<use href="#e00c1" x="99.5" y="115.5"/>
+<use href="#e00c1" x="89.5" y="115.5"/>
+<use href="#e00c1" x="79.5" y="115.5"/>
+<use href="#e00c1" x="69.5" y="115.5"/>
+<use href="#e00c1" x="59.5" y="115.5"/>
+<use href="#e00c1" x="49.5" y="115.5"/>
+<use href="#e00c1" x="39.5" y="115.5"/>
+<use href="#e00c1" x="29.5" y="115.5"/>
+<use href="#e00c1" x="19.5" y="115.5"/>
+<use href="#e00c1" x="9.5" y="115.5"/>
+<use href="#e00c1" x="109.5" y="115.5"/>
+<use href="#e00c1" x="139.5" y="115.5"/>
+<use href="#e00c1" x="149.5" y="115.5"/>
+<use href="#e00c1" x="101.5" y="30.5"/>
+<use href="#e00c5" x="101.5" y="41.5"/>
+<use href="#e00c1" x="159.5" y="115.5"/>
+<use href="#e00c1" x="169.5" y="115.5"/>
+<use href="#e00c1" x="179.5" y="115.5"/>
+<use href="#e00c5" x="91.5" y="41.5"/>
+<use href="#e00c1" x="91.5" y="30.5"/>
+<use href="#e00c5" x="105.5" y="61.5"/>
+<use href="#e00c1" x="105.5" y="51.5"/>
+<use href="#e00c1" x="127.5" y="51.5"/>
+<use href="#e00c5" x="127.5" y="61.5"/>
+<use href="#e00c5" x="116.5" y="61.5"/>
+<use href="#e00c1" x="116.5" y="51.5"/>
+<use href="#e00c1" x="199.5" y="115.5"/>
+<use href="#e00c5" x="111.5" y="41.5"/>
+<use href="#e00b4" x="111.5" y="38.5"/>
+<use href="#e00c1" x="111.5" y="30.5"/>
+<use href="#e00b4" x="111.5" y="38.5"/>
+<use href="#e00b4" x="111.5" y="38.5"/>
+<use href="#e00b2" x="152.5" y="36.5"/>
+<use href="#e00c5" x="121.5" y="41.5"/>
+<use href="#e00b4" x="121.5" y="36.5"/>
+<use href="#e00b4" x="121.5" y="36.5"/>
+<use href="#e00c1" x="121.5" y="30.5"/>
+<use href="#e00b4" x="121.5" y="36.5"/>
+<use href="#e00b2" x="152.5" y="36.5"/>
+<use href="#e00b2" x="152.5" y="36.5"/>
+<use href="#e00c1" x="21.5" y="30.5"/>
+<use href="#e00c5" x="21.5" y="39.5"/>
+<use href="#e00c5" x="11.5" y="39.5"/>
+<use href="#e00c1" x="11.5" y="30.5"/>
+<use href="#e00c5" x="152.5" y="61.5"/>
+<use href="#e00c5" x="164.5" y="61.5"/>
+<use href="#e00c5" x="129.5" y="21.5"/>
+<use href="#e00b2" x="129.5" y="19.5"/>
+<use href="#e00b2" x="119.5" y="19.5"/>
+<use href="#e00c5" x="119.5" y="21.5"/>
+<use href="#e00c5" x="109.5" y="21.5"/>
+<use href="#e00b2" x="109.5" y="19.5"/>
+<use href="#e00b2" x="119.5" y="19.5"/>
+<use href="#e00b2" x="129.5" y="19.5"/>
+<use href="#e00b2" x="99.5" y="19.5"/>
+<use href="#e00c5" x="99.5" y="21.5"/>
+<use href="#e00b2" x="109.5" y="19.5"/>
+<use href="#e00b2" x="119.5" y="19.5"/>
+<use href="#e00c5" x="89.5" y="21.5"/>
+<use href="#e00b2" x="89.5" y="19.5"/>
+<use href="#e00b2" x="99.5" y="19.5"/>
+<use href="#e00b2" x="109.5" y="19.5"/>
+<use href="#e00b2" x="79.5" y="19.5"/>
+<use href="#e00c5" x="79.5" y="21.5"/>
+<use href="#e00b2" x="89.5" y="19.5"/>
+<use href="#e00b2" x="99.5" y="19.5"/>
+<use href="#e00c5" x="69.5" y="21.5"/>
+<use href="#e00b2" x="69.5" y="19.5"/>
+<use href="#e00b2" x="79.5" y="19.5"/>
+<use href="#e00b2" x="89.5" y="19.5"/>
+<use href="#e00b2" x="59.5" y="19.5"/>
+<use href="#e00c5" x="59.5" y="21.5"/>
+<use href="#e00b2" x="69.5" y="19.5"/>
+<use href="#e00b2" x="79.5" y="19.5"/>
+<use href="#e00c5" x="49.5" y="21.5"/>
+<use href="#e00b2" x="49.5" y="19.5"/>
+<use href="#e00b2" x="59.5" y="19.5"/>
+<use href="#e00b2" x="69.5" y="19.5"/>
+<use href="#e00b2" x="39.5" y="19.5"/>
+<use href="#e00c5" x="39.5" y="21.5"/>
+<use href="#e00b2" x="49.5" y="19.5"/>
+<use href="#e00b2" x="59.5" y="19.5"/>
+<use href="#e00c5" x="29.5" y="21.5"/>
+<use href="#e00b2" x="29.5" y="19.5"/>
+<use href="#e00b2" x="39.5" y="19.5"/>
+<use href="#e00b2" x="49.5" y="19.5"/>
+<use href="#e00b2" x="19.5" y="19.5"/>
+<use href="#e00c5" x="19.5" y="21.5"/>
+<use href="#e00b2" x="29.5" y="19.5"/>
+<use href="#e00b2" x="39.5" y="19.5"/>
+<use href="#e00b2" x="19.5" y="19.5"/>
+<use href="#e00b2" x="29.5" y="19.5"/>
+<use href="#e00c5" x="9.5" y="21.5"/>
+<use href="#e00b2" x="9.5" y="19.5"/>
+<use href="#e00b2" x="9.5" y="19.5"/>
+<use href="#e00b2" x="19.5" y="19.5"/>
+<use href="#e00c5" x="150.5" y="61.5"/>
+<use href="#e00b2" x="150.5" y="59.5"/>
+<use href="#e00c5" x="162.5" y="61.5"/>
+<use href="#e00b2" x="150.5" y="59.5"/>
+<use href="#e00b2" x="125.5" y="59.5"/>
+<use href="#e00c5" x="125.5" y="61.5"/>
+<use href="#e00b2" x="150.5" y="59.5"/>
+<use href="#e00b2" x="125.5" y="59.5"/>
+<use href="#e00c5" x="114.5" y="61.5"/>
+<use href="#e00b2" x="114.5" y="59.5"/>
+<use href="#e00b2" x="125.5" y="59.5"/>
+<use href="#e00b2" x="114.5" y="59.5"/>
+<use href="#e00b2" x="103.5" y="59.5"/>
+<use href="#e00c5" x="103.5" y="61.5"/>
+<use href="#e00b2" x="114.5" y="59.5"/>
+<use href="#e00b2" x="103.5" y="59.5"/>
+<use href="#e00b2" x="103.5" y="59.5"/>
+<use href="#e00b2" x="92.5" y="59.5"/>
+<use href="#e00b2" x="92.5" y="59.5"/>
+<use href="#e00c5" x="92.5" y="61.5"/>
+<use href="#e00c5" x="69.5" y="39.5"/>
+<use href="#e00b2" x="69.5" y="37.5"/>
+<use href="#e00c5" x="59.5" y="39.5"/>
+<use href="#e00b2" x="59.5" y="37.5"/>
+<use href="#e00b2" x="69.5" y="37.5"/>
+<use href="#e00b2" x="59.5" y="37.5"/>
+<use href="#e00b2" x="49.5" y="37.5"/>
+<use href="#e00c5" x="49.5" y="39.5"/>
+<use href="#e00b2" x="59.5" y="37.5"/>
+<use href="#e00b2" x="49.5" y="37.5"/>
+<use href="#e00c5" x="39.5" y="39.5"/>
+<use href="#e00b2" x="39.5" y="37.5"/>
+<use href="#e00b2" x="49.5" y="37.5"/>
+<use href="#e00b2" x="39.5" y="37.5"/>
+<use href="#e00b2" x="29.5" y="37.5"/>
+<use href="#e00c5" x="29.5" y="39.5"/>
+<use href="#e00b2" x="39.5" y="37.5"/>
+<use href="#e00b2" x="29.5" y="37.5"/>
+<use href="#e00c5" x="19.5" y="39.5"/>
+<use href="#e00b2" x="19.5" y="37.5"/>
+<use href="#e00b2" x="29.5" y="37.5"/>
+<use href="#e00b2" x="19.5" y="37.5"/>
+<use href="#e00c5" x="79.5" y="39.5"/>
+<use href="#e00b2" x="79.5" y="37.5"/>
+<use href="#e00b2" x="79.5" y="37.5"/>
+<use href="#e00b2" x="69.5" y="37.5"/>
+<use href="#e00c2" x="88.5" y="47.5"/>
+<use href="#e00b4" x="84.5" y="47.5"/>
+<use href="#e00b2" x="19.5" y="37.5"/>
+<use href="#e00b2" x="9.5" y="37.5"/>
+<use href="#e00b2" x="9.5" y="37.5"/>
+<use href="#e00c5" x="9.5" y="39.5"/>
+<use href="#e00b2" x="9.5" y="19.5"/>
+<use href="#e00b4" x="3.5" y="37.5"/>
+<use href="#e00b4" x="3.5" y="37.5"/>
+<use href="#e00b2" x="9.5" y="37.5"/>
+<use href="#e00b2" x="19.5" y="104.5"/>
+<use href="#e00c5" x="19.5" y="106.5"/>
+<use href="#e00c5" x="29.5" y="106.5"/>
+<use href="#e00b2" x="29.5" y="104.5"/>
+<use href="#e00b2" x="19.5" y="104.5"/>
+<use href="#e00b2" x="29.5" y="104.5"/>
+<use href="#e00b2" x="39.5" y="104.5"/>
+<use href="#e00c5" x="39.5" y="106.5"/>
+<use href="#e00c2" x="35.5" y="89.5"/>
+<use href="#e00b3" x="33.5" y="104.5"/>
+<use href="#e00c5" x="49.5" y="106.5"/>
+<use href="#e00b2" x="49.5" y="104.5"/>
+<use href="#e00b2" x="39.5" y="104.5"/>
+<use href="#e00b2" x="49.5" y="104.5"/>
+<use href="#e00c5" x="59.5" y="106.5"/>
+<use href="#e00b2" x="59.5" y="104.5"/>
+<use href="#e00b2" x="49.5" y="104.5"/>
+<use href="#e00b2" x="59.5" y="104.5"/>
+<use href="#e00b2" x="69.5" y="104.5"/>
+<use href="#e00c5" x="69.5" y="106.5"/>
+<use href="#e00b2" x="59.5" y="104.5"/>
+<use href="#e00b2" x="69.5" y="104.5"/>
+<use href="#e00c5" x="79.5" y="106.5"/>
+<use href="#e00b2" x="79.5" y="104.5"/>
+<use href="#e00b2" x="69.5" y="104.5"/>
+<use href="#e00b2" x="79.5" y="104.5"/>
+<use href="#e00b2" x="89.5" y="104.5"/>
+<use href="#e00c5" x="89.5" y="106.5"/>
+<use href="#e00b2" x="79.5" y="104.5"/>
+<use href="#e00b2" x="89.5" y="104.5"/>
+<use href="#e00c5" x="99.5" y="106.5"/>
+<use href="#e00b2" x="99.5" y="104.5"/>
+<use href="#e00b2" x="89.5" y="104.5"/>
+<use href="#e00b2" x="99.5" y="104.5"/>
+<use href="#e00b2" x="109.5" y="104.5"/>
+<use href="#e00c5" x="109.5" y="106.5"/>
+<use href="#e00b2" x="99.5" y="104.5"/>
+<use href="#e00b2" x="109.5" y="104.5"/>
+<use href="#e00c5" x="119.5" y="106.5"/>
+<use href="#e00b2" x="119.5" y="104.5"/>
+<use href="#e00b2" x="109.5" y="104.5"/>
+<use href="#e00b2" x="119.5" y="104.5"/>
+<use href="#e00b2" x="129.5" y="104.5"/>
+<use href="#e00c5" x="129.5" y="106.5"/>
+<use href="#e00b2" x="119.5" y="104.5"/>
+<use href="#e00b2" x="129.5" y="104.5"/>
+<use href="#e00c5" x="139.5" y="106.5"/>
+<use href="#e00b2" x="139.5" y="104.5"/>
+<use href="#e00b2" x="129.5" y="104.5"/>
+<use href="#e00b2" x="139.5" y="104.5"/>
+<use href="#e00b2" x="209.5" y="104.5"/>
+<use href="#e00c5" x="209.5" y="106.5"/>
+<use href="#e00c5" x="199.5" y="106.5"/>
+<use href="#e00b2" x="199.5" y="104.5"/>
+<use href="#e00b2" x="209.5" y="104.5"/>
+<use href="#e00c5" x="219.5" y="106.5"/>
+<use href="#e00b2" x="189.5" y="104.5"/>
+<use href="#e00c5" x="189.5" y="106.5"/>
+<use href="#e00b2" x="199.5" y="104.5"/>
+<use href="#e00b2" x="209.5" y="104.5"/>
+<use href="#e00c5" x="179.5" y="106.5"/>
+<use href="#e00b2" x="179.5" y="104.5"/>
+<use href="#e00b2" x="189.5" y="104.5"/>
+<use href="#e00b2" x="199.5" y="104.5"/>
+<use href="#e00b2" x="169.5" y="104.5"/>
+<use href="#e00c5" x="169.5" y="106.5"/>
+<use href="#e00b2" x="179.5" y="104.5"/>
+<use href="#e00b2" x="189.5" y="104.5"/>
+<use href="#e00b2" x="159.5" y="104.5"/>
+<use href="#e00c5" x="159.5" y="106.5"/>
+<use href="#e00b2" x="169.5" y="104.5"/>
+<use href="#e00b2" x="179.5" y="104.5"/>
+<use href="#e00c5" x="149.5" y="106.5"/>
+<use href="#e00b2" x="149.5" y="104.5"/>
+<use href="#e00b2" x="159.5" y="104.5"/>
+<use href="#e00b2" x="169.5" y="104.5"/>
+<use href="#e00b2" x="139.5" y="104.5"/>
+<use href="#e00b2" x="149.5" y="104.5"/>
+<use href="#e00b2" x="149.5" y="104.5"/>
+<use href="#e00b2" x="159.5" y="104.5"/>
+<use href="#e00c5" x="9.5" y="106.5"/>
+<use href="#e00b2" x="9.5" y="104.5"/>
+<use href="#e00b2" x="9.5" y="104.5"/>
+<use href="#e00b2" x="19.5" y="104.5"/>
+<use href="#e00b4" x="3.5" y="37.5"/>
+<use href="#e00b2" x="9.5" y="104.5"/>
+<use href="#e00b2" x="129.5" y="19.5"/>
+<use href="#e00b3" x="170.5" y="19.5"/>
+<use href="#e00b3" x="170.5" y="19.5"/>
+<use href="#e00b3" x="170.5" y="19.5"/>
+<use href="#e00b2" x="199.5" y="19.5"/>
+<use href="#e00b2" x="205.5" y="19.5"/>
+<use href="#e00c5" x="205.5" y="53.5"/>
+<use href="#e00b4" x="199.5" y="35.5"/>
+<use href="#e00b4" x="199.5" y="35.5"/>
+<use href="#e00c5" x="205.5" y="37.5"/>
+<use href="#e00b2" x="199.5" y="19.5"/>
+<use href="#e00b4" x="199.5" y="35.5"/>
+<use href="#e00b2" x="199.5" y="19.5"/>
+<use href="#e00b2" x="205.5" y="19.5"/>
+<use href="#e00b2" x="205.5" y="19.5"/>
+<use href="#e00c5" x="205.5" y="21.5"/>
+<use href="#e00b2" x="92.5" y="59.5"/>
+<use href="#e00b4" x="84.5" y="47.5"/>
+<use href="#e00b4" x="84.5" y="47.5"/>
+<use href="#e00b2" x="79.5" y="37.5"/>
+<use href="#e00b2" x="29.5" y="104.5"/>
+<use href="#e00b3" x="33.5" y="104.5"/>
+<use href="#e00b3" x="33.5" y="104.5"/>
+<use href="#e00b2" x="39.5" y="104.5"/>
+<use href="#e00c1" x="209.5" y="115.5"/>
+<use href="#e00b2" x="149.5" y="34.5"/>
+<use href="#e00c1" x="131.5" y="30.5"/>
+<use href="#e00b4" x="131.5" y="34.5"/>
+<use href="#e00b4" x="131.5" y="34.5"/>
+<use href="#e00c5" x="131.5" y="41.5"/>
+<use href="#e00b4" x="131.5" y="34.5"/>
+<use href="#e00b2" x="149.5" y="34.5"/>
+<use href="#e00b2" x="149.5" y="34.5"/>
+<use href="#e00c1" x="219.5" y="115.5"/>
+<use href="#e00c5" x="39.5" y="84.5"/>
+<use href="#e00c1" x="39.5" y="48.5"/>
+<use href="#e00c5" x="207.5" y="21.5"/>
+<use href="#e00c5" x="41.5" y="106.5"/>
+<use href="#e00c1" x="41.5" y="94.5"/>
+<use href="#e006f" x="111.5" y="13.5"/>
+<use href="#e00c5" x="111.5" y="21.5"/>
+<use href="#e00c5" x="121.5" y="21.5"/>
+<use href="#e006f" x="121.5" y="13.5"/>
+<use href="#e00c5" x="61.5" y="21.5"/>
+<use href="#e006f" x="61.5" y="13.5"/>
+<use href="#e00c5" x="41.5" y="21.5"/>
+<use href="#e006f" x="41.5" y="13.5"/>
+<use href="#e00c5" x="101.5" y="21.5"/>
+<use href="#e006f" x="101.5" y="13.5"/>
+<use href="#e006f" x="51.5" y="13.5"/>
+<use href="#e00c5" x="51.5" y="21.5"/>
+<use href="#e006f" x="71.5" y="13.5"/>
+<use href="#e00c5" x="71.5" y="21.5"/>
+<use href="#e00c5" x="81.5" y="21.5"/>
+<use href="#e006f" x="81.5" y="13.5"/>
+<use href="#e006f" x="31.5" y="13.5"/>
+<use href="#e00c5" x="31.5" y="21.5"/>
+<use href="#e006f" x="91.5" y="13.5"/>
+<use href="#e00c5" x="91.5" y="21.5"/>
+<use href="#e00c5" x="21.5" y="21.5"/>
+<use href="#e006f" x="21.5" y="13.5"/>
+<use href="#e006f" x="11.5" y="13.5"/>
+<use href="#e00c5" x="11.5" y="21.5"/>
+<use href="#e006f" x="131.5" y="13.5"/>
+<use href="#e00c5" x="131.5" y="21.5"/>
+<use href="#e00c5" x="51.5" y="106.5"/>
+<use href="#e00c1" x="51.5" y="94.5"/>
+<use href="#e00c1" x="61.5" y="94.5"/>
+<use href="#e00c5" x="61.5" y="106.5"/>
+<use href="#e00c5" x="71.5" y="106.5"/>
+<use href="#e00c1" x="71.5" y="94.5"/>
+<use href="#e00c1" x="49.5" y="48.5"/>
+<use href="#e00c5" x="49.5" y="84.5"/>
+<use href="#e00c1" x="59.5" y="48.5"/>
+<use href="#e00c5" x="59.5" y="84.5"/>
+<use href="#e00c1" x="69.5" y="48.5"/>
+<use href="#e00c5" x="69.5" y="84.5"/>
+<use href="#e00c1" x="79.5" y="48.5"/>
+<use href="#e00c5" x="79.5" y="84.5"/>
+<use href="#e00c5" x="94.5" y="84.5"/>
+<use href="#e00c1" x="94.5" y="70.5"/>
+<use href="#e00c5" x="105.5" y="84.5"/>
+<use href="#e00c1" x="105.5" y="70.5"/>
+<use href="#e00c1" x="81.5" y="94.5"/>
+<use href="#e00c5" x="81.5" y="106.5"/>
+<use href="#e00c5" x="91.5" y="106.5"/>
+<use href="#e00c1" x="91.5" y="94.5"/>
+<use href="#e00c1" x="101.5" y="94.5"/>
+<use href="#e00c5" x="101.5" y="106.5"/>
+<use href="#e00c5" x="111.5" y="106.5"/>
+<use href="#e00c1" x="111.5" y="94.5"/>
+<use href="#e00c1" x="121.5" y="94.5"/>
+<use href="#e00c5" x="121.5" y="106.5"/>
+<use href="#e00c5" x="161.5" y="106.5"/>
+<use href="#e00c1" x="161.5" y="94.5"/>
+<use href="#e00c5" x="151.5" y="106.5"/>
+<use href="#e00c1" x="151.5" y="94.5"/>
+<use href="#e00c5" x="181.5" y="106.5"/>
+<use href="#e00c1" x="181.5" y="94.5"/>
+<use href="#e00c1" x="171.5" y="94.5"/>
+<use href="#e00c5" x="171.5" y="106.5"/>
+<use href="#e00c5" x="131.5" y="106.5"/>
+<use href="#e00c1" x="131.5" y="94.5"/>
+<use href="#e00c1" x="141.5" y="94.5"/>
+<use href="#e00c5" x="141.5" y="106.5"/>
+<use href="#e00c5" x="203.5" y="53.5"/>
+<use href="#e00b4" x="198.5" y="34.5"/>
+<use href="#e00b4" x="198.5" y="34.5"/>
+<use href="#e00c5" x="203.5" y="37.5"/>
+<use href="#e00b2" x="67.5" y="36.5"/>
+<use href="#e00c5" x="67.5" y="39.5"/>
+<use href="#e00b2" x="57.5" y="36.5"/>
+<use href="#e00c5" x="57.5" y="39.5"/>
+<use href="#e00b2" x="67.5" y="36.5"/>
+<use href="#e00b2" x="57.5" y="36.5"/>
+<use href="#e00c5" x="47.5" y="39.5"/>
+<use href="#e00b2" x="47.5" y="36.5"/>
+<use href="#e00b2" x="57.5" y="36.5"/>
+<use href="#e00b2" x="47.5" y="36.5"/>
+<use href="#e00b2" x="37.5" y="36.5"/>
+<use href="#e00c5" x="37.5" y="39.5"/>
+<use href="#e00b2" x="47.5" y="36.5"/>
+<use href="#e00b2" x="37.5" y="36.5"/>
+<use href="#e00c5" x="27.5" y="39.5"/>
+<use href="#e00b2" x="27.5" y="36.5"/>
+<use href="#e00b2" x="37.5" y="36.5"/>
+<use href="#e00b2" x="27.5" y="36.5"/>
+<use href="#e00b2" x="17.5" y="36.5"/>
+<use href="#e00c5" x="17.5" y="39.5"/>
+<use href="#e00b2" x="27.5" y="36.5"/>
+<use href="#e00b2" x="17.5" y="36.5"/>
+<use href="#e00c5" x="77.5" y="39.5"/>
+<use href="#e00b2" x="77.5" y="36.5"/>
+<use href="#e00b2" x="77.5" y="36.5"/>
+<use href="#e00b2" x="67.5" y="36.5"/>
+<use href="#e00b2" x="148.5" y="58.5"/>
+<use href="#e00c5" x="148.5" y="61.5"/>
+<use href="#e00c5" x="123.5" y="61.5"/>
+<use href="#e00b2" x="123.5" y="58.5"/>
+<use href="#e00b2" x="148.5" y="58.5"/>
+<use href="#e00c5" x="160.5" y="61.5"/>
+<use href="#e00b2" x="112.5" y="58.5"/>
+<use href="#e00c5" x="112.5" y="61.5"/>
+<use href="#e00b2" x="123.5" y="58.5"/>
+<use href="#e00b2" x="148.5" y="58.5"/>
+<use href="#e00c5" x="101.5" y="61.5"/>
+<use href="#e00b2" x="101.5" y="58.5"/>
+<use href="#e00b2" x="112.5" y="58.5"/>
+<use href="#e00b2" x="123.5" y="58.5"/>
+<use href="#e00b2" x="101.5" y="58.5"/>
+<use href="#e00b2" x="112.5" y="58.5"/>
+<use href="#e00c5" x="90.5" y="61.5"/>
+<use href="#e00b2" x="90.5" y="58.5"/>
+<use href="#e00b2" x="90.5" y="58.5"/>
+<use href="#e00b2" x="101.5" y="58.5"/>
+<use href="#e00b2" x="77.5" y="36.5"/>
+<use href="#e00b2" x="90.5" y="58.5"/>
+<use href="#e00b2" x="17.5" y="36.5"/>
+<use href="#e00b2" x="7.5" y="36.5"/>
+<use href="#e00b2" x="7.5" y="36.5"/>
+<use href="#e00c5" x="7.5" y="39.5"/>
+<use href="#e00c5" x="17.5" y="106.5"/>
+<use href="#e00b2" x="17.5" y="103.5"/>
+<use href="#e00b2" x="27.5" y="103.5"/>
+<use href="#e00c5" x="27.5" y="106.5"/>
+<use href="#e00c5" x="37.5" y="106.5"/>
+<use href="#e00b2" x="37.5" y="103.5"/>
+<use href="#e00b2" x="27.5" y="103.5"/>
+<use href="#e00b2" x="17.5" y="103.5"/>
+<use href="#e00c5" x="47.5" y="106.5"/>
+<use href="#e00b2" x="47.5" y="103.5"/>
+<use href="#e00b2" x="37.5" y="103.5"/>
+<use href="#e00b2" x="27.5" y="103.5"/>
+<use href="#e00c5" x="57.5" y="106.5"/>
+<use href="#e00b2" x="57.5" y="103.5"/>
+<use href="#e00b2" x="47.5" y="103.5"/>
+<use href="#e00b2" x="37.5" y="103.5"/>
+<use href="#e00c5" x="67.5" y="106.5"/>
+<use href="#e00b2" x="67.5" y="103.5"/>
+<use href="#e00b2" x="57.5" y="103.5"/>
+<use href="#e00b2" x="47.5" y="103.5"/>
+<use href="#e00b2" x="77.5" y="103.5"/>
+<use href="#e00c5" x="77.5" y="106.5"/>
+<use href="#e00b2" x="67.5" y="103.5"/>
+<use href="#e00b2" x="57.5" y="103.5"/>
+<use href="#e00c5" x="87.5" y="106.5"/>
+<use href="#e00b2" x="87.5" y="103.5"/>
+<use href="#e00b2" x="77.5" y="103.5"/>
+<use href="#e00b2" x="67.5" y="103.5"/>
+<use href="#e00b2" x="97.5" y="103.5"/>
+<use href="#e00c5" x="97.5" y="106.5"/>
+<use href="#e00b2" x="87.5" y="103.5"/>
+<use href="#e00b2" x="77.5" y="103.5"/>
+<use href="#e00c5" x="107.5" y="106.5"/>
+<use href="#e00b2" x="107.5" y="103.5"/>
+<use href="#e00b2" x="97.5" y="103.5"/>
+<use href="#e00b2" x="87.5" y="103.5"/>
+<use href="#e00b2" x="117.5" y="103.5"/>
+<use href="#e00c5" x="117.5" y="106.5"/>
+<use href="#e00b2" x="107.5" y="103.5"/>
+<use href="#e00b2" x="97.5" y="103.5"/>
+<use href="#e00c5" x="127.5" y="106.5"/>
+<use href="#e00b2" x="127.5" y="103.5"/>
+<use href="#e00b2" x="117.5" y="103.5"/>
+<use href="#e00b2" x="107.5" y="103.5"/>
+<use href="#e00b2" x="137.5" y="103.5"/>
+<use href="#e00c5" x="137.5" y="106.5"/>
+<use href="#e00b2" x="127.5" y="103.5"/>
+<use href="#e00b2" x="117.5" y="103.5"/>
+<use href="#e00c5" x="207.5" y="106.5"/>
+<use href="#e00b2" x="207.5" y="103.5"/>
+<use href="#e00b2" x="137.5" y="103.5"/>
+<use href="#e00b2" x="127.5" y="103.5"/>
+<use href="#e00c5" x="217.5" y="106.5"/>
+<use href="#e00b2" x="207.5" y="103.5"/>
+<use href="#e00b2" x="197.5" y="103.5"/>
+<use href="#e00c5" x="197.5" y="106.5"/>
+<use href="#e00b2" x="207.5" y="103.5"/>
+<use href="#e00b2" x="197.5" y="103.5"/>
+<use href="#e00c5" x="187.5" y="106.5"/>
+<use href="#e00b2" x="187.5" y="103.5"/>
+<use href="#e00b2" x="197.5" y="103.5"/>
+<use href="#e00b2" x="187.5" y="103.5"/>
+<use href="#e00b2" x="177.5" y="103.5"/>
+<use href="#e00c5" x="177.5" y="106.5"/>
+<use href="#e00b2" x="187.5" y="103.5"/>
+<use href="#e00b2" x="177.5" y="103.5"/>
+<use href="#e00c5" x="167.5" y="106.5"/>
+<use href="#e00b2" x="167.5" y="103.5"/>
+<use href="#e00b2" x="177.5" y="103.5"/>
+<use href="#e00b2" x="167.5" y="103.5"/>
+<use href="#e00c5" x="157.5" y="106.5"/>
+<use href="#e00b2" x="157.5" y="103.5"/>
+<use href="#e00b2" x="167.5" y="103.5"/>
+<use href="#e00b2" x="157.5" y="103.5"/>
+<use href="#e00b2" x="147.5" y="103.5"/>
+<use href="#e00c5" x="147.5" y="106.5"/>
+<use href="#e00b2" x="157.5" y="103.5"/>
+<use href="#e00b2" x="147.5" y="103.5"/>
+<use href="#e00b2" x="147.5" y="103.5"/>
+<use href="#e00b2" x="137.5" y="103.5"/>
+<use href="#e00b2" x="17.5" y="103.5"/>
+<use href="#e00b2" x="7.5" y="103.5"/>
+<use href="#e00b2" x="7.5" y="103.5"/>
+<use href="#e00c5" x="7.5" y="106.5"/>
+<use href="#e00b2" x="127.5" y="18.5"/>
+<use href="#e00c5" x="127.5" y="21.5"/>
+<use href="#e00c5" x="117.5" y="21.5"/>
+<use href="#e00b2" x="117.5" y="18.5"/>
+<use href="#e00b2" x="107.5" y="18.5"/>
+<use href="#e00c5" x="107.5" y="21.5"/>
+<use href="#e00b2" x="117.5" y="18.5"/>
+<use href="#e00b2" x="127.5" y="18.5"/>
+<use href="#e00c5" x="97.5" y="21.5"/>
+<use href="#e00b2" x="97.5" y="18.5"/>
+<use href="#e00b2" x="107.5" y="18.5"/>
+<use href="#e00b2" x="117.5" y="18.5"/>
+<use href="#e00b2" x="87.5" y="18.5"/>
+<use href="#e00c5" x="87.5" y="21.5"/>
+<use href="#e00b2" x="97.5" y="18.5"/>
+<use href="#e00b2" x="107.5" y="18.5"/>
+<use href="#e00c5" x="77.5" y="21.5"/>
+<use href="#e00b2" x="77.5" y="18.5"/>
+<use href="#e00b2" x="87.5" y="18.5"/>
+<use href="#e00b2" x="97.5" y="18.5"/>
+<use href="#e00b2" x="67.5" y="18.5"/>
+<use href="#e00c5" x="67.5" y="21.5"/>
+<use href="#e00b2" x="77.5" y="18.5"/>
+<use href="#e00b2" x="87.5" y="18.5"/>
+<use href="#e00c5" x="57.5" y="21.5"/>
+<use href="#e00b2" x="57.5" y="18.5"/>
+<use href="#e00b2" x="67.5" y="18.5"/>
+<use href="#e00b2" x="77.5" y="18.5"/>
+<use href="#e00b2" x="47.5" y="18.5"/>
+<use href="#e00c5" x="47.5" y="21.5"/>
+<use href="#e00b2" x="57.5" y="18.5"/>
+<use href="#e00b2" x="67.5" y="18.5"/>
+<use href="#e00c5" x="37.5" y="21.5"/>
+<use href="#e00b2" x="37.5" y="18.5"/>
+<use href="#e00b2" x="47.5" y="18.5"/>
+<use href="#e00b2" x="57.5" y="18.5"/>
+<use href="#e00b2" x="27.5" y="18.5"/>
+<use href="#e00c5" x="27.5" y="21.5"/>
+<use href="#e00b2" x="37.5" y="18.5"/>
+<use href="#e00b2" x="47.5" y="18.5"/>
+<use href="#e00c5" x="17.5" y="21.5"/>
+<use href="#e00b2" x="17.5" y="18.5"/>
+<use href="#e00b2" x="27.5" y="18.5"/>
+<use href="#e00b2" x="37.5" y="18.5"/>
+<use href="#e00b2" x="17.5" y="18.5"/>
+<use href="#e00b2" x="27.5" y="18.5"/>
+<use href="#e00c5" x="7.5" y="21.5"/>
+<use href="#e00b2" x="7.5" y="18.5"/>
+<use href="#e00b2" x="7.5" y="18.5"/>
+<use href="#e00b2" x="17.5" y="18.5"/>
+<use href="#e00b2" x="7.5" y="103.5"/>
+<use href="#e00b4" x="2.5" y="36.5"/>
+<use href="#e00b4" x="2.5" y="36.5"/>
+<use href="#e00b2" x="7.5" y="18.5"/>
+<use href="#e00b2" x="7.5" y="36.5"/>
+<use href="#e00b4" x="2.5" y="36.5"/>
+<use href="#e00b4" x="164.5" y="15.5"/>
+<use href="#e00b4" x="164.5" y="15.5"/>
+<use href="#e00b2" x="127.5" y="18.5"/>
+<use href="#e00b4" x="164.5" y="15.5"/>
+<use href="#e00b2" x="198.5" y="17.5"/>
+<use href="#e00b2" x="203.5" y="17.5"/>
+<use href="#e00b4" x="198.5" y="34.5"/>
+<use href="#e00b2" x="198.5" y="17.5"/>
+<use href="#e00b2" x="198.5" y="17.5"/>
+<use href="#e00b2" x="203.5" y="17.5"/>
+<use href="#e00b2" x="203.5" y="17.5"/>
+<use href="#e00c5" x="203.5" y="21.5"/>
+<defs>
+<path id="e0004" d="M-0.01 0.2757h1.02v.1629h-1.02zM-0.01 0.4186h1.02v.1629h-1.02zM-0.01 0.5614h1.02v.1629h-1.02z" fill="black" shape-rendering="crispEdges"/>
+<path id="e0025" d="M-0.01 0.2757h0.5914v.1629h-0.5914zM-0.01 0.4186h0.5914v.1629h-0.5914zM-0.01 0.5614h0.5914v.1629h-0.5914z" fill="black" shape-rendering="crispEdges"/>
+<path id="e006f" d="M-0.01 0.2757h1.02v.1629h-1.02zM-0.01 0.4186h1.02v.1629h-1.02zM-0.01 0.5614h1.02v.1629h-1.02zM0.1329 0.7043h0.7343v.1629h-0.7343zM0.2757 0.8471h0.4486v.1629h-0.4486z" fill="black" shape-rendering="crispEdges"/>
+<path id="e00b2" d="M0.2757 0.1329h0.4486v.1629h-0.4486zM0.1329 0.2757h0.7343v.1629h-0.7343zM-0.01 0.4186h1.02v.1629h-1.02zM0.1329 0.5614h0.7343v.1629h-0.7343zM0.2757 0.7043h0.4486v.1629h-0.4486zM0.4186 0.8471h0.1629v.1629h-0.1629z" fill="black" shape-rendering="crispEdges"/>
+<path id="e00b3" d="M0.4186 -0.01h0.1629v.1629h-0.1629zM0.2757 0.1329h0.4486v.1629h-0.4486zM0.1329 0.2757h0.7343v.1629h-0.7343zM-0.01 0.4186h1.02v.1629h-1.02zM0.1329 0.5614h0.7343v.1629h-0.7343zM0.2757 0.7043h0.4486v.1629h-0.4486z" fill="black" shape-rendering="crispEdges"/>
+<path id="e00b4" d="M0.4186 -0.01h0.1629v.1629h-0.1629zM0.2757 0.1329h0.4486v.1629h-0.4486zM0.1329 0.2757h0.7343v.1629h-0.7343zM0.1329 0.4186h0.8771v.1629h-0.8771zM0.1329 0.5614h0.7343v.1629h-0.7343zM0.2757 0.7043h0.4486v.1629h-0.4486zM0.4186 0.8471h0.1629v.1629h-0.1629z" fill="black" shape-rendering="crispEdges"/>
+<path id="e00c1" d="M-0.01 0.4186h0.1629v.1629h-0.1629zM0.8471 0.4186h0.1629v.1629h-0.1629zM0.1329 0.5614h0.7343v.1629h-0.7343zM0.2757 0.7043h0.4486v.1629h-0.4486zM0.4186 0.8471h0.1629v.1629h-0.1629z" fill="black" shape-rendering="crispEdges"/>
+<path id="e00c2" d="M-0.01 -0.01h0.1629v.1629h-0.1629zM0.1329 0.1329h0.1629v.1629h-0.1629zM0.1329 0.2757h0.3057v.1629h-0.3057zM-0.01 0.4186h0.5914v.1629h-0.5914zM0.1329 0.5614h0.3057v.1629h-0.3057zM0.1329 0.7043h0.1629v.1629h-0.1629zM-0.01 0.8471h0.1629v.1629h-0.1629z" fill="black" shape-rendering="crispEdges"/>
+<path id="e00c5" d="M-0.01 -0.01h0.1629v.1629h-0.1629zM0.4186 -0.01h0.1629v.1629h-0.1629zM0.8471 -0.01h0.1629v.1629h-0.1629zM0.1329 0.1329h0.7343v.1629h-0.7343zM0.2757 0.2757h0.4486v.1629h-0.4486zM0.4186 0.4186h0.1629v.1629h-0.1629z" fill="black" shape-rendering="crispEdges"/>
+</defs>
+<circle cx="108" cy="22" r="0.4" fill="#d35400"/>
+<circle cx="110" cy="22" r="0.4" fill="#d35400"/>
+<circle cx="112" cy="22" r="0.4" fill="#d35400"/>
+<circle cx="112" cy="31" r="0.4" fill="#d35400"/>
+<circle cx="128" cy="22" r="0.4" fill="#d35400"/>
+<circle cx="130" cy="22" r="0.4" fill="#d35400"/>
+<circle cx="132" cy="22" r="0.4" fill="#d35400"/>
+<circle cx="132" cy="31" r="0.4" fill="#d35400"/>
+<circle cx="91" cy="62" r="0.4" fill="#d35400"/>
+<circle cx="93" cy="62" r="0.4" fill="#d35400"/>
+<circle cx="95" cy="62" r="0.4" fill="#d35400"/>
+<circle cx="95" cy="71" r="0.4" fill="#d35400"/>
+<circle cx="58" cy="22" r="0.4" fill="#d35400"/>
+<circle cx="60" cy="22" r="0.4" fill="#d35400"/>
+<circle cx="62" cy="22" r="0.4" fill="#d35400"/>
+<circle cx="62" cy="31" r="0.4" fill="#d35400"/>
+<circle cx="118" cy="22" r="0.4" fill="#d35400"/>
+<circle cx="120" cy="22" r="0.4" fill="#d35400"/>
+<circle cx="122" cy="22" r="0.4" fill="#d35400"/>
+<circle cx="122" cy="31" r="0.4" fill="#d35400"/>
+<circle cx="102" cy="62" r="0.4" fill="#d35400"/>
+<circle cx="104" cy="62" r="0.4" fill="#d35400"/>
+<circle cx="106" cy="62" r="0.4" fill="#d35400"/>
+<circle cx="106" cy="71" r="0.4" fill="#d35400"/>
+<circle cx="204" cy="38" r="0.4" fill="#d35400"/>
+<circle cx="206" cy="38" r="0.4" fill="#d35400"/>
+<circle cx="208" cy="38" r="0.4" fill="#d35400"/>
+<circle cx="208" cy="47" r="0.4" fill="#d35400"/>
+<circle cx="38" cy="22" r="0.4" fill="#d35400"/>
+<circle cx="40" cy="22" r="0.4" fill="#d35400"/>
+<circle cx="42" cy="22" r="0.4" fill="#d35400"/>
+<circle cx="42" cy="31" r="0.4" fill="#d35400"/>
+<circle cx="38" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="40" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="42" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="40" cy="116" r="0.4" fill="#d35400"/>
+<circle cx="78" cy="22" r="0.4" fill="#d35400"/>
+<circle cx="80" cy="22" r="0.4" fill="#d35400"/>
+<circle cx="82" cy="22" r="0.4" fill="#d35400"/>
+<circle cx="82" cy="31" r="0.4" fill="#d35400"/>
+<circle cx="204" cy="22" r="0.4" fill="#d35400"/>
+<circle cx="206" cy="22" r="0.4" fill="#d35400"/>
+<circle cx="208" cy="22" r="0.4" fill="#d35400"/>
+<circle cx="208" cy="31" r="0.4" fill="#d35400"/>
+<circle cx="204" cy="54" r="0.4" fill="#d35400"/>
+<circle cx="206" cy="54" r="0.4" fill="#d35400"/>
+<circle cx="208" cy="54" r="0.4" fill="#d35400"/>
+<circle cx="208" cy="63" r="0.4" fill="#d35400"/>
+<circle cx="128" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="130" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="132" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="130" cy="116" r="0.4" fill="#d35400"/>
+<circle cx="138" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="140" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="142" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="140" cy="116" r="0.4" fill="#d35400"/>
+<circle cx="218" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="220" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="222" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="220" cy="116" r="0.4" fill="#d35400"/>
+<circle cx="198" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="200" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="202" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="200" cy="116" r="0.4" fill="#d35400"/>
+<circle cx="178" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="180" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="182" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="180" cy="116" r="0.4" fill="#d35400"/>
+<circle cx="168" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="170" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="172" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="170" cy="116" r="0.4" fill="#d35400"/>
+<circle cx="158" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="160" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="162" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="160" cy="116" r="0.4" fill="#d35400"/>
+<circle cx="98" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="100" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="102" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="100" cy="116" r="0.4" fill="#d35400"/>
+<circle cx="88" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="90" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="92" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="90" cy="116" r="0.4" fill="#d35400"/>
+<circle cx="124" cy="62" r="0.4" fill="#d35400"/>
+<circle cx="126" cy="62" r="0.4" fill="#d35400"/>
+<circle cx="128" cy="62" r="0.4" fill="#d35400"/>
+<circle cx="128" cy="71" r="0.4" fill="#d35400"/>
+<circle cx="161" cy="62" r="0.4" fill="#d35400"/>
+<circle cx="163" cy="62" r="0.4" fill="#d35400"/>
+<circle cx="165" cy="62" r="0.4" fill="#d35400"/>
+<circle cx="165" cy="71" r="0.4" fill="#d35400"/>
+<circle cx="28" cy="40" r="0.4" fill="#d35400"/>
+<circle cx="30" cy="40" r="0.4" fill="#d35400"/>
+<circle cx="32" cy="40" r="0.4" fill="#d35400"/>
+<circle cx="30" cy="49" r="0.4" fill="#d35400"/>
+<circle cx="149" cy="62" r="0.4" fill="#d35400"/>
+<circle cx="151" cy="62" r="0.4" fill="#d35400"/>
+<circle cx="153" cy="62" r="0.4" fill="#d35400"/>
+<circle cx="153" cy="71" r="0.4" fill="#d35400"/>
+<circle cx="18" cy="40" r="0.4" fill="#d35400"/>
+<circle cx="20" cy="40" r="0.4" fill="#d35400"/>
+<circle cx="22" cy="40" r="0.4" fill="#d35400"/>
+<circle cx="20" cy="49" r="0.4" fill="#d35400"/>
+<circle cx="48" cy="22" r="0.4" fill="#d35400"/>
+<circle cx="50" cy="22" r="0.4" fill="#d35400"/>
+<circle cx="52" cy="22" r="0.4" fill="#d35400"/>
+<circle cx="52" cy="31" r="0.4" fill="#d35400"/>
+<circle cx="68" cy="22" r="0.4" fill="#d35400"/>
+<circle cx="70" cy="22" r="0.4" fill="#d35400"/>
+<circle cx="72" cy="22" r="0.4" fill="#d35400"/>
+<circle cx="72" cy="31" r="0.4" fill="#d35400"/>
+<circle cx="88" cy="22" r="0.4" fill="#d35400"/>
+<circle cx="90" cy="22" r="0.4" fill="#d35400"/>
+<circle cx="92" cy="22" r="0.4" fill="#d35400"/>
+<circle cx="92" cy="31" r="0.4" fill="#d35400"/>
+<circle cx="98" cy="22" r="0.4" fill="#d35400"/>
+<circle cx="100" cy="22" r="0.4" fill="#d35400"/>
+<circle cx="102" cy="22" r="0.4" fill="#d35400"/>
+<circle cx="102" cy="31" r="0.4" fill="#d35400"/>
+<circle cx="48" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="50" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="52" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="50" cy="116" r="0.4" fill="#d35400"/>
+<circle cx="113" cy="62" r="0.4" fill="#d35400"/>
+<circle cx="115" cy="62" r="0.4" fill="#d35400"/>
+<circle cx="117" cy="62" r="0.4" fill="#d35400"/>
+<circle cx="117" cy="71" r="0.4" fill="#d35400"/>
+<circle cx="108" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="110" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="112" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="110" cy="116" r="0.4" fill="#d35400"/>
+<circle cx="118" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="120" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="122" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="120" cy="116" r="0.4" fill="#d35400"/>
+<circle cx="148" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="150" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="152" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="150" cy="116" r="0.4" fill="#d35400"/>
+<circle cx="188" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="190" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="192" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="190" cy="116" r="0.4" fill="#d35400"/>
+<circle cx="208" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="210" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="212" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="210" cy="116" r="0.4" fill="#d35400"/>
+<circle cx="28" cy="22" r="0.4" fill="#d35400"/>
+<circle cx="30" cy="22" r="0.4" fill="#d35400"/>
+<circle cx="32" cy="22" r="0.4" fill="#d35400"/>
+<circle cx="32" cy="31" r="0.4" fill="#d35400"/>
+<circle cx="8" cy="22" r="0.4" fill="#d35400"/>
+<circle cx="10" cy="22" r="0.4" fill="#d35400"/>
+<circle cx="12" cy="22" r="0.4" fill="#d35400"/>
+<circle cx="12" cy="31" r="0.4" fill="#d35400"/>
+<circle cx="18" cy="22" r="0.4" fill="#d35400"/>
+<circle cx="20" cy="22" r="0.4" fill="#d35400"/>
+<circle cx="22" cy="22" r="0.4" fill="#d35400"/>
+<circle cx="22" cy="31" r="0.4" fill="#d35400"/>
+<circle cx="38" cy="40" r="0.4" fill="#d35400"/>
+<circle cx="40" cy="40" r="0.4" fill="#d35400"/>
+<circle cx="42" cy="40" r="0.4" fill="#d35400"/>
+<circle cx="40" cy="49" r="0.4" fill="#d35400"/>
+<circle cx="48" cy="40" r="0.4" fill="#d35400"/>
+<circle cx="50" cy="40" r="0.4" fill="#d35400"/>
+<circle cx="52" cy="40" r="0.4" fill="#d35400"/>
+<circle cx="50" cy="49" r="0.4" fill="#d35400"/>
+<circle cx="68" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="70" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="72" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="70" cy="116" r="0.4" fill="#d35400"/>
+<circle cx="92" cy="42" r="0.4" fill="#d35400"/>
+<circle cx="102" cy="42" r="0.4" fill="#d35400"/>
+<circle cx="112" cy="42" r="0.4" fill="#d35400"/>
+<circle cx="122" cy="42" r="0.4" fill="#d35400"/>
+<circle cx="132" cy="42" r="0.4" fill="#d35400"/>
+<circle cx="95" cy="52" r="0.4" fill="#d35400"/>
+<circle cx="106" cy="52" r="0.4" fill="#d35400"/>
+<circle cx="117" cy="52" r="0.4" fill="#d35400"/>
+<circle cx="128" cy="52" r="0.4" fill="#d35400"/>
+<circle cx="89" cy="48" r="0.4" fill="#d35400"/>
+<circle cx="8" cy="40" r="0.4" fill="#d35400"/>
+<circle cx="10" cy="40" r="0.4" fill="#d35400"/>
+<circle cx="12" cy="40" r="0.4" fill="#d35400"/>
+<circle cx="10" cy="49" r="0.4" fill="#d35400"/>
+<circle cx="8" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="10" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="12" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="10" cy="116" r="0.4" fill="#d35400"/>
+<circle cx="78" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="80" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="82" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="80" cy="116" r="0.4" fill="#d35400"/>
+<circle cx="58" cy="40" r="0.4" fill="#d35400"/>
+<circle cx="60" cy="40" r="0.4" fill="#d35400"/>
+<circle cx="62" cy="40" r="0.4" fill="#d35400"/>
+<circle cx="60" cy="49" r="0.4" fill="#d35400"/>
+<circle cx="68" cy="40" r="0.4" fill="#d35400"/>
+<circle cx="70" cy="40" r="0.4" fill="#d35400"/>
+<circle cx="72" cy="40" r="0.4" fill="#d35400"/>
+<circle cx="70" cy="49" r="0.4" fill="#d35400"/>
+<circle cx="78" cy="40" r="0.4" fill="#d35400"/>
+<circle cx="80" cy="40" r="0.4" fill="#d35400"/>
+<circle cx="82" cy="40" r="0.4" fill="#d35400"/>
+<circle cx="80" cy="49" r="0.4" fill="#d35400"/>
+<circle cx="18" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="20" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="22" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="20" cy="116" r="0.4" fill="#d35400"/>
+<circle cx="28" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="30" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="32" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="30" cy="116" r="0.4" fill="#d35400"/>
+<circle cx="58" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="60" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="62" cy="107" r="0.4" fill="#d35400"/>
+<circle cx="60" cy="116" r="0.4" fill="#d35400"/>
+<circle cx="40" cy="85" r="0.4" fill="#d35400"/>
+<circle cx="50" cy="85" r="0.4" fill="#d35400"/>
+<circle cx="60" cy="85" r="0.4" fill="#d35400"/>
+<circle cx="70" cy="85" r="0.4" fill="#d35400"/>
+<circle cx="80" cy="85" r="0.4" fill="#d35400"/>
+<circle cx="95" cy="85" r="0.4" fill="#d35400"/>
+<circle cx="106" cy="85" r="0.4" fill="#d35400"/>
+<circle cx="42" cy="95" r="0.4" fill="#d35400"/>
+<circle cx="52" cy="95" r="0.4" fill="#d35400"/>
+<circle cx="62" cy="95" r="0.4" fill="#d35400"/>
+<circle cx="72" cy="95" r="0.4" fill="#d35400"/>
+<circle cx="82" cy="95" r="0.4" fill="#d35400"/>
+<circle cx="92" cy="95" r="0.4" fill="#d35400"/>
+<circle cx="102" cy="95" r="0.4" fill="#d35400"/>
+<circle cx="112" cy="95" r="0.4" fill="#d35400"/>
+<circle cx="122" cy="95" r="0.4" fill="#d35400"/>
+<circle cx="132" cy="95" r="0.4" fill="#d35400"/>
+<circle cx="142" cy="95" r="0.4" fill="#d35400"/>
+<circle cx="152" cy="95" r="0.4" fill="#d35400"/>
+<circle cx="162" cy="95" r="0.4" fill="#d35400"/>
+<circle cx="172" cy="95" r="0.4" fill="#d35400"/>
+<circle cx="182" cy="95" r="0.4" fill="#d35400"/>
+<circle cx="36" cy="90" r="0.4" fill="#d35400"/>
+<text x="165.5" y="75" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">OCT3</text>
+<text x="4.5" y="12" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">LOGBUS</text>
+<text x="18.5" y="13" fill="#555" font-size="1.45" dominant-baseline="central" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve">LOG(0:12)</text>
+<text x="14.5" y="13" fill="#555" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">13</text>
+<text x="184.5" y="143" fill="#555" font-size="1.45" dominant-baseline="central" textLength="15" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DATE: 7-9-84 DP</text>
+<text x="208.5" y="51" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="5" lengthAdjust="spacingAndGlyphs" xml:space="preserve">FAN2D</text>
+<text x="217.5" y="65" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="5" lengthAdjust="spacingAndGlyphs" xml:space="preserve">FAN3D</text>
+<text x="128.5" y="134" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="3" lengthAdjust="spacingAndGlyphs" xml:space="preserve">XB5</text>
+<text x="208.5" y="35" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="5" lengthAdjust="spacingAndGlyphs" xml:space="preserve">FAN1D</text>
+<text x="128.5" y="79" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">OCT1</text>
+<text x="105.5" y="33" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="5" lengthAdjust="spacingAndGlyphs" xml:space="preserve">X1B11</text>
+<text x="106.5" y="26" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="106.5" y="30" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="117.5" y="81" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">OCT0</text>
+<text x="125.5" y="33" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="5" lengthAdjust="spacingAndGlyphs" xml:space="preserve">X1B13</text>
+<text x="126.5" y="26" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="126.5" y="30" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="88.5" y="73" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="5" lengthAdjust="spacingAndGlyphs" xml:space="preserve">X1B14</text>
+<text x="89.5" y="66" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="89.5" y="70" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="55.5" y="33" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">X1B6</text>
+<text x="56.5" y="26" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="56.5" y="30" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="115.5" y="33" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="5" lengthAdjust="spacingAndGlyphs" xml:space="preserve">X1B12</text>
+<text x="116.5" y="26" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="116.5" y="30" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="99.5" y="73" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="5" lengthAdjust="spacingAndGlyphs" xml:space="preserve">X1B15</text>
+<text x="100.5" y="66" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="100.5" y="70" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="187.5" y="129" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="5" lengthAdjust="spacingAndGlyphs" xml:space="preserve">OCT0D</text>
+<text x="202.5" y="42" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="202.5" y="46" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="35.5" y="33" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">X1B4</text>
+<text x="36.5" y="26" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="36.5" y="30" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="36.5" y="111" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="36.5" y="115" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="75.5" y="33" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">X1B8</text>
+<text x="76.5" y="26" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="76.5" y="30" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="202.5" y="26" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="202.5" y="30" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="153.5" y="77" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">OCT2</text>
+<text x="202.5" y="58" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="202.5" y="62" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="118.5" y="134" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="3" lengthAdjust="spacingAndGlyphs" xml:space="preserve">XB4</text>
+<text x="98.5" y="134" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="3" lengthAdjust="spacingAndGlyphs" xml:space="preserve">XB2</text>
+<text x="88.5" y="134" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="3" lengthAdjust="spacingAndGlyphs" xml:space="preserve">XB1</text>
+<text x="78.5" y="134" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="3" lengthAdjust="spacingAndGlyphs" xml:space="preserve">XB0</text>
+<text x="67.5" y="134" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">XSL3</text>
+<text x="57.5" y="134" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">XSL2</text>
+<text x="47.5" y="134" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">XSL1</text>
+<text x="37.5" y="134" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">XSL0</text>
+<text x="27.5" y="134" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">PT2D</text>
+<text x="17.5" y="134" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">PT1D</text>
+<text x="7.5" y="134" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">PT0D</text>
+<text x="108.5" y="134" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="3" lengthAdjust="spacingAndGlyphs" xml:space="preserve">XB3</text>
+<text x="138.5" y="134" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="3" lengthAdjust="spacingAndGlyphs" xml:space="preserve">XB6</text>
+<text x="126.5" y="111" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="126.5" y="115" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="124.5" y="118" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="5" lengthAdjust="spacingAndGlyphs" xml:space="preserve">X1B28</text>
+<text x="136.5" y="111" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="136.5" y="115" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="134.5" y="118" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="5" lengthAdjust="spacingAndGlyphs" xml:space="preserve">X1B29</text>
+<text x="148.5" y="134" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="3" lengthAdjust="spacingAndGlyphs" xml:space="preserve">XB7</text>
+<text x="216.5" y="111" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="216.5" y="115" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="158.5" y="134" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="3" lengthAdjust="spacingAndGlyphs" xml:space="preserve">XB8</text>
+<text x="168.5" y="134" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="3" lengthAdjust="spacingAndGlyphs" xml:space="preserve">XB9</text>
+<text x="177.5" y="129" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">XB10</text>
+<text x="196.5" y="111" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="196.5" y="115" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="176.5" y="111" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="176.5" y="115" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="166.5" y="111" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="166.5" y="115" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="156.5" y="111" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="156.5" y="115" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="154.5" y="118" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="5" lengthAdjust="spacingAndGlyphs" xml:space="preserve">X1B31</text>
+<text x="96.5" y="111" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="96.5" y="115" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="94.5" y="118" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="5" lengthAdjust="spacingAndGlyphs" xml:space="preserve">X1B25</text>
+<text x="86.5" y="111" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="86.5" y="115" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="84.5" y="118" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="5" lengthAdjust="spacingAndGlyphs" xml:space="preserve">X1B24</text>
+<text x="121.5" y="73" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="5" lengthAdjust="spacingAndGlyphs" xml:space="preserve">X1B17</text>
+<text x="122.5" y="66" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="122.5" y="70" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="159.5" y="66" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="159.5" y="70" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="26.5" y="44" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="26.5" y="48" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="24.5" y="51" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="5" lengthAdjust="spacingAndGlyphs" xml:space="preserve">X1B18</text>
+<text x="147.5" y="66" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="147.5" y="70" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="16.5" y="44" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="16.5" y="48" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="45.5" y="33" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">X1B5</text>
+<text x="46.5" y="26" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="46.5" y="30" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="65.5" y="33" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">X1B7</text>
+<text x="66.5" y="26" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="66.5" y="30" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="85.5" y="33" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">X1B9</text>
+<text x="86.5" y="26" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="86.5" y="30" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="95.5" y="33" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="5" lengthAdjust="spacingAndGlyphs" xml:space="preserve">X1B10</text>
+<text x="96.5" y="26" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="96.5" y="30" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="46.5" y="111" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="46.5" y="115" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="110.5" y="73" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="5" lengthAdjust="spacingAndGlyphs" xml:space="preserve">X1B16</text>
+<text x="111.5" y="66" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="111.5" y="70" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="197.5" y="129" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="5" lengthAdjust="spacingAndGlyphs" xml:space="preserve">OCT1D</text>
+<text x="106.5" y="111" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="106.5" y="115" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="104.5" y="118" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="5" lengthAdjust="spacingAndGlyphs" xml:space="preserve">X1B26</text>
+<text x="116.5" y="111" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="116.5" y="115" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="114.5" y="118" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="5" lengthAdjust="spacingAndGlyphs" xml:space="preserve">X1B27</text>
+<text x="146.5" y="111" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="146.5" y="115" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="144.5" y="118" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="5" lengthAdjust="spacingAndGlyphs" xml:space="preserve">X1B30</text>
+<text x="186.5" y="111" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="186.5" y="115" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="206.5" y="111" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="206.5" y="115" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="153.5" y="57" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">XRM234</text>
+<text x="165.5" y="57" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">XROR34</text>
+<text x="25.5" y="33" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">X1B3</text>
+<text x="26.5" y="26" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="26.5" y="30" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="5.5" y="33" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">X1B1</text>
+<text x="6.5" y="26" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="6.5" y="30" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="15.5" y="33" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">X1B2</text>
+<text x="16.5" y="26" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="16.5" y="30" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="36.5" y="44" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="36.5" y="48" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="34.5" y="51" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="5" lengthAdjust="spacingAndGlyphs" xml:space="preserve">X1B19</text>
+<text x="46.5" y="44" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="46.5" y="48" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="44.5" y="51" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="5" lengthAdjust="spacingAndGlyphs" xml:space="preserve">X1B20</text>
+<text x="66.5" y="111" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="66.5" y="115" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="64.5" y="118" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="5" lengthAdjust="spacingAndGlyphs" xml:space="preserve">X1B22</text>
+<text x="169.5" y="7" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="3" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CLK</text>
+<text x="207.5" y="129" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="5" lengthAdjust="spacingAndGlyphs" xml:space="preserve">OCT2D</text>
+<text x="132.5" y="34" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="5" lengthAdjust="spacingAndGlyphs" xml:space="preserve">XROA4</text>
+<text x="217.5" y="129" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="5" lengthAdjust="spacingAndGlyphs" xml:space="preserve">OCT3D</text>
+<text x="206.5" y="7" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="3" lengthAdjust="spacingAndGlyphs" xml:space="preserve">FAN</text>
+<text x="112.5" y="15" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="5" lengthAdjust="spacingAndGlyphs" xml:space="preserve">LOG10</text>
+<text x="122.5" y="15" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="5" lengthAdjust="spacingAndGlyphs" xml:space="preserve">LOG11</text>
+<text x="62.5" y="15" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">LOG5</text>
+<text x="42.5" y="15" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">LOG3</text>
+<text x="102.5" y="15" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">LOG9</text>
+<text x="52.5" y="15" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">LOG4</text>
+<text x="72.5" y="15" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">LOG6</text>
+<text x="82.5" y="15" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">LOG7</text>
+<text x="32.5" y="15" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">LOG2</text>
+<text x="92.5" y="15" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">LOG8</text>
+<text x="22.5" y="15" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">LOG1</text>
+<text x="12.5" y="15" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">LOG0</text>
+<text x="132.5" y="15" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="5" lengthAdjust="spacingAndGlyphs" xml:space="preserve">LOG12</text>
+<text x="105.5" y="46" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">OCTSPL</text>
+<text x="100.5" y="50" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">I</text>
+<text x="6.5" y="44" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="6.5" y="48" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="6.5" y="111" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="6.5" y="115" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="4.5" y="118" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="5" lengthAdjust="spacingAndGlyphs" xml:space="preserve">X1B21</text>
+<text x="76.5" y="111" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="76.5" y="115" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="74.5" y="118" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="5" lengthAdjust="spacingAndGlyphs" xml:space="preserve">X1B23</text>
+<text x="56.5" y="44" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="56.5" y="48" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="66.5" y="44" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="66.5" y="48" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="76.5" y="44" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="76.5" y="48" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="16.5" y="111" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="16.5" y="115" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="26.5" y="111" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="26.5" y="115" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="56.5" y="111" fill="#c0392b" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DL</text>
+<text x="56.5" y="115" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">N</text>
+<text x="162.5" y="7" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CLKN</text>
+<text x="117.5" y="88" fill="#1a8a3a" font-size="1.45" dominant-baseline="central" textLength="7" lengthAdjust="spacingAndGlyphs" xml:space="preserve">EXROMBS</text>
+<text x="93.5" y="90" fill="#555" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">I</text>
+<text x="204.5" y="147" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">16</text>
+<text x="111.5" y="30" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="106.5" y="23" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="109.5" y="23" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="111.5" y="23" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="131.5" y="30" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="126.5" y="23" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="129.5" y="23" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="131.5" y="23" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="94.5" y="70" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="89.5" y="63" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="92.5" y="63" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="94.5" y="63" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="61.5" y="30" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="56.5" y="23" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="59.5" y="23" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="61.5" y="23" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="121.5" y="30" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="116.5" y="23" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="119.5" y="23" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="121.5" y="23" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="105.5" y="70" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="100.5" y="63" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="103.5" y="63" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="105.5" y="63" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="207.5" y="46" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="202.5" y="39" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="205.5" y="39" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="207.5" y="39" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="41.5" y="30" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="36.5" y="23" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="39.5" y="23" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="41.5" y="23" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="39.5" y="115" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="36.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="39.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="41.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="81.5" y="30" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="76.5" y="23" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="79.5" y="23" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="81.5" y="23" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="207.5" y="30" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="202.5" y="23" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="205.5" y="23" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="207.5" y="23" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="207.5" y="62" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="202.5" y="55" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="205.5" y="55" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="207.5" y="55" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="184.5" y="139" fill="#999" font-size="1.45" dominant-baseline="central" textLength="13" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DATE: 11/3/83</text>
+<text x="129.5" y="115" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="126.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="129.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="131.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="139.5" y="115" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="136.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="139.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="141.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="219.5" y="115" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="216.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="219.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="221.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="199.5" y="115" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="196.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="199.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="201.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="220.5" y="147" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">B</text>
+<text x="179.5" y="115" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="176.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="179.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="181.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="169.5" y="115" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="166.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="169.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="171.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="159.5" y="115" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="156.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="159.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="161.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="99.5" y="115" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="96.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="99.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="101.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="89.5" y="115" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="86.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="89.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="91.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="127.5" y="70" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="122.5" y="63" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="125.5" y="63" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="127.5" y="63" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="164.5" y="70" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="159.5" y="63" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="162.5" y="63" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="164.5" y="63" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="29.5" y="48" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="26.5" y="41" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="29.5" y="41" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="31.5" y="41" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="152.5" y="70" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="147.5" y="63" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="150.5" y="63" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="152.5" y="63" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="19.5" y="48" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="16.5" y="41" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="19.5" y="41" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="21.5" y="41" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="51.5" y="30" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="46.5" y="23" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="49.5" y="23" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="51.5" y="23" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="71.5" y="30" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="66.5" y="23" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="69.5" y="23" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="71.5" y="23" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="91.5" y="30" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="86.5" y="23" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="89.5" y="23" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="91.5" y="23" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="101.5" y="30" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="96.5" y="23" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="99.5" y="23" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="101.5" y="23" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="49.5" y="115" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="46.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="49.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="51.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="116.5" y="70" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="111.5" y="63" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="114.5" y="63" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="116.5" y="63" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="109.5" y="115" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="106.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="109.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="111.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="119.5" y="115" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="116.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="119.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="121.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="149.5" y="115" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="146.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="149.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="151.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="189.5" y="115" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="186.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="189.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="191.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="209.5" y="115" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="206.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="209.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="211.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="31.5" y="30" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="26.5" y="23" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="29.5" y="23" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="31.5" y="23" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="11.5" y="30" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="6.5" y="23" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="9.5" y="23" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="11.5" y="23" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="21.5" y="30" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="16.5" y="23" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="19.5" y="23" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="21.5" y="23" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="39.5" y="48" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="36.5" y="41" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="39.5" y="41" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="41.5" y="41" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="49.5" y="48" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="46.5" y="41" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="49.5" y="41" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="51.5" y="41" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="69.5" y="115" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="66.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="69.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="71.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="210.5" y="147" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">52</text>
+<text x="185.5" y="137" fill="#999" font-size="1.45" dominant-baseline="central" textLength="11" lengthAdjust="spacingAndGlyphs" xml:space="preserve">KAKU/SERGIO</text>
+<text x="204.5" y="141" fill="#999" font-size="1.45" dominant-baseline="central" textLength="13" lengthAdjust="spacingAndGlyphs" xml:space="preserve">AMY - XROM .1</text>
+<text x="184.5" y="141" fill="#999" font-size="1.45" dominant-baseline="central" textLength="13" lengthAdjust="spacingAndGlyphs" xml:space="preserve">DATE: 6/15/84</text>
+<text x="116.5" y="47" fill="#999" font-size="1.45" dominant-baseline="central" textLength="8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">(32 X 4)</text>
+<text x="127.5" y="51" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q3</text>
+<text x="116.5" y="51" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q2</text>
+<text x="105.5" y="51" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q1</text>
+<text x="94.5" y="51" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q0</text>
+<text x="89.5" y="48" fill="#999" font-size="1.45" dominant-baseline="central" textLength="3" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CLK</text>
+<text x="91.5" y="43" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">A0</text>
+<text x="101.5" y="43" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">A1</text>
+<text x="111.5" y="43" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">A2</text>
+<text x="121.5" y="43" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">A3</text>
+<text x="131.5" y="43" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">A4</text>
+<text x="6.5" y="41" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="9.5" y="41" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="11.5" y="41" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="9.5" y="48" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="9.5" y="115" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="6.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="9.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="11.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="79.5" y="115" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="76.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="79.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="81.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="59.5" y="48" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="56.5" y="41" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="59.5" y="41" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="61.5" y="41" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="69.5" y="48" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="66.5" y="41" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="69.5" y="41" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="71.5" y="41" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="79.5" y="48" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="76.5" y="41" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="79.5" y="41" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="81.5" y="41" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="19.5" y="115" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="16.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="19.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="21.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="29.5" y="115" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="26.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="29.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="31.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="59.5" y="115" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q</text>
+<text x="56.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CN</text>
+<text x="59.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">C</text>
+<text x="61.5" y="108" fill="#999" font-size="1.45" dominant-baseline="central" textLength="1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">D</text>
+<text x="107.5" y="91" fill="#999" font-size="1.45" dominant-baseline="central" textLength="32" lengthAdjust="spacingAndGlyphs" xml:space="preserve">EXP ROM - BASE &amp; SLOPE (96 X 15)</text>
+<text x="181.5" y="94" fill="#999" font-size="1.45" dominant-baseline="central" textLength="3" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q14</text>
+<text x="171.5" y="94" fill="#999" font-size="1.45" dominant-baseline="central" textLength="3" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q13</text>
+<text x="161.5" y="94" fill="#999" font-size="1.45" dominant-baseline="central" textLength="3" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q12</text>
+<text x="151.5" y="94" fill="#999" font-size="1.45" dominant-baseline="central" textLength="3" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q11</text>
+<text x="141.5" y="94" fill="#999" font-size="1.45" dominant-baseline="central" textLength="3" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q10</text>
+<text x="131.5" y="94" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q9</text>
+<text x="121.5" y="94" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q8</text>
+<text x="111.5" y="94" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q7</text>
+<text x="101.5" y="94" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q6</text>
+<text x="91.5" y="94" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q5</text>
+<text x="81.5" y="94" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q4</text>
+<text x="71.5" y="94" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q3</text>
+<text x="61.5" y="94" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q2</text>
+<text x="51.5" y="94" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q1</text>
+<text x="41.5" y="94" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Q0</text>
+<text x="105.5" y="86" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">A6</text>
+<text x="94.5" y="86" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">A5</text>
+<text x="79.5" y="86" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">A4</text>
+<text x="69.5" y="86" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">A3</text>
+<text x="59.5" y="86" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">A2</text>
+<text x="49.5" y="86" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">A1</text>
+<text x="39.5" y="86" fill="#999" font-size="1.45" dominant-baseline="central" textLength="2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">A0</text>
+<text x="36.5" y="90" fill="#999" font-size="1.45" dominant-baseline="central" textLength="3" lengthAdjust="spacingAndGlyphs" xml:space="preserve">CLK</text>
+<defs>
+<path id="t0070" d="M0.1329 0.7043h0.3057v.1629h-0.3057zM0.1329 0.8471h0.3057v.1629h-0.3057z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0108" d="M0.4186 -0.01h0.1629v.1629h-0.1629zM0.2757 0.1329h0.1629v.1629h-0.1629zM0.5614 0.1329h0.1629v.1629h-0.1629zM0.1329 0.2757h0.1629v.1629h-0.1629zM0.7043 0.2757h0.1629v.1629h-0.1629zM0.1329 0.4186h0.1629v.1629h-0.1629zM0.7043 0.4186h0.1629v.1629h-0.1629zM0.1329 0.5614h0.7343v.1629h-0.7343zM0.1329 0.7043h0.1629v.1629h-0.1629zM0.7043 0.7043h0.1629v.1629h-0.1629zM0.1329 0.8471h0.1629v.1629h-0.1629zM0.7043 0.8471h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0138" d="M0.2757 -0.01h0.5914v.1629h-0.5914zM0.1329 0.1329h0.1629v.1629h-0.1629zM0.1329 0.2757h0.1629v.1629h-0.1629zM0.1329 0.4186h0.1629v.1629h-0.1629zM0.4186 0.4186h0.4486v.1629h-0.4486zM0.1329 0.5614h0.1629v.1629h-0.1629zM0.7043 0.5614h0.1629v.1629h-0.1629zM0.1329 0.7043h0.1629v.1629h-0.1629zM0.7043 0.7043h0.1629v.1629h-0.1629zM0.2757 0.8471h0.5914v.1629h-0.5914z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0148" d="M0.2757 -0.01h0.4486v.1629h-0.4486zM0.4186 0.1329h0.1629v.1629h-0.1629zM0.4186 0.2757h0.1629v.1629h-0.1629zM0.4186 0.4186h0.1629v.1629h-0.1629zM0.4186 0.5614h0.1629v.1629h-0.1629zM0.4186 0.7043h0.1629v.1629h-0.1629zM0.2757 0.8471h0.4486v.1629h-0.4486z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0190" d="M0.1329 -0.01h0.5914v.1629h-0.5914zM0.1329 0.1329h0.1629v.1629h-0.1629zM0.7043 0.1329h0.1629v.1629h-0.1629zM0.1329 0.2757h0.1629v.1629h-0.1629zM0.7043 0.2757h0.1629v.1629h-0.1629zM0.1329 0.4186h0.5914v.1629h-0.5914zM0.1329 0.5614h0.1629v.1629h-0.1629zM0.4186 0.5614h0.1629v.1629h-0.1629zM0.1329 0.7043h0.1629v.1629h-0.1629zM0.5614 0.7043h0.1629v.1629h-0.1629zM0.1329 0.8471h0.1629v.1629h-0.1629zM0.7043 0.8471h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0198" d="M0.2757 -0.01h0.4486v.1629h-0.4486zM0.1329 0.1329h0.1629v.1629h-0.1629zM0.7043 0.1329h0.1629v.1629h-0.1629zM0.1329 0.2757h0.1629v.1629h-0.1629zM0.2757 0.4186h0.4486v.1629h-0.4486zM0.7043 0.5614h0.1629v.1629h-0.1629zM0.1329 0.7043h0.1629v.1629h-0.1629zM0.7043 0.7043h0.1629v.1629h-0.1629zM0.2757 0.8471h0.4486v.1629h-0.4486z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t01a0" d="M0.1329 -0.01h0.7343v.1629h-0.7343zM0.4186 0.1329h0.1629v.1629h-0.1629zM0.4186 0.2757h0.1629v.1629h-0.1629zM0.4186 0.4186h0.1629v.1629h-0.1629zM0.4186 0.5614h0.1629v.1629h-0.1629zM0.4186 0.7043h0.1629v.1629h-0.1629zM0.4186 0.8471h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t01f0" d="M0.4186 -0.01h0.1629v.1629h-0.1629zM0.2757 0.1329h0.4486v.1629h-0.4486zM0.1329 0.2757h0.1629v.1629h-0.1629zM0.4186 0.2757h0.1629v.1629h-0.1629zM0.7043 0.2757h0.1629v.1629h-0.1629zM0.4186 0.4186h0.1629v.1629h-0.1629zM0.4186 0.5614h0.1629v.1629h-0.1629zM0.4186 0.7043h0.1629v.1629h-0.1629zM0.4186 0.8471h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t01f1" d="M0.2757 0.1329h0.1629v.1629h-0.1629zM0.1329 0.2757h0.1629v.1629h-0.1629zM-0.01 0.4186h1.02v.1629h-1.02zM0.1329 0.5614h0.1629v.1629h-0.1629zM0.2757 0.7043h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t01f2" d="M0.4186 -0.01h0.1629v.1629h-0.1629zM0.4186 0.1329h0.1629v.1629h-0.1629zM0.4186 0.2757h0.1629v.1629h-0.1629zM0.4186 0.4186h0.1629v.1629h-0.1629zM0.1329 0.5614h0.1629v.1629h-0.1629zM0.4186 0.5614h0.1629v.1629h-0.1629zM0.7043 0.5614h0.1629v.1629h-0.1629zM0.2757 0.7043h0.4486v.1629h-0.4486zM0.4186 0.8471h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t01f3" d="M0.5614 0.1329h0.1629v.1629h-0.1629zM0.7043 0.2757h0.1629v.1629h-0.1629zM-0.01 0.4186h1.02v.1629h-1.02zM0.7043 0.5614h0.1629v.1629h-0.1629zM0.5614 0.7043h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0308" d="M-0.01 0.4186h1.02v.1629h-1.02z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t030b" d="M0.4186 -0.01h0.1629v.1629h-0.1629zM0.4186 0.1329h0.1629v.1629h-0.1629zM0.4186 0.2757h0.1629v.1629h-0.1629zM0.4186 0.4186h0.1629v.1629h-0.1629zM0.4186 0.5614h0.1629v.1629h-0.1629zM0.4186 0.7043h0.1629v.1629h-0.1629zM0.4186 0.8471h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0310" d="M0.4186 0.4186h0.5914v.1629h-0.5914zM0.4186 0.5614h0.1629v.1629h-0.1629zM0.4186 0.7043h0.1629v.1629h-0.1629zM0.4186 0.8471h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0313" d="M-0.01 0.4186h0.5914v.1629h-0.5914zM0.4186 0.5614h0.1629v.1629h-0.1629zM0.4186 0.7043h0.1629v.1629h-0.1629zM0.4186 0.8471h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0316" d="M0.4186 -0.01h0.1629v.1629h-0.1629zM0.4186 0.1329h0.1629v.1629h-0.1629zM0.4186 0.2757h0.1629v.1629h-0.1629zM0.4186 0.4186h0.5914v.1629h-0.5914z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0317" d="M0.4186 0.4186h0.5914v.1629h-0.5914zM0.4186 0.5614h0.1629v.1629h-0.1629zM0.4186 0.7043h0.1629v.1629h-0.1629zM0.4186 0.8471h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0318" d="M0.4186 -0.01h0.1629v.1629h-0.1629zM0.4186 0.1329h0.1629v.1629h-0.1629zM0.4186 0.2757h0.1629v.1629h-0.1629zM-0.01 0.4186h0.5914v.1629h-0.5914zM0.4186 0.5614h0.1629v.1629h-0.1629zM0.4186 0.7043h0.1629v.1629h-0.1629zM0.4186 0.8471h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0319" d="M-0.01 0.4186h1.02v.1629h-1.02zM0.4186 0.5614h0.1629v.1629h-0.1629zM0.4186 0.7043h0.1629v.1629h-0.1629zM0.4186 0.8471h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t031b" d="M0.4186 -0.01h0.1629v.1629h-0.1629zM0.4186 0.1329h0.1629v.1629h-0.1629zM0.4186 0.2757h0.1629v.1629h-0.1629zM-0.01 0.4186h1.02v.1629h-1.02z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t031c" d="M0.4186 -0.01h0.1629v.1629h-0.1629zM0.4186 0.1329h0.1629v.1629h-0.1629zM0.4186 0.2757h0.1629v.1629h-0.1629zM0.4186 0.4186h0.5914v.1629h-0.5914zM0.4186 0.5614h0.1629v.1629h-0.1629zM0.4186 0.7043h0.1629v.1629h-0.1629zM0.4186 0.8471h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0320" d="M0.4186 -0.01h0.1629v.1629h-0.1629zM0.4186 0.1329h0.1629v.1629h-0.1629zM0.4186 0.2757h0.1629v.1629h-0.1629zM-0.01 0.4186h1.02v.1629h-1.02zM0.4186 0.5614h0.1629v.1629h-0.1629zM0.4186 0.7043h0.1629v.1629h-0.1629zM0.4186 0.8471h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0370" d="M-0.01 0.8471h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0373" d="M-0.01 -0.01h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0377" d="M0.8471 -0.01h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t03e3" d="M0.1329 -0.01h0.1629v.1629h-0.1629zM0.1329 0.1329h0.1629v.1629h-0.1629zM0.1329 0.2757h0.1629v.1629h-0.1629zM0.1329 0.4186h0.1629v.1629h-0.1629zM0.1329 0.5614h0.1629v.1629h-0.1629zM0.1329 0.7043h0.1629v.1629h-0.1629zM0.1329 0.8471h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t03e7" d="M0.7043 -0.01h0.1629v.1629h-0.1629zM0.7043 0.1329h0.1629v.1629h-0.1629zM0.7043 0.2757h0.1629v.1629h-0.1629zM0.7043 0.4186h0.1629v.1629h-0.1629zM0.7043 0.5614h0.1629v.1629h-0.1629zM0.7043 0.7043h0.1629v.1629h-0.1629zM0.7043 0.8471h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0400" d="M-0.01 0.8471h1.02v.1629h-1.02z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0402" d="M-0.01 -0.01h1.02v.1629h-1.02z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t042b" d="M0.4186 -0.01h0.1629v.1629h-0.1629zM0.4186 0.1329h0.1629v.1629h-0.1629zM0.4186 0.2757h0.1629v.1629h-0.1629zM0.4186 0.4186h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t042c" d="M0.4186 0.4186h0.5914v.1629h-0.5914z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t042d" d="M0.4186 0.4186h0.1629v.1629h-0.1629zM0.4186 0.5614h0.1629v.1629h-0.1629zM0.4186 0.7043h0.1629v.1629h-0.1629zM0.4186 0.8471h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0430" d="M-0.01 0.4186h0.5914v.1629h-0.5914zM0.5614 0.5614h0.1629v.1629h-0.1629zM0.7043 0.7043h0.1629v.1629h-0.1629zM0.8471 0.8471h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0433" d="M0.4186 -0.01h0.1629v.1629h-0.1629zM0.4186 0.1329h0.1629v.1629h-0.1629zM0.4186 0.2757h0.1629v.1629h-0.1629zM0.4186 0.4186h0.1629v.1629h-0.1629zM0.2757 0.5614h0.1629v.1629h-0.1629zM0.1329 0.7043h0.1629v.1629h-0.1629zM-0.01 0.8471h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0436" d="M0.8471 -0.01h0.1629v.1629h-0.1629zM0.7043 0.1329h0.1629v.1629h-0.1629zM0.5614 0.2757h0.1629v.1629h-0.1629zM-0.01 0.4186h0.5914v.1629h-0.5914z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0437" d="M0.4186 -0.01h0.1629v.1629h-0.1629zM0.4186 0.1329h0.1629v.1629h-0.1629zM0.4186 0.2757h0.1629v.1629h-0.1629zM0.4186 0.4186h0.1629v.1629h-0.1629zM0.5614 0.5614h0.1629v.1629h-0.1629zM0.7043 0.7043h0.1629v.1629h-0.1629zM0.8471 0.8471h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0438" d="M-0.01 -0.01h0.1629v.1629h-0.1629zM0.1329 0.1329h0.1629v.1629h-0.1629zM0.2757 0.2757h0.1629v.1629h-0.1629zM0.4186 0.4186h0.1629v.1629h-0.1629zM0.2757 0.5614h0.1629v.1629h-0.1629zM0.1329 0.7043h0.1629v.1629h-0.1629zM-0.01 0.8471h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t043b" d="M-0.01 -0.01h0.1629v.1629h-0.1629zM0.8471 -0.01h0.1629v.1629h-0.1629zM0.1329 0.1329h0.1629v.1629h-0.1629zM0.7043 0.1329h0.1629v.1629h-0.1629zM0.2757 0.2757h0.1629v.1629h-0.1629zM0.5614 0.2757h0.1629v.1629h-0.1629zM0.4186 0.4186h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0460" d="M-0.01 0.4186h0.5914v.1629h-0.5914zM-0.01 0.5614h0.7343v.1629h-0.7343zM-0.01 0.7043h0.8771v.1629h-0.8771zM0.5614 0.8471h0.4486v.1629h-0.4486z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0463" d="M0.1329 -0.01h0.4486v.1629h-0.4486zM0.1329 0.1329h0.4486v.1629h-0.4486zM0.1329 0.2757h0.4486v.1629h-0.4486zM0.1329 0.4186h0.4486v.1629h-0.4486zM-0.01 0.5614h0.4486v.1629h-0.4486zM-0.01 0.7043h0.3057v.1629h-0.3057zM-0.01 0.8471h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0466" d="M0.5614 -0.01h0.4486v.1629h-0.4486zM-0.01 0.1329h0.8771v.1629h-0.8771zM-0.01 0.2757h0.7343v.1629h-0.7343zM-0.01 0.4186h0.5914v.1629h-0.5914z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0467" d="M0.4186 -0.01h0.4486v.1629h-0.4486zM0.4186 0.1329h0.4486v.1629h-0.4486zM0.4186 0.2757h0.4486v.1629h-0.4486zM0.4186 0.4186h0.4486v.1629h-0.4486zM0.5614 0.5614h0.4486v.1629h-0.4486zM0.7043 0.7043h0.3057v.1629h-0.3057zM0.8471 0.8471h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0488" d="M0.4186 0.4186h0.5914v.1629h-0.5914zM0.4186 0.5614h0.5914v.1629h-0.5914zM0.4186 0.7043h0.5914v.1629h-0.5914zM0.4186 0.8471h0.4486v.1629h-0.4486z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t048b" d="M-0.01 0.4186h0.5914v.1629h-0.5914zM-0.01 0.5614h0.5914v.1629h-0.5914zM-0.01 0.7043h0.5914v.1629h-0.5914zM0.1329 0.8471h0.4486v.1629h-0.4486z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t048e" d="M0.4186 -0.01h0.4486v.1629h-0.4486zM0.4186 0.1329h0.5914v.1629h-0.5914zM0.4186 0.2757h0.5914v.1629h-0.5914zM0.4186 0.4186h0.5914v.1629h-0.5914z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t048f" d="M0.4186 0.4186h0.5914v.1629h-0.5914zM0.4186 0.5614h0.5914v.1629h-0.5914zM0.4186 0.7043h0.5914v.1629h-0.5914zM0.4186 0.8471h0.4486v.1629h-0.4486z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0490" d="M-0.01 0.4186h1.02v.1629h-1.02zM-0.01 0.5614h1.02v.1629h-1.02zM-0.01 0.7043h1.02v.1629h-1.02z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0491" d="M0.4186 -0.01h0.4486v.1629h-0.4486zM0.4186 0.1329h0.4486v.1629h-0.4486zM0.4186 0.2757h0.4486v.1629h-0.4486zM0.4186 0.4186h0.4486v.1629h-0.4486zM0.4186 0.5614h0.4486v.1629h-0.4486zM0.4186 0.7043h0.4486v.1629h-0.4486zM0.4186 0.8471h0.4486v.1629h-0.4486z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0492" d="M-0.01 0.1329h1.02v.1629h-1.02zM-0.01 0.2757h1.02v.1629h-1.02zM-0.01 0.4186h1.02v.1629h-1.02z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0494" d="M-0.01 0.4186h1.02v.1629h-1.02zM-0.01 0.5614h1.02v.1629h-1.02zM-0.01 0.7043h1.02v.1629h-1.02z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0495" d="M0.1329 -0.01h0.4486v.1629h-0.4486zM0.1329 0.1329h0.4486v.1629h-0.4486zM0.1329 0.2757h0.4486v.1629h-0.4486zM0.1329 0.4186h0.4486v.1629h-0.4486zM0.1329 0.5614h0.4486v.1629h-0.4486zM0.1329 0.7043h0.4486v.1629h-0.4486zM0.1329 0.8471h0.4486v.1629h-0.4486z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t04a0" d="M0.7043 -0.01h0.3057v.1629h-0.3057zM0.8471 0.1329h0.1629v.1629h-0.1629zM0.8471 0.7043h0.1629v.1629h-0.1629zM0.7043 0.8471h0.3057v.1629h-0.3057z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t04a3" d="M-0.01 0.7043h0.1629v.1629h-0.1629zM0.8471 0.7043h0.1629v.1629h-0.1629zM-0.01 0.8471h0.3057v.1629h-0.3057zM0.7043 0.8471h0.3057v.1629h-0.3057z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t04b3" d="M-0.01 -0.01h0.4486v.1629h-0.4486zM0.5614 -0.01h0.4486v.1629h-0.4486zM0.1329 0.1329h0.7343v.1629h-0.7343zM0.2757 0.2757h0.4486v.1629h-0.4486zM0.4186 0.4186h0.1629v.1629h-0.1629zM0.4186 0.5614h0.1629v.1629h-0.1629zM0.4186 0.7043h0.1629v.1629h-0.1629zM0.4186 0.8471h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t04f0" d="M0.7043 -0.01h0.3057v.1629h-0.3057zM0.7043 0.1329h0.3057v.1629h-0.3057zM0.7043 0.2757h0.3057v.1629h-0.3057zM0.7043 0.4186h0.3057v.1629h-0.3057zM0.7043 0.5614h0.3057v.1629h-0.3057zM0.7043 0.7043h0.3057v.1629h-0.3057zM0.7043 0.8471h0.3057v.1629h-0.3057z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t04f4" d="M-0.01 -0.01h0.3057v.1629h-0.3057zM-0.01 0.1329h0.3057v.1629h-0.3057zM-0.01 0.2757h0.3057v.1629h-0.3057zM-0.01 0.4186h0.3057v.1629h-0.3057zM-0.01 0.5614h0.3057v.1629h-0.3057zM-0.01 0.7043h0.3057v.1629h-0.3057zM-0.01 0.8471h0.3057v.1629h-0.3057z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0500" d="M0.7043 -0.01h0.3057v.1629h-0.3057zM0.7043 0.1329h0.3057v.1629h-0.3057zM0.7043 0.2757h0.3057v.1629h-0.3057zM0.7043 0.4186h0.3057v.1629h-0.3057zM0.7043 0.5614h0.3057v.1629h-0.3057zM0.7043 0.7043h0.3057v.1629h-0.3057zM0.5614 0.8471h0.4486v.1629h-0.4486z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0504" d="M-0.01 -0.01h0.3057v.1629h-0.3057zM-0.01 0.1329h0.3057v.1629h-0.3057zM-0.01 0.2757h0.3057v.1629h-0.3057zM-0.01 0.4186h0.3057v.1629h-0.3057zM-0.01 0.5614h0.3057v.1629h-0.3057zM-0.01 0.7043h0.3057v.1629h-0.3057zM-0.01 0.8471h0.4486v.1629h-0.4486z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0510" d="M0.5614 -0.01h0.4486v.1629h-0.4486zM0.4186 0.1329h0.5914v.1629h-0.5914zM-0.01 0.2757h0.8771v.1629h-0.8771zM-0.01 0.4186h0.8771v.1629h-0.8771zM-0.01 0.5614h0.8771v.1629h-0.8771zM-0.01 0.7043h0.7343v.1629h-0.7343zM-0.01 0.8471h0.5914v.1629h-0.5914z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0514" d="M-0.01 -0.01h0.4486v.1629h-0.4486zM-0.01 0.1329h0.5914v.1629h-0.5914zM0.1329 0.2757h0.8771v.1629h-0.8771zM0.1329 0.4186h0.8771v.1629h-0.8771zM0.1329 0.5614h0.8771v.1629h-0.8771zM0.2757 0.7043h0.7343v.1629h-0.7343zM0.4186 0.8471h0.5914v.1629h-0.5914z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0520" d="M-0.01 0.2757h0.5914v.1629h-0.5914zM-0.01 0.4186h0.5914v.1629h-0.5914zM-0.01 0.5614h0.5914v.1629h-0.5914z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0531" d="M0.2757 -0.01h0.4486v.1629h-0.4486zM0.2757 0.1329h0.4486v.1629h-0.4486zM0.2757 0.2757h0.4486v.1629h-0.4486zM0.2757 0.4186h0.4486v.1629h-0.4486zM0.2757 0.5614h0.4486v.1629h-0.4486zM0.2757 0.7043h0.4486v.1629h-0.4486zM0.2757 0.8471h0.4486v.1629h-0.4486z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0583" d="M-0.01 -0.01h0.1629v.1629h-0.1629zM0.8471 -0.01h0.1629v.1629h-0.1629zM0.1329 0.1329h0.1629v.1629h-0.1629zM0.7043 0.1329h0.1629v.1629h-0.1629zM0.2757 0.2757h0.4486v.1629h-0.4486zM0.1329 0.4186h0.1629v.1629h-0.1629zM0.7043 0.4186h0.1629v.1629h-0.1629zM0.1329 0.5614h0.1629v.1629h-0.1629zM0.7043 0.5614h0.1629v.1629h-0.1629zM0.2757 0.7043h0.4486v.1629h-0.4486zM0.4186 0.8471h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t060b" d="M-0.01 -0.01h0.5914v.1629h-0.5914zM0.4186 0.1329h0.1629v.1629h-0.1629zM0.2757 0.2757h0.1629v.1629h-0.1629zM0.2757 0.4186h0.1629v.1629h-0.1629zM0.1329 0.5614h0.1629v.1629h-0.1629zM0.1329 0.7043h0.1629v.1629h-0.1629zM-0.01 0.8471h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t060f" d="M0.4186 -0.01h0.5914v.1629h-0.5914zM0.4186 0.1329h0.1629v.1629h-0.1629zM0.5614 0.2757h0.1629v.1629h-0.1629zM0.5614 0.4186h0.1629v.1629h-0.1629zM0.7043 0.5614h0.1629v.1629h-0.1629zM0.7043 0.7043h0.1629v.1629h-0.1629zM0.8471 0.8471h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0613" d="M-0.01 0.1329h0.1629v.1629h-0.1629zM0.8471 0.1329h0.1629v.1629h-0.1629zM-0.01 0.2757h0.1629v.1629h-0.1629zM0.8471 0.2757h0.1629v.1629h-0.1629zM0.1329 0.4186h0.1629v.1629h-0.1629zM0.7043 0.4186h0.1629v.1629h-0.1629zM0.1329 0.5614h0.1629v.1629h-0.1629zM0.7043 0.5614h0.1629v.1629h-0.1629zM0.2757 0.7043h0.1629v.1629h-0.1629zM0.5614 0.7043h0.1629v.1629h-0.1629zM0.2757 0.8471h0.4486v.1629h-0.4486z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t061b" d="M0.2757 -0.01h0.4486v.1629h-0.4486zM0.1329 0.1329h0.1629v.1629h-0.1629zM0.7043 0.1329h0.1629v.1629h-0.1629zM0.1329 0.2757h0.1629v.1629h-0.1629zM0.7043 0.2757h0.1629v.1629h-0.1629zM0.2757 0.4186h0.4486v.1629h-0.4486zM0.4186 0.5614h0.1629v.1629h-0.1629zM0.4186 0.7043h0.1629v.1629h-0.1629zM0.4186 0.8471h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0623" d="M0.1329 -0.01h0.8771v.1629h-0.8771zM0.1329 0.1329h0.1629v.1629h-0.1629zM0.1329 0.2757h0.1629v.1629h-0.1629zM0.1329 0.4186h0.1629v.1629h-0.1629zM0.1329 0.5614h0.1629v.1629h-0.1629zM0.1329 0.7043h0.1629v.1629h-0.1629zM0.1329 0.8471h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0627" d="M-0.01 -0.01h0.8771v.1629h-0.8771zM0.7043 0.1329h0.1629v.1629h-0.1629zM0.7043 0.2757h0.1629v.1629h-0.1629zM0.7043 0.4186h0.1629v.1629h-0.1629zM0.7043 0.5614h0.1629v.1629h-0.1629zM0.7043 0.7043h0.1629v.1629h-0.1629zM0.7043 0.8471h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t062b" d="M0.1329 -0.01h0.1629v.1629h-0.1629zM0.1329 0.1329h0.1629v.1629h-0.1629zM0.2757 0.2757h0.1629v.1629h-0.1629zM0.2757 0.4186h0.3057v.1629h-0.3057zM0.4186 0.5614h0.3057v.1629h-0.3057zM0.7043 0.7043h0.3057v.1629h-0.3057z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t062f" d="M0.7043 -0.01h0.1629v.1629h-0.1629zM0.7043 0.1329h0.1629v.1629h-0.1629zM0.5614 0.2757h0.1629v.1629h-0.1629zM0.4186 0.4186h0.3057v.1629h-0.3057zM0.2757 0.5614h0.3057v.1629h-0.3057zM-0.01 0.7043h0.3057v.1629h-0.3057z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t063b" d="M-0.01 0.2757h0.3057v.1629h-0.3057zM0.7043 0.2757h0.3057v.1629h-0.3057zM0.2757 0.4186h0.4486v.1629h-0.4486z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0643" d="M0.1329 -0.01h0.5914v.1629h-0.5914zM0.1329 0.1329h0.1629v.1629h-0.1629zM0.7043 0.1329h0.3057v.1629h-0.3057zM0.1329 0.2757h0.1629v.1629h-0.1629zM0.1329 0.4186h0.1629v.1629h-0.1629zM0.1329 0.5614h0.1629v.1629h-0.1629zM0.1329 0.7043h0.1629v.1629h-0.1629zM0.1329 0.8471h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0647" d="M0.2757 -0.01h0.5914v.1629h-0.5914zM-0.01 0.1329h0.3057v.1629h-0.3057zM0.7043 0.1329h0.1629v.1629h-0.1629zM0.7043 0.2757h0.1629v.1629h-0.1629zM0.7043 0.4186h0.1629v.1629h-0.1629zM0.7043 0.5614h0.1629v.1629h-0.1629zM0.7043 0.7043h0.1629v.1629h-0.1629zM0.7043 0.8471h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t064b" d="M0.1329 -0.01h0.1629v.1629h-0.1629zM0.1329 0.1329h0.1629v.1629h-0.1629zM0.1329 0.2757h0.1629v.1629h-0.1629zM0.1329 0.4186h0.1629v.1629h-0.1629zM0.1329 0.5614h0.1629v.1629h-0.1629zM0.1329 0.7043h0.1629v.1629h-0.1629zM0.2757 0.8471h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t064f" d="M0.7043 -0.01h0.1629v.1629h-0.1629zM0.7043 0.1329h0.1629v.1629h-0.1629zM0.7043 0.2757h0.1629v.1629h-0.1629zM0.7043 0.4186h0.1629v.1629h-0.1629zM0.7043 0.5614h0.1629v.1629h-0.1629zM0.7043 0.7043h0.1629v.1629h-0.1629zM0.5614 0.8471h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0651" d="M0.5614 -0.01h0.1629v.1629h-0.1629zM0.4186 0.1329h0.1629v.1629h-0.1629zM0.4186 0.2757h0.1629v.1629h-0.1629zM0.2757 0.4186h0.1629v.1629h-0.1629zM0.2757 0.5614h0.1629v.1629h-0.1629zM0.1329 0.7043h0.1629v.1629h-0.1629zM-0.01 0.8471h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0655" d="M0.2757 -0.01h0.1629v.1629h-0.1629zM0.4186 0.1329h0.1629v.1629h-0.1629zM0.4186 0.2757h0.1629v.1629h-0.1629zM0.5614 0.4186h0.1629v.1629h-0.1629zM0.5614 0.5614h0.1629v.1629h-0.1629zM0.7043 0.7043h0.1629v.1629h-0.1629zM0.8471 0.8471h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0748" d="M-0.01 -0.01h0.1629v.1629h-0.1629zM-0.01 0.1329h0.3057v.1629h-0.3057zM-0.01 0.2757h1.02v.1629h-1.02zM0.1329 0.4186h0.8771v.1629h-0.8771zM-0.01 0.5614h1.02v.1629h-1.02zM-0.01 0.7043h0.3057v.1629h-0.3057zM-0.01 0.8471h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0a60" d="M0.2757 0.7043h0.7343v.1629h-0.7343zM0.1329 0.8471h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0a65" d="M0.1329 -0.01h0.1629v.1629h-0.1629zM0.1329 0.1329h0.1629v.1629h-0.1629zM0.1329 0.2757h0.1629v.1629h-0.1629zM0.1329 0.4186h0.1629v.1629h-0.1629zM0.1329 0.5614h0.1629v.1629h-0.1629zM-0.01 0.7043h0.1629v.1629h-0.1629z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+<path id="t0a68" d="M-0.01 -0.01h0.1629v.1629h-0.1629zM0.4186 -0.01h0.4486v.1629h-0.4486zM-0.01 0.1329h0.1629v.1629h-0.1629zM0.4186 0.1329h0.1629v.1629h-0.1629zM0.8471 0.1329h0.1629v.1629h-0.1629zM-0.01 0.2757h0.1629v.1629h-0.1629zM0.4186 0.2757h0.4486v.1629h-0.4486zM-0.01 0.4186h0.1629v.1629h-0.1629zM0.4186 0.4186h0.1629v.1629h-0.1629zM0.7043 0.4186h0.1629v.1629h-0.1629zM-0.01 0.5614h0.1629v.1629h-0.1629zM0.4186 0.5614h0.1629v.1629h-0.1629zM0.8471 0.5614h0.1629v.1629h-0.1629zM0.1329 0.7043h0.1629v.1629h-0.1629zM0.2757 0.8471h0.7343v.1629h-0.7343z" fill="#8e2c1f" shape-rendering="crispEdges"/>
+</defs>
+</svg>

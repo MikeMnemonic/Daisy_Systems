@@ -1,0 +1,66 @@
+{{Short description|American computer-aided engineering company (1981–1990)}}
+{{about||other companies|Daisy Systems (disambiguation)}}
+{{Infobox company
+| name = Daisy Systems Corporation
+| logo = File:Daisy Systems logo.svg
+| type = [[Public company|Public]]
+| traded_as = 
+| founded = [[Mountain View, California]] {{nowrap|({{start date and age|January 1981}})}}
+| founder = Aryeh Finegold<br />David Stamm
+| hq_location_city = Mountain View, California
+| hq_location_country = {{nowrap|United States}}
+| industry = Computer software and hardware
+}}
+
+'''Daisy Systems Corporation''', incorporated in 1981 in [[Mountain View, Santa Clara County, California|Mountain View, California]], was a [[computer-aided engineering]] company, a pioneer in the [[electronic design automation]] (EDA) industry.
+
+== History ==
+[[File:Daisy Logician (51333058754).jpg|thumb|Daisy Logician computer]]
+Daisy Systems Corporation was founded in January 1981, in [[Silicon Valley]] in Mountain View, California. It was a manufacturer of [[computer]] hardware and [[software]] for EDA, including [[schematic capture]], [[logic simulation]], parameter extraction and other tools for [[printed circuit board]] design and semiconductor chip layout.
+
+In mid-1980s, it had a subsidiary in [[Germany]], Daisy Systems GmbH<ref>{{cite web |url=http://www.computerwoche.de/heftarchiv/1986/5/1163088/ |title= Archive |accessdate=2007-12-28 |url-status=dead |archiveurl=https://web.archive.org/web/20091024170026/http://www.computerwoche.de/heftarchiv/1986/5/1163088/ |archivedate=2009-10-24 }}, ''[[Computerwoche]],'' no. 5, 1986 {{in lang|de}}</ref> and one in Israel.
+
+The company merged with Cadnetix Corporation of [[Boulder, Colorado]] in 1988, with the resulting company then known officially as '''Daisy/Cadnetix, Inc.''' with the trade name '''DAZIX'''. It filed for protection under [[Chapter 11]] of the Federal Bankruptcy Code<ref>{{cite web |url=https://www.nytimes.com/1990/08/02/business/company-news-daisy-systems.html?src=pm|title=Company News; Daisy Systems|date=August 2, 1990 |work=The New York Times |accessdate=August 26, 2011}}</ref> in 1990 and was acquired by [[Intergraph]] later that year. Intergraph incorporated DAZIX into its EDA business unit, which was later spun off as an independent subsidiary named [[VeriBest]], Inc. VeriBest was ultimately acquired by [[Mentor Graphics]] in late 1999. The Veribest tool suite became Mentors flagship layout tool. Today it is known as Mentor Xpedition.
+
+Daisy Systems was founded by [[Aryeh Finegold]], [[David Stamm]] and [[Vinod Khosla]]; its original investors were Fred Adler and Oak Investment Partners.
+
+Daisy's founders Aryeh Finegold and David Stamm were both former [[Intel]] engineers.<ref name="hp89">{{cite report |title=Daisy/Cadnetix vs HP EE DesignCenter: Competitive Report |publisher=[[Hewlett-Packard]] |date=April 1989 |pages=5, 9, 12, 15, 22 |url=https://www.bitsavers.org/pdf/hp/9000_hpux/egs/sales/Daisy_Cadnetix_vs_HP_Design_Center_Competitive_Report_Apr89.pdf |via=bitsavers.org |access-date=2026-11-21}}</ref><ref name="leibson">{{cite web |last=Leibson |first=Steven |title=A Brief and Personal History of EDA, Part 3: Daisy, Valid, and Mentor Graphics – the CAE Era |work=EE Journal |date=8 April 2024 |url=https://www.eejournal.com/article/a-brief-and-personal-history-of-eda-part-3-daisy-valid-and-mentor-graphics-the-cae-era/ |access-date=2026-11-21}}</ref> According to [[Dataquest]] figures quoted by [[Hewlett-Packard]] in 1989, Daisy's revenue rose from $28.4 million in 1983 to $134.0 million in 1985, then fell to $96.6 million in 1986, and the company had shipped 5,258 workstations by the end of 1987.<ref name="hp89" />
+
+Daisy along with [[Valid Logic Systems]] and [[Mentor Graphics]], collectively known as DMV, added front end design to the existing [[computer-aided design]] aspects of computer automation.
+
+== People ==
+
+Many notable people in the EDA industry once worked for Daisy Systems, including Harvey Jones, who became the CEO of [[Synopsys]], and [[Vinod Khosla]], who, a year later in 1982, co-founded [[Sun Microsystems]].  Aryeh Finegold went on to co-found [[Mercury Interactive]], and Dave Stamm and Don Smith went on to co-found [[Clarify (company)|Clarify]]. Tony Zingale became CEO of Clarify and then CEO of Mercury Interactive and later CEO of Jive Software.  Mike Schuh co-founded Intrinsa Corporation before joining [[Foundation Capital]] as General Partner. [[George T. Haber]] went on to work at Sun and later founded [[CompCore]] Multimedia, [[GigaPixel]], [[Mobilygen]] and [[CrestaTech]]. Dave Millman and Rick Carlson founded EDAC (now [[ESD Alliance]]), the industry organization for EDA vendors.<ref>{{cite web |url=http://esd-alliance.org/about/background |url-status=dead |archive-url=https://web.archive.org/web/20160605092651/http://esd-alliance.org/about/background |archive-date=2016-06-05 |title=Background {{!}} The Electronic System Design Alliance}}</ref>
+
+== Products ==
+Daisy's main product was the '''Logician''', a desktop engineering workstation. Daisy's brochure said it put "the power of a 1 MIPS-class computer on the desktop" of each design engineer, at "an investment as low as $25,000 per engineer".<ref name="brochure">{{cite web |title=The Daisy LOGICIAN Engineering Workstation; Daisy GATEMASTER Gate Array Development System |publisher=Daisy Systems Corporation |date=c. 1983 |type=Sales brochure |url=http://bitsavers.org/pdf/daisy/brochures/Daisy_Logician_and_Gatemaster_Brochure.pdf |via=bitsavers.org |access-date=2026-11-21}}</ref> Workstations could be linked by [[Ethernet]] into what Daisy called the Daisy Engineering Environment, sharing a hierarchical design database.<ref name="brochure" /> The Logician software included the Daisy Interactive Logic Simulator, Daisy SPICE Circuit Simulator, Daisy Virtual Logic Analyzer, Daisy Timing Verifier and Daisy Modeling System.<ref name="brochure" /> The '''Gatemaster''', built on the Logician, added [[gate array]] design: conversion of conventional logic to gate-array logic, and interactive placement and routing.<ref name="brochure" />
+
+By 1984 the range also included:<ref name="ad1984">{{cite web |title=Four reasons why the Personal LOGICIAN is the ideal personal CAE workstation |publisher=Daisy Systems Corporation |year=1984 |type=Advertisement |url=http://bitsavers.org/pdf/daisy/brochures/daisy_ad_1984.pdf |via=bitsavers.org |access-date=2026-11-21}}</ref>
+* the '''Personal Logician''', which combined Daisy's graphics and design-entry hardware with an [[IBM Personal Computer]], from $17,000 (or $12,000 to upgrade an existing [[IBM Personal Computer XT|PC/XT]]);
+* the '''MegaLogician''' simulation accelerator, with the PMX (Physical Modeling Extension) for including physical devices in a simulation;
+* the '''Chipmaster''' mask-layout system.
+
+Later products included the '''Logician 386''' and '''Personal Logician 386''', based on the [[Intel 80386]]; the '''GigaLogician''' accelerator; Daisy's schematic editor '''ACE''' ("advanced drawing editor"); the Daisy Logic Simulator (DLS); and the Advansys package for the [[Sun386i|Sun 386i]].<ref name="hp89" /><ref name="everts">{{cite report |last=Everts |first=J. |title=CAE (computer-aided engineering) tools' limitations case study: An SSI (small scale integrated) design to an ASIC (application specific integrated circuit) |publisher=[[Sandia National Laboratories]] |year=1989 |id=SAND-89-2712; CONF-900146-1 |osti=5280675 |url=https://www.osti.gov/biblio/5280675 |access-date=2026-11-21}}</ref>
+
+== Software ==
+Until 1988 Daisy's applications ran on its own workstations and operating systems rather than on standard platforms.<ref name="hp89" /> Later Logicians ran [[DNIX|Daisy-DNIX]], a [[Unix-like]] operating system; a 1989 [[Sandia National Laboratories]] study used Daisy's tools on a Logician 386 and a MegaLogician running DNIX 5.02A.<ref name="everts" /> In 1988 Daisy moved its applications to standard platforms, choosing the Sun 386i running [[SunOS]], with the [[X Window System]] and [[Internet protocol suite|TCP/IP]] networking.<ref name="hp89" />
+
+In 1983, '''DABL''' ('''Daisy Behavioral Language''') was developed at Daisy by Wesley Embry, Fred Chow and Arina (Rina) Shainski. It was a hardware modelling language similar to [[VHDL]]. The use of DABL for simulation models of processor interconnection networks is described by Lynn R. Freytag.<ref>{{cite journal |title=PARBASE-90, International Conference on Databases, Parallel Architectures and Their Applications|date=March 1990 |publisher=IEEE |doi=10.1109/PARBSE.1990.77203|s2cid=60703201 }}</ref>
+
+==References==
+{{reflist}}
+
+[[Category:1981 establishments in California]]
+[[Category:1990 disestablishments in California]]
+[[Category:American companies disestablished in 1990]]
+[[Category:American companies established in 1981]]
+[[Category:Companies based in Mountain View, California]]
+[[Category:Computer companies disestablished in 1990]]
+[[Category:Computer companies established in 1981]]
+[[Category:Defunct computer companies based in California]]
+[[Category:Defunct computer companies of the United States]]
+[[Category:Defunct computer hardware companies]]
+[[Category:Defunct computer systems companies]]
+[[Category:Defunct manufacturing companies based in the San Francisco Bay Area]]
+[[Category:Electronic design automation companies]]
+[[Category:Technology companies based in the San Francisco Bay Area]]

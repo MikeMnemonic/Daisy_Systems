@@ -1,0 +1,23 @@
+Maestro, the operating system of the Daisy Logician, at its command prompt: a short session.
+<h1>The Maestro prompt</h1>
+<p class="lead">So far each program had been started by hand from a PC. An engineer at a Logician started them from Maestro. I set out to do the same.</p>
+[[maestro.png | A terminal window with a directory listing and a side panel of commands | Maestro II V4.05, dated October 1984. The terminal shows Daisy's shell. The panel on the right is mine. | wide]]
+
+<h2>A session</h2>
+<p>Maestro will feel half familiar to anyone who used DOS. There are no drive letters, and a file name is separated from its directory by a space. Options go in brackets.</p>
+<pre>MAESTRO II  V4.05
+COPYRIGHT 1981,1982,1983 DAISY SYSTEMS CORP., SUNNYVALE, CA.
+USER: <b>SYSTEM</b>
+PASSWORD:
+CMD&gt; <b>CHA /USER/DLS_DEMO/MICRO</b>
+CMD&gt; <b>%SUBMIT DLS.DEMO</b></pre>
+<p>That last line runs the processor demonstration from the previous sheet. Daisy's script starts one program after another and leaves you in the simulator.</p>
+[[maestro_dls.png | The simulator's waveforms with its prompt underneath | The simulator, started from the Maestro prompt. | wide]]
+<p>Behind the prompt is a folder set up as a Logician's disk would have been after installation, with the floppies in reach as directories. You can copy, rename, compare, pack and delete as you like. The archive itself is never touched.</p>
+
+<h2>What is real and what is not</h2>
+<p>I did not boot the machine. The disk driver, the memory manager and the multitasking are replaced by Python. What runs is the part people saw: the login, the shell, its commands and its text editor, in Daisy's code and with Daisy's error messages.</p>
+[[tec.png | A text editor with two lines of text and a status line | TEC, Maestro's text editor. The panel of keys on the right is mine. | wide]]
+
+<h2>The keyboard nobody had</h2>
+<p>A Logician's keyboard had keys like PAN, GRID, MARK and EXECUTE. My notes once said that the codes of the arrow keys were unknown and that the table for them was lost. Both statements were wrong. The codes are listed in a help file on one of the later floppies. And Maestro's own table of 256 entries had been loaded in the emulator all along, used for something else. The arrow keys now send what they sent in 1985, through the table they went through then.</p>

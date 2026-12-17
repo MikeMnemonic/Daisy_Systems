@@ -1,0 +1,25 @@
+
+DEOB05_12_JUL_83_0002:
+  0194:0002  PUSH DS
+  0194:0003  MOV DS,word ptr CS:[0x0]
+  0194:0008  PUSH BP
+  0194:0009  MOV BP,SP
+  0194:000b  PUSH CX
+  0194:000c  MOV word ptr [BP + -0x2],0x0
+  0194:0011  MOV AX,word ptr [BP + -0x2]
+  0194:0014  CMP word ptr [BP + 0x8],AX
+  0194:0017  JBE 0x0194:0036
+  0194:0019  SHL AX,0x1
+  0194:001b  LES BX,[BP + 0xe]
+  0194:001e  MOV SI,word ptr [BP + -0x2]
+  0194:0021  MOV CL,byte ptr ES:[BX + SI]
+  0194:0024  MOV SI,AX
+  0194:0026  LES BX,[BP + 0xa]
+  0194:0029  MOV byte ptr ES:[BX + SI],CL
+  0194:002c  MOV byte ptr ES:[BX + SI + 0x1],0x0
+  0194:0031  INC word ptr [BP + -0x2]
+  0194:0034  JMP 0x0194:0011
+  0194:0036  MOV SP,BP
+  0194:0038  POP BP
+  0194:0039  POP DS
+  0194:003a  RETF 0xa

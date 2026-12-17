@@ -1,0 +1,562 @@
+
+DEVAL3__30_APR_84_0002:
+  009f:0002  PUSH DS
+  009f:0003  MOV DS,word ptr CS:[0x0]
+  009f:0008  PUSH BP
+  009f:0009  MOV BP,SP
+  009f:000b  MOV AX,0x0
+  009f:000e  PUSH DS
+  009f:000f  PUSH AX
+  009f:0010  MOV AX,0x4
+  009f:0013  PUSH AX
+  009f:0014  PUSH AX
+  009f:0015  PUSH word ptr [0x9d]
+  009f:0019  PUSH word ptr [0x9f]
+  009f:001d  PUSH word ptr [0xa1]
+  009f:0021  CALLF 0x01b2:0002
+  009f:0026  MOV [0x34],AX
+  009f:0029  CMP AX,-0x1
+  009f:002c  JLE 0x009f:005c
+  009f:002e  MOV AX,0x0
+  009f:0031  LES BX,[BP + 0xc]
+  009f:0034  MOV word ptr ES:[BX],AX
+  009f:0037  MOV word ptr ES:[BX + 0x2],DS
+  009f:003b  MOV AX,0x14
+  009f:003e  PUSH DS
+  009f:003f  PUSH AX
+  009f:0040  MOV AX,0x2
+  009f:0043  PUSH AX
+  009f:0044  PUSH AX
+  009f:0045  PUSH word ptr [0x9d]
+  009f:0049  PUSH word ptr [0x9f]
+  009f:004d  PUSH word ptr [0xa1]
+  009f:0051  CALLF 0x01b2:0002
+  009f:0056  MOV [0x34],AX
+  009f:0059  CMP AX,-0x1
+  009f:005c  JLE 0x009f:00b4
+  009f:005e  MOV AX,0x14
+  009f:0061  LES BX,[BP + 0x8]
+  009f:0064  MOV word ptr ES:[BX],AX
+  009f:0067  MOV word ptr ES:[BX + 0x2],DS
+  009f:006b  LES BX,[BP + 0xc]
+  009f:006e  LES BX,ES:[BX]
+  009f:0071  PUSH ES
+  009f:0072  PUSH BX
+  009f:0073  CALLF 0x01be:0002
+  009f:0078  LES BX,[BP + 0x8]
+  009f:007b  LES BX,ES:[BX]
+  009f:007e  PUSH ES
+  009f:007f  PUSH BX
+  009f:0080  CALLF 0x01be:0002
+  009f:0085  LES BX,[BP + 0x10]
+  009f:0088  PUSH ES
+  009f:0089  PUSH BX
+  009f:008a  MOV AX,0x0
+  009f:008d  MOV DX,AX
+  009f:008f  PUSH DX
+  009f:0090  PUSH AX
+  009f:0091  JMP 0x009f:00fb
+  009f:0093  MOV AX,[0x32]
+  009f:0096  OR AX,word ptr [0x30]
+  009f:009a  JZ 0x009f:0113
+  009f:009c  LES BX,[BP + 0xc]
+  009f:009f  LES BX,ES:[BX]
+  009f:00a2  PUSH ES
+  009f:00a3  PUSH BX
+  009f:00a4  MOV AX,0x28
+  009f:00a7  PUSH DS
+  009f:00a8  PUSH AX
+  009f:00a9  CALLF 0x01c6:0002
+  009f:00ae  MOV [0x34],AX
+  009f:00b1  CMP AX,-0x1
+  009f:00b4  JLE 0x009f:0116
+  009f:00b6  LES AX,[0x30]
+  009f:00ba  PUSH ES
+  009f:00bb  LES BX,[0x28]
+  009f:00bf  MOV word ptr ES:[BX],AX
+  009f:00c2  POP DX
+  009f:00c3  MOV word ptr ES:[BX + 0x2],DX
+  009f:00c7  LES BX,[BP + 0x8]
+  009f:00ca  LES BX,ES:[BX]
+  009f:00cd  PUSH ES
+  009f:00ce  PUSH BX
+  009f:00cf  MOV AX,0x2c
+  009f:00d2  PUSH DS
+  009f:00d3  PUSH AX
+  009f:00d4  CALLF 0x01c6:0002
+  009f:00d9  MOV [0x34],AX
+  009f:00dc  CMP AX,-0x1
+  009f:00df  JLE 0x009f:0116
+  009f:00e1  LES BX,[0x30]
+  009f:00e5  MOV AX,word ptr ES:[BX + 0x3]
+  009f:00e9  LES SI,[0x2c]
+  009f:00ed  MOV word ptr ES:[SI],AX
+  009f:00f0  LES BX,[BP + 0x10]
+  009f:00f3  PUSH ES
+  009f:00f4  PUSH BX
+  009f:00f5  LES BX,[0x30]
+  009f:00f9  PUSH ES
+  009f:00fa  PUSH BX
+  009f:00fb  MOV AX,0x30
+  009f:00fe  PUSH DS
+  009f:00ff  PUSH AX
+  009f:0100  MOV AX,0xff
+  009f:0103  PUSH AX
+  009f:0104  CALLF 0x002d:0002
+  009f:0109  MOV [0x34],AX
+  009f:010c  CMP AX,-0x1
+  009f:010f  JG 0x009f:0093
+  009f:0111  JMP 0x009f:0116
+  009f:0113  MOV AX,0x2
+  009f:0116  POP BP
+  009f:0117  POP DS
+  009f:0118  RETF 0xc
+
+DEVAL3__30_APR_84_011b:
+  009f:011b  PUSH DS
+  009f:011c  MOV DS,word ptr CS:[0x0]
+  009f:0121  PUSH BP
+  009f:0122  MOV BP,SP
+  009f:0124  LES BX,[BP + 0xc]
+  009f:0127  PUSH ES
+  009f:0128  PUSH BX
+  009f:0129  CALLF 0x01b4:0002
+  009f:012e  MOV [0x36],AX
+  009f:0131  CMP AX,-0x1
+  009f:0134  JG 0x009f:0141
+  009f:0136  LES BX,[BP + 0x10]
+  009f:0139  PUSH ES
+  009f:013a  PUSH BX
+  009f:013b  PUSH AX
+  009f:013c  CALLF 0x0182:0002
+  009f:0141  LES BX,[BP + 0x8]
+  009f:0144  PUSH ES
+  009f:0145  PUSH BX
+  009f:0146  CALLF 0x01b4:0002
+  009f:014b  MOV [0x36],AX
+  009f:014e  CMP AX,-0x1
+  009f:0151  JG 0x009f:015e
+  009f:0153  LES BX,[BP + 0x10]
+  009f:0156  PUSH ES
+  009f:0157  PUSH BX
+  009f:0158  PUSH AX
+  009f:0159  CALLF 0x0182:0002
+  009f:015e  MOV AX,[0x36]
+  009f:0161  POP BP
+  009f:0162  POP DS
+  009f:0163  RETF 0xc
+
+DEVAL3__30_APR_84_0166:
+  009f:0166  PUSH DS
+  009f:0167  MOV DS,word ptr CS:[0x0]
+  009f:016c  PUSH BP
+  009f:016d  MOV BP,SP
+  009f:016f  LES BX,[BP + 0xc]
+  009f:0172  LES AX,ES:[BX]
+  009f:0175  MOV [0x38],AX
+  009f:0178  MOV word ptr [0x3a],ES
+  009f:017c  LES BX,[BP + 0xc]
+  009f:017f  MOV AX,word ptr ES:[BX + 0x8]
+  009f:0183  MOV [0x3e],AX
+  009f:0186  MOV word ptr [0x40],0x1
+  009f:018c  MOV AX,[0x3e]
+  009f:018f  CMP AX,word ptr [0x40]
+  009f:0193  JA 0x009f:0198
+  009f:0195  JMP 0x009f:021e
+  009f:0198  LES BX,[0x38]
+  009f:019c  MOV AX,word ptr ES:[BX]
+  009f:019f  MOV [0x3c],AX
+  009f:01a2  PUSH ES
+  009f:01a3  PUSH BX
+  009f:01a4  MOV AX,0x2
+  009f:01a7  PUSH AX
+  009f:01a8  CALLF 0x01e2:0002
+  009f:01ad  MOV word ptr [0x38],BX
+  009f:01b1  MOV word ptr [0x3a],ES
+  009f:01b5  MOV CX,word ptr [0x3e]
+  009f:01b9  SUB CX,word ptr [0x40]
+  009f:01bd  MOV DI,BX
+  009f:01bf  MOV AX,[0x3c]
+  009f:01c2  CLD
+  009f:01c3  MOV DX,CX
+  009f:01c5  JCXZ 0x009f:01cd
+  009f:01c7  SCASW.REPNE ES:DI
+  009f:01c9  JNZ 0x009f:01c3
+  009f:01cb  SUB DX,CX
+  009f:01cd  DEC DX
+  009f:01ce  MOV word ptr [0x42],DX
+  009f:01d2  CMP DX,-0x1
+  009f:01d5  JZ 0x009f:0217
+  009f:01d7  MOV byte ptr [0x7a],0x2
+  009f:01dc  MOV AX,0x3c
+  009f:01df  MOV [0x7b],AX
+  009f:01e2  MOV word ptr [0x7d],DS
+  009f:01e6  LES BX,[BP + 0x14]
+  009f:01e9  PUSH ES
+  009f:01ea  PUSH BX
+  009f:01eb  MOV AX,0xa3
+  009f:01ee  PUSH DS
+  009f:01ef  PUSH AX
+  009f:01f0  MOV AX,0x38
+  009f:01f3  PUSH AX
+  009f:01f4  MOV AX,0x1
+  009f:01f7  PUSH AX
+  009f:01f8  MOV AX,0x7a
+  009f:01fb  PUSH DS
+  009f:01fc  PUSH AX
+  009f:01fd  CALLF 0x00e8:0922
+  009f:0202  MOV [0x44],AX
+  009f:0205  LES BX,[BP + 0x8]
+  009f:0208  PUSH ES
+  009f:0209  PUSH BX
+  009f:020a  CALLF 0x009b:0002
+  009f:020f  MOV [0x44],AX
+  009f:0212  CMP AX,-0x1
+  009f:0215  JLE 0x009f:0221
+  009f:0217  INC word ptr [0x40]
+  009f:021b  JMP 0x009f:018c
+  009f:021e  MOV AX,0x2
+  009f:0221  POP BP
+  009f:0222  POP DS
+  009f:0223  RETF 0x10
+
+DEVAL3__30_APR_84_0226:
+  009f:0226  PUSH DS
+  009f:0227  MOV DS,word ptr CS:[0x0]
+  009f:022c  PUSH BP
+  009f:022d  MOV BP,SP
+  009f:022f  LES BX,[BP + 0x10]
+  009f:0232  PUSH ES
+  009f:0233  PUSH BX
+  009f:0234  CALLF 0x01be:0002
+  009f:0239  LES BX,[BP + 0x10]
+  009f:023c  PUSH ES
+  009f:023d  PUSH BX
+  009f:023e  MOV AX,0x4a
+  009f:0241  PUSH DS
+  009f:0242  PUSH AX
+  009f:0243  CALLF 0x01bc:0002
+  009f:0248  MOV [0x5a],AX
+  009f:024b  CMP word ptr [0x5a],0x2
+  009f:0250  JZ 0x009f:0255
+  009f:0252  JMP 0x009f:03bf
+  009f:0255  LES BX,[0x4a]
+  009f:0259  LES BX,ES:[BX]
+  009f:025c  MOV word ptr [0x4e],BX
+  009f:0260  MOV word ptr [0x50],ES
+  009f:0264  MOV AL,byte ptr ES:[BX + 0x5]
+  009f:0268  CMP AL,0x3
+  009f:026a  JZ 0x009f:0270
+  009f:026c  CMP AL,0x4
+  009f:026e  JNZ 0x009f:0239
+  009f:0270  LES BX,[0x4e]
+  009f:0274  PUSH ES
+  009f:0275  PUSH BX
+  009f:0276  MOV AX,0x0
+  009f:0279  MOV DX,AX
+  009f:027b  PUSH DX
+  009f:027c  PUSH AX
+  009f:027d  MOV AL,0x6
+  009f:027f  PUSH AX
+  009f:0280  MOV AL,0xff
+  009f:0282  PUSH AX
+  009f:0283  CALLF 0x0130:0002
+  009f:0288  MOV word ptr [0x56],BX
+  009f:028c  MOV word ptr [0x58],ES
+  009f:0290  MOV AX,ES
+  009f:0292  OR AX,BX
+  009f:0294  JNZ 0x009f:02ef
+  009f:0296  MOV byte ptr [0x7f],0x4
+  009f:029b  MOV AX,0x4e
+  009f:029e  MOV [0x80],AX
+  009f:02a1  MOV word ptr [0x82],DS
+  009f:02a5  MOV AL,0x2
+  009f:02a7  MOV [0x84],AL
+  009f:02aa  LES BX,[0x4e]
+  009f:02ae  LEA CX,[BX + 0x3]
+  009f:02b1  MOV word ptr [0x85],CX
+  009f:02b5  MOV word ptr [0x87],ES
+  009f:02b9  LES BX,[BP + 0x18]
+  009f:02bc  PUSH ES
+  009f:02bd  PUSH BX
+  009f:02be  MOV CX,0xdb
+  009f:02c1  PUSH DS
+  009f:02c2  PUSH CX
+  009f:02c3  MOV DI,0x53
+  009f:02c6  PUSH DI
+  009f:02c7  MOV AH,0x0
+  009f:02c9  PUSH AX
+  009f:02ca  MOV AX,0x7f
+  009f:02cd  PUSH DS
+  009f:02ce  PUSH AX
+  009f:02cf  CALLF 0x00e8:0922
+  009f:02d4  MOV [0x5a],AX
+  009f:02d7  LES BX,[BP + 0x8]
+  009f:02da  PUSH ES
+  009f:02db  PUSH BX
+  009f:02dc  CALLF 0x009b:0002
+  009f:02e1  MOV [0x5a],AX
+  009f:02e4  CMP AX,-0x1
+  009f:02e7  JLE 0x009f:02ec
+  009f:02e9  JMP 0x009f:0239
+  009f:02ec  JMP 0x009f:03c2
+  009f:02ef  LES BX,[0x56]
+  009f:02f3  MOV AX,word ptr ES:[BX + 0x10]
+  009f:02f7  MOV [0x48],AX
+  009f:02fa  PUSH ES
+  009f:02fb  PUSH BX
+  009f:02fc  MOV AX,0x12
+  009f:02ff  PUSH AX
+  009f:0300  CALLF 0x01e2:0002
+  009f:0305  MOV word ptr [0x52],BX
+  009f:0309  MOV word ptr [0x54],ES
+  009f:030d  MOV word ptr [0x46],0x1
+  009f:0313  MOV AX,[0x46]
+  009f:0316  CMP AX,word ptr [0x48]
+  009f:031a  JBE 0x009f:031f
+  009f:031c  JMP 0x009f:0239
+  009f:031f  LES BX,[BP + 0x14]
+  009f:0322  PUSH ES
+  009f:0323  PUSH BX
+  009f:0324  LES BX,[BP + 0x18]
+  009f:0327  PUSH ES
+  009f:0328  PUSH BX
+  009f:0329  LES BX,[BP + 0x8]
+  009f:032c  PUSH ES
+  009f:032d  PUSH BX
+  009f:032e  LES BX,[BP + 0xc]
+  009f:0331  PUSH ES
+  009f:0332  PUSH BX
+  009f:0333  LES BX,[BP + 0x10]
+  009f:0336  PUSH ES
+  009f:0337  PUSH BX
+  009f:0338  LES BX,[0x4e]
+  009f:033c  PUSH ES
+  009f:033d  PUSH BX
+  009f:033e  LES BX,[0x52]
+  009f:0342  PUSH ES
+  009f:0343  PUSH BX
+  009f:0344  PUSH AX
+  009f:0345  MOV AL,0xff
+  009f:0347  PUSH AX
+  009f:0348  CALL 0x009f:03c7
+  009f:034b  MOV [0x5a],AX
+  009f:034e  CMP AX,-0x1
+  009f:0351  JLE 0x009f:03c2
+  009f:0353  LES BX,[0x52]
+  009f:0357  PUSH ES
+  009f:0358  PUSH BX
+  009f:0359  MOV AX,0x7
+  009f:035c  PUSH AX
+  009f:035d  CALLF 0x01e2:0002
+  009f:0362  MOV word ptr [0x52],BX
+  009f:0366  MOV word ptr [0x54],ES
+  009f:036a  LES BX,[BP + 0x14]
+  009f:036d  PUSH ES
+  009f:036e  PUSH BX
+  009f:036f  LES BX,[BP + 0x18]
+  009f:0372  PUSH ES
+  009f:0373  PUSH BX
+  009f:0374  LES BX,[BP + 0x8]
+  009f:0377  PUSH ES
+  009f:0378  PUSH BX
+  009f:0379  LES BX,[BP + 0xc]
+  009f:037c  PUSH ES
+  009f:037d  PUSH BX
+  009f:037e  LES BX,[BP + 0x10]
+  009f:0381  PUSH ES
+  009f:0382  PUSH BX
+  009f:0383  LES BX,[0x4e]
+  009f:0387  PUSH ES
+  009f:0388  PUSH BX
+  009f:0389  LES BX,[0x52]
+  009f:038d  PUSH ES
+  009f:038e  PUSH BX
+  009f:038f  PUSH word ptr [0x46]
+  009f:0393  MOV AL,0x0
+  009f:0395  PUSH AX
+  009f:0396  CALL 0x009f:03c7
+  009f:0399  MOV [0x5a],AX
+  009f:039c  CMP AX,-0x1
+  009f:039f  JLE 0x009f:03c2
+  009f:03a1  LES BX,[0x52]
+  009f:03a5  PUSH ES
+  009f:03a6  PUSH BX
+  009f:03a7  MOV AX,0x7
+  009f:03aa  PUSH AX
+  009f:03ab  CALLF 0x01e2:0002
+  009f:03b0  MOV word ptr [0x52],BX
+  009f:03b4  MOV word ptr [0x54],ES
+  009f:03b8  INC word ptr [0x46]
+  009f:03bc  JMP 0x009f:0313
+  009f:03bf  MOV AX,0x2
+  009f:03c2  POP BP
+  009f:03c3  POP DS
+  009f:03c4  RETF 0x14
+
+FUN_009f_03c7:
+  009f:03c7  PUSH BP
+  009f:03c8  MOV BP,SP
+  009f:03ca  LES BX,[BP + 0x14]
+  009f:03cd  LES AX,ES:[BX]
+  009f:03d0  MOV [0x64],AX
+  009f:03d3  MOV word ptr [0x66],ES
+  009f:03d7  LES BX,[BP + 0x14]
+  009f:03da  MOV AX,word ptr ES:[BX + 0x8]
+  009f:03de  MOV [0x68],AX
+  009f:03e1  LES BX,[BP + 0x8]
+  009f:03e4  CMP byte ptr ES:[BX + 0x4],0x3
+  009f:03e9  JNZ 0x009f:040b
+  009f:03eb  PUSH ES
+  009f:03ec  LES SI,[BP + 0xc]
+  009f:03ef  MOV AX,word ptr ES:[SI + 0x3]
+  009f:03f3  POP ES
+  009f:03f4  CMP AX,word ptr ES:[BX]
+  009f:03f7  JZ 0x009f:0418
+  009f:03f9  MOV AX,0x1a5
+  009f:03fc  MOV [0x72],AX
+  009f:03ff  MOV word ptr [0x74],DS
+  009f:0403  MOV word ptr [0x76],0x1b
+  009f:0409  JMP 0x009f:0459
+  009f:040b  LES BX,[BP + 0x8]
+  009f:040e  MOV AL,byte ptr ES:[BX + 0x4]
+  009f:0412  CMP AL,0x5
+  009f:0414  JZ 0x009f:0418
+  009f:0416  CMP AL,0x6
+  009f:0418  JNZ 0x009f:041d
+  009f:041a  JMP 0x009f:0503
+  009f:041d  LES BX,[BP + 0x8]
+  009f:0420  CMP word ptr ES:[BX],0x0
+  009f:0424  JZ 0x009f:0449
+  009f:0426  LES BX,[BP + 0x8]
+  009f:0429  MOV AX,word ptr ES:[BX]
+  009f:042c  LES DI,[0x64]
+  009f:0430  MOV CX,word ptr [0x68]
+  009f:0434  CLD
+  009f:0435  MOV DX,CX
+  009f:0437  JCXZ 0x009f:043f
+  009f:0439  SCASW.REPNE ES:DI
+  009f:043b  JNZ 0x009f:0435
+  009f:043d  SUB DX,CX
+  009f:043f  DEC DX
+  009f:0440  MOV word ptr [0x6e],DX
+  009f:0444  CMP DX,-0x1
+  009f:0447  JNZ 0x009f:045c
+  009f:0449  MOV AX,0x179
+  009f:044c  MOV [0x72],AX
+  009f:044f  MOV word ptr [0x74],DS
+  009f:0453  MOV word ptr [0x76],0xf
+  009f:0459  JMP 0x009f:0519
+  009f:045c  LES BX,[BP + 0x10]
+  009f:045f  MOV AX,word ptr ES:[BX + 0xc]
+  009f:0463  MOV [0x70],AX
+  009f:0466  PUSH ES
+  009f:0467  PUSH BX
+  009f:0468  MOV AX,0x5c
+  009f:046b  PUSH DS
+  009f:046c  PUSH AX
+  009f:046d  MOV AX,0x6e
+  009f:0470  PUSH DS
+  009f:0471  PUSH AX
+  009f:0472  CALLF 0x01b8:0002
+  009f:0477  MOV [0x78],AX
+  009f:047a  MOV CX,word ptr [0x70]
+  009f:047e  LES BX,[BP + 0x10]
+  009f:0481  MOV word ptr ES:[BX + 0xc],CX
+  009f:0485  CMP AX,0x2
+  009f:0488  JZ 0x009f:048f
+  009f:048a  MOV AX,0xfe60
+  009f:048d  JMP 0x009f:0506
+  009f:048f  LES BX,[0x5c]
+  009f:0493  LES BX,ES:[BX]
+  009f:0496  MOV word ptr [0x60],BX
+  009f:049a  MOV word ptr [0x62],ES
+  009f:049e  LES SI,[BP + 0x8]
+  009f:04a1  CMP byte ptr ES:[SI + 0x4],0x2
+  009f:04a6  JNZ 0x009f:04b8
+  009f:04a8  LES BX,[0x60]
+  009f:04ac  MOV AL,byte ptr ES:[BX + 0x5]
+  009f:04b0  CMP AL,0x3
+  009f:04b2  JZ 0x009f:0503
+  009f:04b4  CMP AL,0x4
+  009f:04b6  JZ 0x009f:0503
+  009f:04b8  LES BX,[BP + 0x8]
+  009f:04bb  CMP byte ptr ES:[BX + 0x4],0x0
+  009f:04c0  JNZ 0x009f:04d2
+  009f:04c2  LES BX,[0x60]
+  009f:04c6  MOV AL,0x2
+  009f:04c8  CMP byte ptr ES:[BX + 0x5],AL
+  009f:04cc  JNZ 0x009f:04d2
+  009f:04ce  MOV AH,0x0
+  009f:04d0  JMP 0x009f:0506
+  009f:04d2  LES BX,[BP + 0x8]
+  009f:04d5  CMP byte ptr ES:[BX + 0x4],0x4
+  009f:04da  JNZ 0x009f:04e7
+  009f:04dc  LES BX,[0x60]
+  009f:04e0  CMP byte ptr ES:[BX + 0x5],0x5
+  009f:04e5  JZ 0x009f:0503
+  009f:04e7  LES BX,[BP + 0x8]
+  009f:04ea  MOV AL,0x1
+  009f:04ec  CMP byte ptr ES:[BX + 0x4],AL
+  009f:04f0  JNZ 0x009f:0509
+  009f:04f2  LES BX,[0x60]
+  009f:04f6  MOV CL,byte ptr ES:[BX + 0x5]
+  009f:04fa  CMP CL,AL
+  009f:04fc  JZ 0x009f:0503
+  009f:04fe  CMP CL,0x7
+  009f:0501  JNZ 0x009f:0509
+  009f:0503  MOV AX,0x2
+  009f:0506  JMP 0x009f:059a
+  009f:0509  MOV AX,0x188
+  009f:050c  MOV [0x72],AX
+  009f:050f  MOV word ptr [0x74],DS
+  009f:0513  MOV word ptr [0x76],0x1d
+  009f:0519  MOV AL,0x4
+  009f:051b  MOV [0x89],AL
+  009f:051e  LEA CX,[BP + 0xc]
+  009f:0521  MOV word ptr [0x8a],CX
+  009f:0525  MOV word ptr [0x8c],SS
+  009f:0529  MOV CL,0x2
+  009f:052b  MOV byte ptr [0x8e],CL
+  009f:052f  LES BX,[BP + 0xc]
+  009f:0532  LEA DX,[BX + 0x3]
+  009f:0535  MOV word ptr [0x8f],DX
+  009f:0539  MOV word ptr [0x91],ES
+  009f:053d  MOV byte ptr [0x93],CL
+  009f:0541  LEA DX,[BP + 0x6]
+  009f:0544  MOV word ptr [0x94],DX
+  009f:0548  MOV word ptr [0x96],SS
+  009f:054c  MOV byte ptr [0x98],CL
+  009f:0550  LES CX,[BP + 0x8]
+  009f:0553  MOV word ptr [0x99],CX
+  009f:0557  MOV word ptr [0x9b],ES
+  009f:055b  LES BX,[BP + 0x1c]
+  009f:055e  PUSH ES
+  009f:055f  PUSH BX
+  009f:0560  MOV CX,0x12e
+  009f:0563  PUSH DS
+  009f:0564  PUSH CX
+  009f:0565  MOV DI,0x4b
+  009f:0568  PUSH DI
+  009f:0569  MOV AH,0x0
+  009f:056b  PUSH AX
+  009f:056c  MOV AX,0x89
+  009f:056f  PUSH DS
+  009f:0570  PUSH AX
+  009f:0571  CALLF 0x00e8:08ca
+  009f:0576  MOV [0x78],AX
+  009f:0579  LES BX,[BP + 0x1c]
+  009f:057c  PUSH ES
+  009f:057d  PUSH BX
+  009f:057e  LES BX,[0x72]
+  009f:0582  PUSH ES
+  009f:0583  PUSH BX
+  009f:0584  PUSH word ptr [0x76]
+  009f:0588  CALLF 0x00e8:017f
+  009f:058d  MOV [0x78],AX
+  009f:0590  LES BX,[BP + 0x18]
+  009f:0593  PUSH ES
+  009f:0594  PUSH BX
+  009f:0595  CALLF 0x009b:0002
+  009f:059a  POP BP
+  009f:059b  RET 0x20

@@ -1,0 +1,19 @@
+
+DETB09_12_JUL_83_0002:
+  01c0:0002  PUSH DS
+  01c0:0003  MOV DS,word ptr CS:[0x0]
+  01c0:0008  PUSH BP
+  01c0:0009  MOV BP,SP
+  01c0:000b  PUSH CX
+  01c0:000c  MOV AX,word ptr [BP + 0x8]
+  01c0:000f  LES BX,[BP + 0xa]
+  01c0:0012  MOV word ptr ES:[BX + 0xc],AX
+  01c0:0016  CMP word ptr ES:[BX + 0x8],AX
+  01c0:001a  JA 0x01c0:0021
+  01c0:001c  MOV AX,0x3
+  01c0:001f  JMP 0x01c0:0024
+  01c0:0021  MOV AX,0x2
+  01c0:0024  MOV SP,BP
+  01c0:0026  POP BP
+  01c0:0027  POP DS
+  01c0:0028  RETF 0x6

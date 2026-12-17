@@ -1,0 +1,42 @@
+How the Daisy Logician project went, how the results were checked, tools, sources and copyright.
+<h1>About this project</h1>
+<p class="lead">This began as an attempt to open five drawings of an Atari sound chip. Running the workstation that made them was not part of the plan. Each answer made the next question possible.</p>
+
+<h2>How it went</h2>
+<p>These things worked, in this order:</p>
+<ol>
+<li>the drawing format, worked out from the AMY files;</li>
+<li>Atari's packed archives: MARIA and FREDDIE are drawn;</li>
+<li>Daisy's floppies, downloaded from bitsavers;</li>
+<li>the AMY top sheet, in DED on the emulator;</li>
+<li>the logic simulator and the rest of the chain;</li>
+<li>the Maestro shell, with its editor and scripts;</li>
+<li>DNIX's shell, and DED and nine other tools of 1986.</li>
+</ol>
+
+<h2>How I know it is right</h2>
+<p>It is easy to fool yourself with a file nobody else can read. Wherever possible I checked a result against something independent:</p>
+<ul>
+<li>each decoded wire against the end position stored in the file;</li>
+<li>each AMY sheet's parts against the sheet's own index;</li>
+<li>the connections in the files against the drawn positions, over 13,891 nets;</li>
+<li>my renderings against DED's own screen;</li>
+<li>a sheet redrawn in DED against Daisy's original;</li>
+<li>the simulator's results against a file Daisy shipped.</li>
+</ul>
+<p>Where these checks failed, the notes were corrected. <a href="9-corrections.html">The larger mistakes have a sheet of their own</a>.</p>
+
+<h2>Tools</h2>
+<p>Python, <a href="https://www.unicorn-engine.org/">Unicorn</a> for the processor, <a href="https://www.capstone-engine.org/">Capstone</a> for disassembly and <a href="https://ghidra-sre.org/">Ghidra</a> for the larger reading. The drawing decoder is about 1,700 lines and the emulator with its tools about 8,800.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="http://bitsavers.org/bits/Daisy_Systems/">Bitsavers</a> preserved the Daisy floppies. Without them the story would stop at sheet 2.</li>
+<li>The AMY files are from backups of Atari's VAX computers made in 1984 and 1985.</li>
+<li>On AMY: <a href="https://en.wikipedia.org/wiki/Atari_AMY">Wikipedia</a> and the <a href="https://atarimuseum.ctrl-alt-rees.com/computers/8bits/xe/xe_protos/65xem.html">Atari Museum</a>. On Daisy: <a href="https://en.wikipedia.org/wiki/Daisy_Systems">Wikipedia</a>.</li>
+</ul>
+
+<h2 id="copyright">Copyright</h2>
+<p>The chip drawings and layout are © Atari, 1983 to 1985. Maestro, DED and the other workstation programs, their screens, fonts, messages and example designs are © Daisy Systems Corporation, 1981 to 1986. They are shown here for historical interest and comment. The rights remain with whoever holds them today, and no claim is made to them. Names are trademarks of their owners, none of whom has any connection with this project.</p>
+<p>If you hold rights in something shown here and object to it, please tell me and I will take it down.{{CONTACT}}</p>
+<p>The text and the film are © 2026 {{AUTHOR}}.</p>

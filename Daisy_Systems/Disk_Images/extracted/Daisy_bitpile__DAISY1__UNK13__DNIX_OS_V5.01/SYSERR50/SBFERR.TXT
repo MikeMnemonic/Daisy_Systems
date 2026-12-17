@@ -1,0 +1,1 @@
+'ERR_103 SET FSYS BUFFER SIZE            12456789 123456789 123456789 123456789''SETBUFFER: SYNTAX IN COMMAND LINE                                           "1"''SETBUFFER: CMD GET OPTION ERROR                                             "2"''SETBUFFER: ERROR IN THE OPERATING SYSTEM                                    "3"'

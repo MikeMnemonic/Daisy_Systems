@@ -1,0 +1,25 @@
+Taking apart DED, Daisy's schematic editor, with Ghidra, its own error messages and some of its bugs.
+<h1>Reading the program itself</h1>
+<p class="lead">DED, the Daisy schematic editor, is 578,766 bytes of Intel code built in March 1985. Nearly every question left about the file format had its answer somewhere inside.</p>
+
+<h2>A generous file</h2>
+<p>DED was shipped in a form that later software rarely is: as a linked object module, in Intel's OMF format. It still lists the 260 source modules it was built from, by name and date. It also marks every place where the program refers to another segment, all 6,376 of them, which makes it possible to rebuild the program's structure exactly.</p>
+<p>A short script unpacks this and hands it to <a href="https://ghidra-sre.org/">Ghidra</a>, the free reverse-engineering tool. One obstacle remained. The program was written in PL/M, whose <code>DO CASE</code> becomes a jump through a table, and Ghidra took the tables for instructions. A second script finds the tables, 172 of them in several layouts. After that all 247 modules with code in them decompile without unresolved jumps.</p>
+
+<h2>Three Rosetta stones</h2>
+<h3>Its error messages</h3>
+<p>The floppies include a file with the 374 messages DED can show. When a routine fails, it returns a number. Message 121, "Cannot allocate memory", comes back as minus 0x179, which is 0x100 plus 121. The rule holds throughout. So each bare number in the code became a sentence about what the code had been trying to do.</p>
+<h3>Its debugging aid</h3>
+<p>DED can print its own data for its programmers, with column headings. That gave me the proper names for fields I had been calling "kind", "sub" and "flag". They are TYPE, ID and VISIB.</p>
+<h3>Its relatives</h3>
+<p>DED talks to the operating system through tiny stubs with no names. But two other programs on the disks had been linked with the same stubs and <em>with</em> their names: 231 of them. "Library 5, function 7" turned into <code>FILE_READ</code>, and so on through nearly the whole operating system.</p>
+
+<h2>Fossils</h2>
+<p>Read somebody's code this closely and you start to meet the person. Here is the end of the routine that finishes off a wire:</p>
+<pre>0051:07c9  MOV byte ptr ES:[BX + 20h], 5     <b>; the end marker</b>
+0051:07d4  MOV word ptr ES:[BX + 1Ch], AX    <b>; X = 0</b>
+0051:07db  MOV word ptr ES:[BX + 1Ch], AX    <b>; X = 0 again. Y is at 1Eh</b></pre>
+<p>The second store was surely meant for Y. Nothing ever reads that field, so nobody noticed, and Y keeps whatever was in memory before. That solved a riddle from the file format: two bytes near the end of each wire that followed no rule I could find. There was none. They are leftovers.</p>
+<p>Another stub calls interrupt C0 where all its neighbours call D0. And if DED ever gets into a state it thinks is impossible, it says:</p>
+<blockquote><p>INTERNAL error, case range detected, please SPR to DAISY</p></blockquote>
+<p>An SPR is presumably a software problem report. Mine would be some decades late.</p>

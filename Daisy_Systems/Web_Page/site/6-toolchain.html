@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The rest of the toolchain · Reviving the Daisy Logician</title>
+<meta name="description" content="Daisy&#x27;s netlist tools and logic simulator running again, with a check against output Daisy shipped in 1985.">
+<meta property="og:title" content="The rest of the toolchain">
+<meta property="og:description" content="Daisy&#x27;s netlist tools and logic simulator running again, with a check against output Daisy shipped in 1985.">
+<meta property="og:image" content="img/card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body class="chapter">
+<a class="skip" href="#main">Skip to the text</a>
+<div class="sheetframe">
+<nav class="index" aria-label="Sheets"><details open><summary>Sheets</summary><ol><li><a href="index.html"><b></b>Start</a></li><li><a href="1-unopenable.html"><b>1</b>The files nobody could open</a></li><li><a href="2-format.html"><b>2</b>Cracking the format</a></li><li><a href="3-symbols.html"><b>3</b>The missing symbols</a></li><li><a href="4-program.html"><b>4</b>Reading the program</a></li><li><a href="5-emulator.html"><b>5</b>A Logician in Python</a></li><li><a href="6-toolchain.html" aria-current=page><b>6</b>The rest of the toolchain</a></li><li><a href="7-maestro.html"><b>7</b>The Maestro prompt</a></li><li><a href="8-dnix.html"><b>8</b>DNIX, Daisy's Unix</a></li><li><a href="9-corrections.html"><b>9</b>Mistakes and open questions</a></li><li><a href="10-unexplored.html"><b>10</b>What is left on the disks</a></li><li><a href="gallery.html"><b></b>Drawing gallery</a></li><li><a href="about.html"><b></b>About</a></li></ol></details></nav>
+<main id="main">
+<h1>The rest of the toolchain</h1>
+<p class="lead">A schematic editor was only the front door. What Daisy sold was the chain behind it: draw a circuit, extract it, simulate it, test it. Much of that chain was on the floppies too.</p>
+
+<h2>From drawing to waveforms</h2>
+<p>Each program reads the last one's files. With DED's system calls in place, the others needed fewer new ones each time.</p>
+<div class="scroll"><table>
+<tr><th>Program</th><th>What it does</th></tr>
+<tr><td>CED</td><td>Draws the component symbols that DED places</td></tr>
+<tr><td>DANCE</td><td>Reads a sheet and writes down what is connected to what</td></tr>
+<tr><td>DRINK</td><td>Links the sheets of a design together</td></tr>
+<tr><td>SPARC</td><td>Compiles the simulator's library of parts</td></tr>
+<tr><td>SIFT</td><td>Turns the linked design into simulator gates</td></tr>
+<tr><td>SOM</td><td>Adds input waveforms and starting values</td></tr>
+<tr><td>DLS</td><td>The logic simulator, with a display like a logic analyser's</td></tr>
+<tr><td>FIG, FSMC, MINI</td><td>Turn a drawn state diagram into a programmable logic array</td></tr>
+<tr><td>PALVLA</td><td>Assembles equations for PAL chips</td></tr>
+<tr><td>DTA</td><td>Works out how hard each signal is to test</td></tr>
+<tr><td>TIN and TCAL demos</td><td>Make tester programs, and calculate delays</td></tr>
+</table></div>
+<p>Yes, engineers in 1985 typed DANCE and then DRINK.</p>
+
+<h2>A processor inside the workstation</h2>
+<p>Daisy supplied a demonstration: a small 8-bit processor, drawn sheet by sheet as an ALU, control logic, RAM, ROM, timer and ports. Daisy's own script takes it through the whole chain.</p>
+<figure class="plate wide"><a href="img/dls_micro.png"><img src="img/dls_micro.png" width="1760" height="1030" alt="Waveforms of fifteen signals over time 0 to 9300, buses labelled with hexadecimal values" loading="lazy"></a><figcaption>The DLS display. Along <code>RADR</code> the processor steps through addresses 001 to 009, then loops to 003. <code>IR_INP</code> shows the bytes it fetches, and the accumulator, <code>ACC</code>, counts F0, F1, F2, F3.</figcaption></figure>
+<p>The bytes it fetches are <code>1B F0 1C F8 20 07 14 05 03</code>. They are the contents of the demonstration's ROM file, in order. So a modern PC is running a 1985 simulator, which is simulating a processor, which is running a program.</p>
+
+<h2>Does it give the right answers?</h2>
+<p>This was the question that mattered, and for most programs there is nothing to compare with. One demonstration is an exception. Its folder on the floppy holds a results file, <code>DLS.OUT</code>, apparently left over from when Daisy made it.</p>
+<p>I ran the demonstration and compared. <strong>All 211 rows match</strong>, for 28 signals at every time step, including the floating and undefined states. Only the headings that name the signals differ. Daisy's file calls some signals by another of their names, perhaps because an earlier release wrote it.</p>
+
+<h2>One bug I did have to fix</h2>
+<p>SOM kept complaining about a signal name that was perfectly good. In one case its search reads 64 KB past the start of a table, well outside it, and acts on whatever it finds there. In my emulator it finds zeros and turns the wrong way. The emulator repairs that comparison in memory. It is the only such repair made without being asked for.</p>
+
+</main>
+<footer>
+<div class="turn"><a rel="prev" href="5-emulator.html"><small>Previous sheet</small>A Logician in Python</a><a rel="next" href="7-maestro.html"><small>Next sheet</small>The Maestro prompt</a></div>
+<div class="titleblock">
+<div class="notes"><small>Notes</small>Drawings © Atari. Workstation software © Daisy Systems. Shown for historical interest;
+rights remain with their present owners. <a href="about.html#copyright">More</a></div>
+<div><small>Author</small>Mike Walden</div>
+<div><small>Sheet</small>7 of 13</div>
+</div>
+</footer>
+</div>
+</body>
+</html>
