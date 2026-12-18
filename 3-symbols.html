@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The missing symbols · Reviving the Daisy Logician</title>
-<meta name="description" content="Daisy symbols are made of font tiles. Finding the right font took a detour through 1985 floppy disks.">
+<meta name="description" content="Daisy symbols are made of font tiles or glyphs or maybe sprites (player / missile if we are talking Atari). Finding the right font took a detour through 1985 floppy disks.">
 <meta property="og:title" content="The missing symbols">
-<meta property="og:description" content="Daisy symbols are made of font tiles. Finding the right font took a detour through 1985 floppy disks.">
+<meta property="og:description" content="Daisy symbols are made of font tiles or glyphs or maybe sprites (player / missile if we are talking Atari). Finding the right font took a detour through 1985 floppy disks.">
 <meta property="og:image" content="https://mikemnemonic.github.io/Daisy_Systems/img/card.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/icon.svg">
@@ -32,7 +32,7 @@
 <p>All four pictures were made for this page. The older drawing styles are still in the decoder.</p>
 
 <h2>Help from a stack of floppies</h2>
-<p>The breakthrough came from <a href="http://bitsavers.org/bits/Daisy_Systems/">bitsavers</a>, which preserves images of Daisy's 8-inch release disks. I fetched them, looking only for fonts. First I needed to read the disks: they use a file system of Daisy's own, which had to be worked out too. It resembles Unix, with direct, indirect and double-indirect block lists.</p>
+<p>The breakthrough came from my new best friends at <a href="http://bitsavers.org/bits/Daisy_Systems/">bitsavers</a>, which preserves images of Daisy's 8-inch release disks. I fetched them, initially looking only for fonts. I was abount to fall into a very deep rabbit hole to which this site will attest. First I needed to read the disks: they use a file system of Daisy's own, which had to be worked out too. It resembles Unix, with direct, indirect and double-indirect block lists.</p>
 <p>The fonts were there, and their layout explained a file I had already looked at and dismissed. Atari's tapes held an <code>ATARI.FONT</code>. I had read it as 16 bytes per character, which gives nonsense. It has 8, followed by a table that can mirror or flip each one. Read that way it supplied 402 of the 405 tiles in use. The last three belong to the ® beside the Atari logo, and came from a second font.</p>
 
 <h2>One pixel</h2>

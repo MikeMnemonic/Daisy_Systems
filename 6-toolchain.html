@@ -37,7 +37,7 @@
 <tr><td>DTA</td><td>Works out how hard each signal is to test</td></tr>
 <tr><td>TIN and TCAL demos</td><td>Make tester programs, and calculate delays</td></tr>
 </table></div>
-<p>Yes, engineers in 1985 typed DANCE and then DRINK.</p>
+<p>Yes, engineers in 1985 typed DANCE and then DRINK. My own necessitly would be dance after lots of drink. Each to their own.</p>
 
 <h2>A processor inside the workstation</h2>
 <p>Daisy supplied a demonstration: a small 8-bit processor, drawn sheet by sheet as an ALU, control logic, RAM, ROM, timer and ports. Daisy's own script takes it through the whole chain.</p>
@@ -46,10 +46,10 @@
 
 <h2>Does it give the right answers?</h2>
 <p>This was the question that mattered, and for most programs there is nothing to compare with. One demonstration is an exception. Its folder on the floppy holds a results file, <code>DLS.OUT</code>, apparently left over from when Daisy made it.</p>
-<p>I ran the demonstration and compared. <strong>All 211 rows match</strong>, for 28 signals at every time step, including the floating and undefined states. Only the headings that name the signals differ. Daisy's file calls some signals by another of their names, perhaps because an earlier release wrote it.</p>
+<p>I ran the demonstration and compared the results. <strong>All 211 rows match</strong>, for 28 signals at every time step, including the floating and undefined states. Only the headings that name the signals differ. Daisy's file calls some signals by another of their names, perhaps because an earlier release wrote it.</p>
 
 <h2>One bug I did have to fix</h2>
-<p>SOM kept complaining about a signal name that was perfectly good. In one case its search reads 64 KB past the start of a table, well outside it, and acts on whatever it finds there. In my emulator it finds zeros and turns the wrong way. The emulator repairs that comparison in memory. It is the only such repair made without being asked for.</p>
+<p>SOM kept complaining about a signal name that was perfectly good. In one case its search reads 64 KB past the start of a table, well outside it, and acts on whatever it finds there. In my emulator it finds zeros and turns the wrong way. The emulator repairs that comparison in memory.</p>
 
 </main>
 <footer>

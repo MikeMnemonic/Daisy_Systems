@@ -23,7 +23,7 @@
 
 <h2>A generous file</h2>
 <p>DED was shipped in a form that later software rarely is: as a linked object module, in Intel's OMF format. It still lists the 260 source modules it was built from, by name and date. It also marks every place where the program refers to another segment, all 6,376 of them, which makes it possible to rebuild the program's structure exactly.</p>
-<p>A short script unpacks this and hands it to <a href="https://ghidra-sre.org/">Ghidra</a>, the free reverse-engineering tool. One obstacle remained. The program was written in PL/M, whose <code>DO CASE</code> becomes a jump through a table, and Ghidra took the tables for instructions. A second script finds the tables, 172 of them in several layouts. After that all 247 modules with code in them decompile without unresolved jumps.</p>
+<p>A short script unpacks this and hands it to <a href="https://ghidra-sre.org/">Ghidra</a>, the free reverse-engineering tool. One obstacle remained. The program was written in <a href="https://en.wikipedia.org/wiki/PL/M/"></a>PL/M (Programming Language for Microcomputers)</a>, whose <code>DO CASE</code> becomes a jump through a table, and Ghidra took the tables for instructions. A second script finds the tables, 172 of them in several layouts. After that all 247 modules with code in them decompile without unresolved jumps.</p>
 
 <h2>Three Rosetta stones</h2>
 <h3>Its error messages</h3>
@@ -34,7 +34,7 @@
 <p>DED talks to the operating system through tiny stubs with no names. But two other programs on the disks had been linked with the same stubs and <em>with</em> their names: 231 of them. "Library 5, function 7" turned into <code>FILE_READ</code>, and so on through nearly the whole operating system.</p>
 
 <h2>Fossils</h2>
-<p>Read somebody's code this closely and you start to meet the person. Here is the end of the routine that finishes off a wire:</p>
+<p>Read somebody's code this closely and you start to meet the person behind the machine. Here is the end of the routine that finishes off a wire:</p>
 <pre>0051:07c9  MOV byte ptr ES:[BX + 20h], 5     <b>; the end marker</b>
 0051:07d4  MOV word ptr ES:[BX + 1Ch], AX    <b>; X = 0</b>
 0051:07db  MOV word ptr ES:[BX + 1Ch], AX    <b>; X = 0 again. Y is at 1Eh</b></pre>
