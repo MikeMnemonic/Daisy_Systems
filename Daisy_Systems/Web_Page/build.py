@@ -10,7 +10,7 @@ from PIL import Image
 AUTHOR = 'Mike Walden'                 # <- the name to show; empty: none is shown
 FORM = 'https://formspree.io/f/mjyreggd'   # <- where the contact form goes; empty: no form
 CONTACT = ''                           # <- an address or link to show as well; empty: none is shown
-SITE_URL = ''                          # <- the public address, e.g. https://example.org/daisy/ (for link previews)
+SITE_URL = 'https://mikemnemonic.github.io/Daisy_Systems/'                      # <- the public address, e.g. https://example.org/daisy/ (for link previews)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ARCHIVE = os.path.normpath(os.path.join(HERE, '..', '..'))

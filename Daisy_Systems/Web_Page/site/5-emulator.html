@@ -7,7 +7,7 @@
 <meta name="description" content="Running the Daisy schematic editor on a PC: Unicorn for the processor, Python for the operating system.">
 <meta property="og:title" content="A Logician in Python">
 <meta property="og:description" content="Running the Daisy schematic editor on a PC: Unicorn for the processor, Python for the operating system.">
-<meta property="og:image" content="img/card.png">
+<meta property="og:image" content="https://mikemnemonic.github.io/Daisy_Systems/img/card.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/icon.svg">
 <link rel="stylesheet" href="assets/style.css">
@@ -22,7 +22,7 @@
 <p class="lead">By now I could read what DED did. It seemed a waste not to watch it happen.</p>
 
 <h2>Faking the machine from the right height</h2>
-<p>Atari's Logicians had an 80286, a disk, a keyboard, a mouse-like puck and a separate processor for the display. Copying all that hardware would have taken circuit diagrams I don't have. But DED leaves the hardware to the operating system, Maestro, which it calls through a single instruction, <code>INT 0xD0</code>, with a library number and a function number.</p>
+<p>Atari's Logicians had an 80286, a disk, a keyboard, a mouse-like puck and a separate processor for the display. No information about the exact hardware configuration was available. Copying all that hardware would have taken circuit diagrams I don't have. But DED leaves the hardware to the operating system, Maestro, which it calls through a single instruction, <code>INT 0xD0</code>, with a library number and a function number.</p>
 <p>So the emulator stands in for Maestro instead:</p>
 <ul>
 <li><strong>The processor</strong> is <a href="https://www.unicorn-engine.org/">Unicorn</a>, the open-source CPU emulator. (The first version was my own interpreter, 800 lines of Python.)</li>
@@ -37,9 +37,9 @@
 <p>The editor also settled arguments. I compared its screen with my own renderings and found mistakes in mine, among them a whole bus missing from one AMY sheet.</p>
 
 <h2>Watch it draw</h2>
-<p>DED can do more than look. Here it draws a 74LS290 counter, one of Daisy's own library sheets, from an empty page. A script works the keys and the puck at human speed. A copy drawn the same way was compared with Daisy's original: all 28 parts, every wire and every name match.</p>
+<p>DED can do more than look. Here it draws a 74LS290 counter, one of Daisy's own library sheets, from an empty page. A script works the keys and the puck at human speed. A copy drawn the same way was compared with Daisy's original: all 28 parts, every wire and every name match. I tried to make it look like I was doing the work by actually typing in a human like manner and movement of the mouse with a bit of random variation. The bit I forgot was that human engineers rarely place all the components and wires in the correct location first time. Maybe the good ones do, I don't. Busted!</p>
 <figure class="plate wide"><video controls preload="none" poster="img/film_still.png" width="1001" height="899"><source src="film/ded_drawing.mp4" type="video/mp4"></video>
-<figcaption>Ten minutes, no sound, 10 MB. The two lines at the bottom show the keys and buttons being pressed. <a href="film/ded_drawing.mp4">Download the film</a>.</figcaption></figure>
+<figcaption>Ten minutes, no sound, 10 MB. You may need a cup of tea or a strong coffee. Alternatively, watch the video just before bedtime. The two lines at the bottom show the keys and buttons being pressed. <a href="film/ded_drawing.mp4">Download the film</a>.</figcaption></figure>
 
 <h2>The bugs run too</h2>
 <p>Daisy's release letter for this version lists some known problems. One is that editing a wire can turn the arrow at its end into garbage. It does so here, because this is Daisy's code. I traced the cause, and the emulator can patch it in memory if you ask. The 1985 program file is left as it is.</p>

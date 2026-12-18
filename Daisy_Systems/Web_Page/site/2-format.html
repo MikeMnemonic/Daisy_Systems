@@ -7,7 +7,7 @@
 <meta name="description" content="How the Daisy drawing format was worked out from the bytes alone, with one real wire taken apart.">
 <meta property="og:title" content="Cracking the drawing format">
 <meta property="og:description" content="How the Daisy drawing format was worked out from the bytes alone, with one real wire taken apart.">
-<meta property="og:image" content="img/card.png">
+<meta property="og:image" content="https://mikemnemonic.github.io/Daisy_Systems/img/card.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/icon.svg">
 <link rel="stylesheet" href="assets/style.css">
@@ -19,7 +19,7 @@
 <nav class="index" aria-label="Sheets"><details open><summary>Sheets</summary><ol><li><a href="index.html"><b></b>Start</a></li><li><a href="1-unopenable.html"><b>1</b>The files nobody could open</a></li><li><a href="2-format.html" aria-current=page><b>2</b>Cracking the format</a></li><li><a href="3-symbols.html"><b>3</b>The missing symbols</a></li><li><a href="4-program.html"><b>4</b>Reading the program</a></li><li><a href="5-emulator.html"><b>5</b>A Logician in Python</a></li><li><a href="6-toolchain.html"><b>6</b>The rest of the toolchain</a></li><li><a href="7-maestro.html"><b>7</b>The Maestro prompt</a></li><li><a href="8-dnix.html"><b>8</b>DNIX, Daisy's Unix</a></li><li><a href="9-corrections.html"><b>9</b>Mistakes and open questions</a></li><li><a href="10-unexplored.html"><b>10</b>What is left on the disks</a></li><li><a href="gallery.html"><b></b>Drawing gallery</a></li><li><a href="about.html"><b></b>About</a></li></ol></details></nav>
 <main id="main">
 <h1>Cracking the drawing format</h1>
-<p class="lead">With the line breaks removed there were five binary files, no documentation and no software. What I did have was knowledge of what a schematic must contain: boxes, names, and wires that meet.</p>
+<p class="lead">With the line breaks removed there were five binary files, no documentation and no software. What I did have was knowledge of what a schematic must contain: boxes, names, and wires that meet where.</p>
 
 <h2>One wire</h2>
 <p>This is a complete wire from the AMY top sheet, 67 bytes of it. It belongs to the signal <code>LDCMND</code>.</p>
@@ -29,7 +29,7 @@
 <svg viewBox="28 98 50 23" role="img" aria-label="A line that runs right from a dot and then turns up"><g transform="translate(0 218) scale(1 -1)"><path d="M33 103H70V115" fill="none" stroke="#0f0" stroke-width=".5"/><circle cx="33" cy="103" r=".8" fill="#f33"/><circle cx="70" cy="115" r=".8" fill="#f33"/></g><g fill="#fff" font-family="Consolas,monospace" font-size="2.1"><text x="30" y="118.8">33,103</text><text x="61" y="101.6">70,115</text><text x="46" y="113.6">right 37</text><text x="61.5" y="109.6">up 12</text></g></svg></div>
 <div class="scroll"><table>
 <tr><th>Bytes</th><th>Meaning</th></tr>
-<tr><td><span class="key" style="background:var(--f1)"></span><code>43 00</code></td><td>The record is 67 bytes long. Numbers are stored low byte first.</td></tr>
+<tr><td><span class="key" style="background:var(--f1)"></span><code>43 00</code></td><td>The record is 67 bytes long. Numbers are stored LSB byte first (little endian).</td></tr>
 <tr><td><span class="key" style="background:var(--f3)"></span><code>08 20</code></td><td>What kind of thing this is, for showing and hiding. The 8 means "wire".</td></tr>
 <tr><td><span class="key" style="background:var(--f2)"></span><code>21 00 67 00</code></td><td>It starts at 33 across, 103 up, counted in grid squares from the bottom left.</td></tr>
 <tr><td><span class="key" style="background:var(--f4)"></span><code>00 25 00 03</code></td><td>Go right 37 squares. The last byte picks the piece of line to draw at the start of the step.</td></tr>
@@ -41,7 +41,7 @@
 <h2>Everything else</h2>
 <p>Other records gave way to the same sort of argument. A block has to be a rectangle that wires touch. A pin has to sit on an edge. The number of parts on a sheet should match the count in the sheet's own index. Names were easy to spot, though each letter is stored in two bytes.</p>
 <p>What came out was the top level of the AMY chip, with every block and every signal in its place.</p>
-<figure class="plate paper wide"><a href="img/amy_top_sheet.png"><img src="img/amy_top_sheet.png" width="1952" height="1256" alt="The AMY top sheet with blocks for bus interface, sequencer, noise, envelope generator, exponential ROM, phase, sine ROM and accumulator" loading="lazy"></a><figcaption>The top sheet from my decoder. Sound is made along the bottom, from the envelope generator through to the sine ROM, and added up in the accumulator on the right. The Atari logo is in the original. <a href="gallery.html">Zoom in on it in the gallery</a>.</figcaption></figure>
+<figure class="plate paper wide"><a href="img/amy_top_sheet.png"><img src="img/amy_top_sheet.png" width="1952" height="1256" alt="The AMY top sheet with blocks for bus interface, sequencer, noise, envelope generator, exponential ROM, phase, sine ROM and accumulator" loading="lazy"></a><figcaption>The top sheet from my decoder. The audio path is along the bottom, from the envelope generator through to the sine ROM, and added up in the accumulator on the right. The Atari logo is in the original. <a href="gallery.html">Zoom in on it in the gallery</a>.</figcaption></figure>
 
 <h2>More drawings</h2>
 <p>The same tapes held packed archives from Atari's Daisy machines. Once the packing was understood, out came the schematics of two chips that did reach the shops: MARIA, which draws the pictures in the Atari 7800, and FREDDIE, which manages memory in the XL and XE computers.</p>
